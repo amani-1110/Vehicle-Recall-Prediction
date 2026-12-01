@@ -1,0 +1,11 @@
+{
+  "complaint_records": 1533974,
+  "unique_complaints": 1111077,
+  "multi_component_complaints": 306698,
+  "complaints_with_positive_outcome": 99785,
+  "unique_campaigns": 13747,
+  "complaint_vehicle_keys": 22563,
+  "recall_vehicle_keys": 40297,
+  "shared_vehicle_keys": 11852,
+  "shared_vehicle_component_family_keys": 16518
+}

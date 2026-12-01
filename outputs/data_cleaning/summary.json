@@ -1,0 +1,47 @@
+{
+  "scope": {
+    "make": null,
+    "complaint_start": "20090101",
+    "recall_start": "20100101",
+    "end": "20261031"
+  },
+  "input_checks": {
+    "complaint_input_rows": 1533974,
+    "missing_ODINO": 0,
+    "invalid_or_blank_LDATE": 0,
+    "invalid_or_blank_DATEA": 0,
+    "invalid_or_blank_FAILDATE": 0,
+    "recall_input_rows": 221313,
+    "missing_CAMPNO": 0,
+    "invalid_or_blank_recall_RCDATE": 0,
+    "invalid_or_blank_recall_ODATE": 3837,
+    "invalid_or_blank_recall_DATEA": 0
+  },
+  "output_rows": {
+    "complaint": 1111077,
+    "complaint_components": 1533974,
+    "complaint_families": 1511979,
+    "recalls": 221313,
+    "recall_components": 109711,
+    "recall_families": 104054
+  },
+  "unique_campaigns": 13747,
+  "complaint_vehicle_conflicts": 0,
+  "complaint_text_conflicts": 0,
+  "vehicle_overlap": {
+    "right_only": 28445,
+    "both": 11852,
+    "left_only": 10711
+  },
+  "parent_overlap": {
+    "left_only": 144435,
+    "right_only": 61985,
+    "both": 16518
+  },
+  "family_overlap": {
+    "left_only": 118223,
+    "right_only": 59714,
+    "both": 17803
+  },
+  "alias_candidates_not_applied": 25
+}

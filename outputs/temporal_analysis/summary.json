@@ -1,0 +1,28 @@
+{
+  "scope": {
+    "complaints_start": "2009-01-01",
+    "recalls_start": "2010-01-01",
+    "end": "2026-10-31",
+    "all_makes": true
+  },
+  "raw_sizes": {
+    "complaints": 1111077,
+    "family_links": 1511979,
+    "recall_family_links": 104054
+  },
+  "eligible_complaints": 1106607,
+  "eligible_family_links": 1400029,
+  "event_coverage": {
+    "no observed vehicle": 57180,
+    "no observed family": 17394,
+    "eligible": 15966,
+    "family first observed on/after recall": 11143
+  },
+  "eligible_events": 15966,
+  "matched_controls": 14639,
+  "case_events_with_prior_recall": 3365,
+  "component_share_undefined_windows": 39802,
+  "event_date": "RECALL_DATE (report receipt proxy)",
+  "severity": "complaint-level reported outcomes, not component attribution",
+  "comparison": "same vehicle-family, same calendar month, different year; no family recall in previous 365 or next 30 days"
+}
