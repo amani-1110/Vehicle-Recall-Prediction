@@ -1,0 +1,1089 @@
+MODEL,POLICY,GROUP_TYPE,GROUP_VALUE,EVENTS,DETECTED,DETECTION_RATE,MEAN_LEAD_DAYS,MEDIAN_LEAD_DAYS,CAMPAIGNS,DETECTED_CAMPAIGNS,CAMPAIGN_DETECTION_RATE
+raw__logistic,frozen_threshold,COMPONENT_FAMILY,AIR BAGS,374,5,0.013368983957219251,21.4,18.0,63,3,0.047619047619047616
+raw__logistic,frozen_threshold,COMPONENT_FAMILY,BACK OVER PREVENTION,952,74,0.07773109243697479,20.743243243243242,22.0,96,22,0.22916666666666666
+raw__logistic,frozen_threshold,COMPONENT_FAMILY,CHILD SEAT,2,0,0.0,,,2,0,0.0
+raw__logistic,frozen_threshold,COMPONENT_FAMILY,COMMUNICATION,7,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,COMPONENT_FAMILY,ELECTRICAL SYSTEM,2078,94,0.04523580365736285,14.297872340425531,15.0,317,37,0.1167192429022082
+raw__logistic,frozen_threshold,COMPONENT_FAMILY,ELECTRONIC STABILITY CONTROL (ESC),188,0,0.0,,,16,0,0.0
+raw__logistic,frozen_threshold,COMPONENT_FAMILY,ENGINE AND COOLING,310,1,0.0032258064516129032,10.0,10.0,62,1,0.016129032258064516
+raw__logistic,frozen_threshold,COMPONENT_FAMILY,EQUIPMENT,1358,2,0.0014727540500736377,25.0,25.0,254,2,0.007874015748031496
+raw__logistic,frozen_threshold,COMPONENT_FAMILY,EQUIPMENT ADAPTIVE/MOBILITY,327,0,0.0,,,43,0,0.0
+raw__logistic,frozen_threshold,COMPONENT_FAMILY,EXTERIOR LIGHTING,549,1,0.0018214936247723133,19.0,19.0,98,1,0.01020408163265306
+raw__logistic,frozen_threshold,COMPONENT_FAMILY,FORWARD COLLISION AVOIDANCE,95,0,0.0,,,21,0,0.0
+raw__logistic,frozen_threshold,COMPONENT_FAMILY,FUEL AND PROPULSION,422,9,0.02132701421800948,13.333333333333334,13.0,71,4,0.056338028169014086
+raw__logistic,frozen_threshold,COMPONENT_FAMILY,INTERIOR LIGHTING,11,0,0.0,,,2,0,0.0
+raw__logistic,frozen_threshold,COMPONENT_FAMILY,LANE DEPARTURE,7,0,0.0,,,3,0,0.0
+raw__logistic,frozen_threshold,COMPONENT_FAMILY,LATCHES/LOCKS/LINKAGES,161,0,0.0,,,22,0,0.0
+raw__logistic,frozen_threshold,COMPONENT_FAMILY,PARKING BRAKE,48,0,0.0,,,16,0,0.0
+raw__logistic,frozen_threshold,COMPONENT_FAMILY,POWER TRAIN,370,7,0.01891891891891892,13.857142857142858,13.0,76,6,0.07894736842105263
+raw__logistic,frozen_threshold,COMPONENT_FAMILY,SEAT BELTS,303,0,0.0,,,63,0,0.0
+raw__logistic,frozen_threshold,COMPONENT_FAMILY,SEATS,211,0,0.0,,,59,0,0.0
+raw__logistic,frozen_threshold,COMPONENT_FAMILY,SERVICE BRAKES,813,6,0.007380073800738007,14.833333333333334,12.0,103,4,0.038834951456310676
+raw__logistic,frozen_threshold,COMPONENT_FAMILY,STEERING,317,0,0.0,,,53,0,0.0
+raw__logistic,frozen_threshold,COMPONENT_FAMILY,STRUCTURE,882,3,0.003401360544217687,18.0,19.0,157,3,0.01910828025477707
+raw__logistic,frozen_threshold,COMPONENT_FAMILY,SUSPENSION,316,0,0.0,,,56,0,0.0
+raw__logistic,frozen_threshold,COMPONENT_FAMILY,TIRES,62,0,0.0,,,23,0,0.0
+raw__logistic,frozen_threshold,COMPONENT_FAMILY,TRACTION CONTROL SYSTEM,2,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,COMPONENT_FAMILY,TRAILER HITCHES,39,0,0.0,,,10,0,0.0
+raw__logistic,frozen_threshold,COMPONENT_FAMILY,VEHICLE SPEED CONTROL,110,0,0.0,,,8,0,0.0
+raw__logistic,frozen_threshold,COMPONENT_FAMILY,VISIBILITY,385,0,0.0,,,50,0,0.0
+raw__logistic,frozen_threshold,COMPONENT_FAMILY,WHEELS,89,0,0.0,,,21,0,0.0
+raw__logistic,frozen_threshold,MAKE,ACP,3,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,ACURA,97,0,0.0,,,14,0,0.0
+raw__logistic,frozen_threshold,MAKE,AIRSTREAM,17,0,0.0,,,3,0,0.0
+raw__logistic,frozen_threshold,MAKE,ALEXIS FIRE EQUIPMENT,8,0,0.0,,,2,0,0.0
+raw__logistic,frozen_threshold,MAKE,ALFA ROMEO,26,0,0.0,,,6,0,0.0
+raw__logistic,frozen_threshold,MAKE,ALLIANCE RV,20,0,0.0,,,6,0,0.0
+raw__logistic,frozen_threshold,MAKE,ALTEC,288,0,0.0,,,35,0,0.0
+raw__logistic,frozen_threshold,MAKE,AMERICAN COACH,10,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,AMO,1,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,APRILIA,4,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,ARBOC,11,0,0.0,,,2,0,0.0
+raw__logistic,frozen_threshold,MAKE,ARBOC SPECIALTY VEHICLES,23,0,0.0,,,4,0,0.0
+raw__logistic,frozen_threshold,MAKE,ASTON MARTIN,19,0,0.0,,,6,0,0.0
+raw__logistic,frozen_threshold,MAKE,ATC,34,0,0.0,,,5,0,0.0
+raw__logistic,frozen_threshold,MAKE,AUDI,207,1,0.004830917874396135,18.0,18.0,20,1,0.05
+raw__logistic,frozen_threshold,MAKE,AUTOCAR,98,0,0.0,,,18,0,0.0
+raw__logistic,frozen_threshold,MAKE,BATTLE MOTORS,8,0,0.0,,,2,0,0.0
+raw__logistic,frozen_threshold,MAKE,BENTLEY,10,0,0.0,,,5,0,0.0
+raw__logistic,frozen_threshold,MAKE,BIG TEX,4,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,BLUE ARC,7,0,0.0,,,4,0,0.0
+raw__logistic,frozen_threshold,MAKE,BLUE BIRD,108,0,0.0,,,22,0,0.0
+raw__logistic,frozen_threshold,MAKE,BMW,317,6,0.01892744479495268,17.333333333333332,15.0,35,2,0.05714285714285714
+raw__logistic,frozen_threshold,MAKE,BONTRAGER OUTDOORS,1,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,BOWLUS,7,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,BRAUN,29,0,0.0,,,5,0,0.0
+raw__logistic,frozen_threshold,MAKE,BRAUN AMBULANCES,45,0,0.0,,,2,0,0.0
+raw__logistic,frozen_threshold,MAKE,BRENNER,3,0,0.0,,,2,0,0.0
+raw__logistic,frozen_threshold,MAKE,BRIGHTDROP,3,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,BRINKLEY RV,11,0,0.0,,,6,0,0.0
+raw__logistic,frozen_threshold,MAKE,BUICK,10,0,0.0,,,4,0,0.0
+raw__logistic,frozen_threshold,MAKE,BYD/RIDE,2,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,CADILLAC,81,0,0.0,,,20,0,0.0
+raw__logistic,frozen_threshold,MAKE,CAN-AM,16,0,0.0,,,4,0,0.0
+raw__logistic,frozen_threshold,MAKE,CARRY-ON,3,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,CEMEN TECH,22,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,CHEVROLET,181,1,0.0055248618784530384,11.0,11.0,45,1,0.022222222222222223
+raw__logistic,frozen_threshold,MAKE,CHRYSLER,68,1,0.014705882352941176,25.0,25.0,13,1,0.07692307692307693
+raw__logistic,frozen_threshold,MAKE,COACH AND EQUIPMENT,10,0,0.0,,,4,0,0.0
+raw__logistic,frozen_threshold,MAKE,COACHMEN,42,0,0.0,,,11,0,0.0
+raw__logistic,frozen_threshold,MAKE,CORNELL PUMP,2,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,CRESTLINE COACH,1,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,CRUISER,1,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,CUMMINS POWER GENERATION,2,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,CUSHMAN,4,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,CUSTOM TRUCK & BODY WORKS,1,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,DEMERS,16,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,DEMERS AMBULANCES,7,0,0.0,,,2,0,0.0
+raw__logistic,frozen_threshold,MAKE,DENAGO EV,16,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,DIAMOND COACH,3,0,0.0,,,2,0,0.0
+raw__logistic,frozen_threshold,MAKE,DODGE,38,0,0.0,,,12,0,0.0
+raw__logistic,frozen_threshold,MAKE,DRV,2,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,DUCATI,40,0,0.0,,,4,0,0.0
+raw__logistic,frozen_threshold,MAKE,DYNAMAX,8,0,0.0,,,4,0,0.0
+raw__logistic,frozen_threshold,MAKE,E-ONE,16,0,0.0,,,3,0,0.0
+raw__logistic,frozen_threshold,MAKE,E-Z-GO,2,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,EAST,6,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,EAST TO WEST,24,0,0.0,,,7,0,0.0
+raw__logistic,frozen_threshold,MAKE,ELGIN,3,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,EMBER,8,0,0.0,,,4,0,0.0
+raw__logistic,frozen_threshold,MAKE,ENDERA,5,0,0.0,,,2,0,0.0
+raw__logistic,frozen_threshold,MAKE,ENTEGRA,62,0,0.0,,,18,0,0.0
+raw__logistic,frozen_threshold,MAKE,ESCAPE,6,0,0.0,,,2,0,0.0
+raw__logistic,frozen_threshold,MAKE,FARBER SPECIALTY,30,0,0.0,,,2,0,0.0
+raw__logistic,frozen_threshold,MAKE,FCCC,55,0,0.0,,,5,0,0.0
+raw__logistic,frozen_threshold,MAKE,FERRARA,1,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,FERRARI,10,0,0.0,,,3,0,0.0
+raw__logistic,frozen_threshold,MAKE,FIAT,2,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,FLEETWOOD,35,0,0.0,,,7,0,0.0
+raw__logistic,frozen_threshold,MAKE,FLY E-BIKE,6,0,0.0,,,2,0,0.0
+raw__logistic,frozen_threshold,MAKE,FLY WING,1,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,FONTAINE,4,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,FORD,986,68,0.06896551724137931,17.852941176470587,16.0,213,29,0.13615023474178403
+raw__logistic,frozen_threshold,MAKE,FOREST RIVER,240,1,0.004166666666666667,19.0,19.0,50,1,0.02
+raw__logistic,frozen_threshold,MAKE,FOREST RIVER BUS,114,0,0.0,,,12,0,0.0
+raw__logistic,frozen_threshold,MAKE,FORETRAVEL,13,0,0.0,,,4,0,0.0
+raw__logistic,frozen_threshold,MAKE,FREIGHTLINER,94,2,0.02127659574468085,8.0,8.0,13,1,0.07692307692307693
+raw__logistic,frozen_threshold,MAKE,FRONTRUNNER,1,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,FWMOTO,2,0,0.0,,,2,0,0.0
+raw__logistic,frozen_threshold,MAKE,GASGAS,6,0,0.0,,,2,0,0.0
+raw__logistic,frozen_threshold,MAKE,GEM,32,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,GENESIS,64,0,0.0,,,10,0,0.0
+raw__logistic,frozen_threshold,MAKE,GENESIS SUPREME,1,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,GILLIG,27,0,0.0,,,8,0,0.0
+raw__logistic,frozen_threshold,MAKE,GLAVAL BUS,2,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,GMC,88,0,0.0,,,28,0,0.0
+raw__logistic,frozen_threshold,MAKE,GRAND DESIGN,69,1,0.014492753623188406,29.0,29.0,20,1,0.05
+raw__logistic,frozen_threshold,MAKE,GREAT DANE,10,0,0.0,,,7,0,0.0
+raw__logistic,frozen_threshold,MAKE,GRECH,22,0,0.0,,,2,0,0.0
+raw__logistic,frozen_threshold,MAKE,GREENPOWER,33,0,0.0,,,3,0,0.0
+raw__logistic,frozen_threshold,MAKE,GULF STREAM,2,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,HARBINGER,1,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,HARBINGER MOTORS,1,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,HARLEY-DAVIDSON,58,0,0.0,,,5,0,0.0
+raw__logistic,frozen_threshold,MAKE,HEARTLAND,15,0,0.0,,,6,0,0.0
+raw__logistic,frozen_threshold,MAKE,HEIL,26,0,0.0,,,7,0,0.0
+raw__logistic,frozen_threshold,MAKE,HEXAGON PURUS,2,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,HIGHLAND RIDGE FW,1,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,HIGHLAND RIDGE TT,7,0,0.0,,,2,0,0.0
+raw__logistic,frozen_threshold,MAKE,HINO,35,0,0.0,,,2,0,0.0
+raw__logistic,frozen_threshold,MAKE,HOLIDAY RAMBLER,27,0,0.0,,,5,0,0.0
+raw__logistic,frozen_threshold,MAKE,HONDA,234,2,0.008547008547008548,23.5,23.5,34,2,0.058823529411764705
+raw__logistic,frozen_threshold,MAKE,HORTON,6,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,HUSQVARNA,20,0,0.0,,,5,0,0.0
+raw__logistic,frozen_threshold,MAKE,HYUNDAI,122,4,0.03278688524590164,2.5,2.5,35,2,0.05714285714285714
+raw__logistic,frozen_threshold,MAKE,HYUNDAI TRANSLEAD,1,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,IC BUS,97,0,0.0,,,23,0,0.0
+raw__logistic,frozen_threshold,MAKE,ICON EV,24,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,INDIAN,5,0,0.0,,,2,0,0.0
+raw__logistic,frozen_threshold,MAKE,INEOS,1,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,INFINITI,25,0,0.0,,,4,0,0.0
+raw__logistic,frozen_threshold,MAKE,INTERNATIONAL,146,3,0.02054794520547945,16.0,12.0,16,2,0.125
+raw__logistic,frozen_threshold,MAKE,ISUZU,27,0,0.0,,,5,0,0.0
+raw__logistic,frozen_threshold,MAKE,ITASCA,1,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,JAGUAR,25,0,0.0,,,6,0,0.0
+raw__logistic,frozen_threshold,MAKE,JAYCO,32,0,0.0,,,12,0,0.0
+raw__logistic,frozen_threshold,MAKE,JAYCO FIFTH WHEEL,11,0,0.0,,,6,0,0.0
+raw__logistic,frozen_threshold,MAKE,JAYCO TRAVEL TRAILER,4,0,0.0,,,3,0,0.0
+raw__logistic,frozen_threshold,MAKE,JEEP,151,10,0.06622516556291391,24.3,29.0,31,4,0.12903225806451613
+raw__logistic,frozen_threshold,MAKE,KALMAR,13,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,KAWASAKI,13,0,0.0,,,6,0,0.0
+raw__logistic,frozen_threshold,MAKE,KENWORTH,107,0,0.0,,,12,0,0.0
+raw__logistic,frozen_threshold,MAKE,KEYSTONE,62,0,0.0,,,15,0,0.0
+raw__logistic,frozen_threshold,MAKE,KIA,104,2,0.019230769230769232,13.0,13.0,22,2,0.09090909090909091
+raw__logistic,frozen_threshold,MAKE,KME,12,0,0.0,,,3,0,0.0
+raw__logistic,frozen_threshold,MAKE,KOENIGSEGG,2,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,KTM,21,0,0.0,,,5,0,0.0
+raw__logistic,frozen_threshold,MAKE,KZRV,4,0,0.0,,,3,0,0.0
+raw__logistic,frozen_threshold,MAKE,LAMBORGHINI,11,0,0.0,,,4,0,0.0
+raw__logistic,frozen_threshold,MAKE,LAND ROVER,142,1,0.007042253521126761,15.0,15.0,22,1,0.045454545454545456
+raw__logistic,frozen_threshold,MAKE,LEXUS,137,0,0.0,,,17,0,0.0
+raw__logistic,frozen_threshold,MAKE,LINCOLN,262,27,0.10305343511450382,22.0,26.0,72,5,0.06944444444444445
+raw__logistic,frozen_threshold,MAKE,LODE KING,24,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,LUCID,34,4,0.11764705882352941,18.75,19.0,9,3,0.3333333333333333
+raw__logistic,frozen_threshold,MAKE,MAC TRAILERS,3,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,MACK,113,0,0.0,,,24,0,0.0
+raw__logistic,frozen_threshold,MAKE,MAGIC TILT,2,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,MALIBU BOATS,6,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,MARION,1,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,MARION BODY WORKS,1,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,MASERATI,31,0,0.0,,,3,0,0.0
+raw__logistic,frozen_threshold,MAKE,MAZDA,19,0,0.0,,,7,0,0.0
+raw__logistic,frozen_threshold,MAKE,MCI,403,0,0.0,,,5,0,0.0
+raw__logistic,frozen_threshold,MAKE,MCLAREN,30,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,MCNEILUS,9,0,0.0,,,3,0,0.0
+raw__logistic,frozen_threshold,MAKE,MERCEDES BENZ,18,0,0.0,,,2,0,0.0
+raw__logistic,frozen_threshold,MAKE,MERCEDES-BENZ,383,6,0.015665796344647518,9.333333333333334,5.0,43,2,0.046511627906976744
+raw__logistic,frozen_threshold,MAKE,MERCEDES-MAYBACH,21,0,0.0,,,9,0,0.0
+raw__logistic,frozen_threshold,MAKE,MICRO BIRD,182,0,0.0,,,22,0,0.0
+raw__logistic,frozen_threshold,MAKE,MIDWEST AUTOMOTIVE DESIGN,68,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,MIDWEST FIRE,5,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,MINI,12,0,0.0,,,3,0,0.0
+raw__logistic,frozen_threshold,MAKE,MITSUBISHI,33,0,0.0,,,4,0,0.0
+raw__logistic,frozen_threshold,MAKE,MITSUBISHI FUSO,10,0,0.0,,,4,0,0.0
+raw__logistic,frozen_threshold,MAKE,MOTIV,102,0,0.0,,,5,0,0.0
+raw__logistic,frozen_threshold,MAKE,NEW FLYER,446,0,0.0,,,8,0,0.0
+raw__logistic,frozen_threshold,MAKE,NEW WAY,2,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,NEWELL,4,0,0.0,,,2,0,0.0
+raw__logistic,frozen_threshold,MAKE,NEWMAR,35,0,0.0,,,6,0,0.0
+raw__logistic,frozen_threshold,MAKE,NIKOLA,2,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,NISSAN,63,1,0.015873015873015872,10.0,10.0,23,1,0.043478260869565216
+raw__logistic,frozen_threshold,MAKE,NOVA BUS,107,0,0.0,,,19,0,0.0
+raw__logistic,frozen_threshold,MAKE,NUCAMP,8,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,ORANGE EV,85,0,0.0,,,10,0,0.0
+raw__logistic,frozen_threshold,MAKE,OSHKOSH,17,0,0.0,,,7,0,0.0
+raw__logistic,frozen_threshold,MAKE,PALFINGER,18,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,PALOMINO,1,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,PEBBLE,1,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,PETERBILT,107,1,0.009345794392523364,23.0,23.0,13,1,0.07692307692307693
+raw__logistic,frozen_threshold,MAKE,PIAGGIO,4,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,PIERCE,101,0,0.0,,,2,0,0.0
+raw__logistic,frozen_threshold,MAKE,POLESTAR,17,2,0.11764705882352941,19.0,19.0,8,2,0.25
+raw__logistic,frozen_threshold,MAKE,PORSCHE,55,0,0.0,,,9,0,0.0
+raw__logistic,frozen_threshold,MAKE,PREMIER TRALER,2,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,PREVOST,121,0,0.0,,,8,0,0.0
+raw__logistic,frozen_threshold,MAKE,PRIME TIME,1,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,RAM,172,17,0.09883720930232558,9.411764705882353,8.0,30,5,0.16666666666666666
+raw__logistic,frozen_threshold,MAKE,READING TRUCK EQUIPMENT,1,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,REMOTE VANS,4,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,RENEGADE,6,0,0.0,,,2,0,0.0
+raw__logistic,frozen_threshold,MAKE,RIVIAN,54,0,0.0,,,11,0,0.0
+raw__logistic,frozen_threshold,MAKE,ROAD RESCUE,6,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,ROADTREK,20,0,0.0,,,2,0,0.0
+raw__logistic,frozen_threshold,MAKE,ROLLS-ROYCE,16,0,0.0,,,2,0,0.0
+raw__logistic,frozen_threshold,MAKE,ROSENBAUER,23,0,0.0,,,3,0,0.0
+raw__logistic,frozen_threshold,MAKE,ROSSMONSTER,9,0,0.0,,,2,0,0.0
+raw__logistic,frozen_threshold,MAKE,ROUSH,2,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,ROYAL TRUCK & EQUIPMENT,10,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,SAFARI CONDO,2,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,SETRA,20,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,SHASTA,5,0,0.0,,,2,0,0.0
+raw__logistic,frozen_threshold,MAKE,SKEETER,2,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,SKINNY GUY,1,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,SMEAL,6,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,SPARTAN,18,0,0.0,,,3,0,0.0
+raw__logistic,frozen_threshold,MAKE,SPARTAN FIRE,39,0,0.0,,,4,0,0.0
+raw__logistic,frozen_threshold,MAKE,STARCRAFT BUS,3,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,STARCRAFT RV TT,8,0,0.0,,,3,0,0.0
+raw__logistic,frozen_threshold,MAKE,STORYTELLER OVERLAND,18,0,0.0,,,6,0,0.0
+raw__logistic,frozen_threshold,MAKE,SUBARU,29,0,0.0,,,10,0,0.0
+raw__logistic,frozen_threshold,MAKE,SUPREME,2,0,0.0,,,2,0,0.0
+raw__logistic,frozen_threshold,MAKE,SUTPHEN,1,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,SUZUKI,11,0,0.0,,,2,0,0.0
+raw__logistic,frozen_threshold,MAKE,TEKO,10,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,TEMSA,29,0,0.0,,,5,0,0.0
+raw__logistic,frozen_threshold,MAKE,TERBERG BENSCHOP B.V.,2,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,TEREX,93,0,0.0,,,5,0,0.0
+raw__logistic,frozen_threshold,MAKE,TEREX ADVANCE,1,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,TESLA,95,22,0.23157894736842105,11.863636363636363,13.5,17,3,0.17647058823529413
+raw__logistic,frozen_threshold,MAKE,THOMAS BUILT BUSES,62,0,0.0,,,21,0,0.0
+raw__logistic,frozen_threshold,MAKE,THOR MOTOR COACH,99,0,0.0,,,7,0,0.0
+raw__logistic,frozen_threshold,MAKE,TICO,11,0,0.0,,,2,0,0.0
+raw__logistic,frozen_threshold,MAKE,TIFFIN,78,0,0.0,,,11,0,0.0
+raw__logistic,frozen_threshold,MAKE,TOYOTA,232,2,0.008620689655172414,25.0,25.0,41,2,0.04878048780487805
+raw__logistic,frozen_threshold,MAKE,TRAILS WEST,1,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,TRAILSTAR,2,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,TRANSCRAFT,5,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,TRIPLE E,3,0,0.0,,,2,0,0.0
+raw__logistic,frozen_threshold,MAKE,TRIPLE E RV,1,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,TRIUMPH,35,0,0.0,,,5,0,0.0
+raw__logistic,frozen_threshold,MAKE,TUFF TRAILER USA,4,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,TURTLE TOP,2,0,0.0,,,2,0,0.0
+raw__logistic,frozen_threshold,MAKE,UTILIMASTER,40,0,0.0,,,9,0,0.0
+raw__logistic,frozen_threshold,MAKE,VAN HOOL,53,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,VANGUARD,3,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,VANLEIGH,4,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,VERMEER,44,0,0.0,,,3,0,0.0
+raw__logistic,frozen_threshold,MAKE,VESPA,3,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,VINFAST,3,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,VIRNIG,4,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,VM,2,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,VOLKSWAGEN,75,7,0.09333333333333334,15.571428571428571,18.0,25,5,0.2
+raw__logistic,frozen_threshold,MAKE,VOLVO,213,9,0.04225352112676056,22.555555555555557,22.0,35,3,0.08571428571428572
+raw__logistic,frozen_threshold,MAKE,VOLVO BUS,20,0,0.0,,,2,0,0.0
+raw__logistic,frozen_threshold,MAKE,WABASH,15,0,0.0,,,8,0,0.0
+raw__logistic,frozen_threshold,MAKE,WABASH NATIONAL,1,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,WANCO,2,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,WARTECH,4,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,WESTERN STAR,64,0,0.0,,,8,0,0.0
+raw__logistic,frozen_threshold,MAKE,WHEELED COACH,2,0,0.0,,,1,0,0.0
+raw__logistic,frozen_threshold,MAKE,WINNEBAGO,132,1,0.007575757575757576,21.0,21.0,22,1,0.045454545454545456
+raw__logistic,frozen_threshold,MAKE,YAMAHA,48,0,0.0,,,5,0,0.0
+raw__logistic,frozen_threshold,MAKE,ZEEKR,6,0,0.0,,,4,0,0.0
+raw__logistic,frozen_threshold,MAKE,ZERO,18,0,0.0,,,4,0,0.0
+raw__logistic,threshold_recent_recorded,COMPONENT_FAMILY,AIR BAGS,374,2,0.0053475935828877,21.5,21.5,63,2,0.031746031746031744
+raw__logistic,threshold_recent_recorded,COMPONENT_FAMILY,BACK OVER PREVENTION,952,36,0.037815126050420166,20.166666666666668,22.0,96,17,0.17708333333333334
+raw__logistic,threshold_recent_recorded,COMPONENT_FAMILY,CHILD SEAT,2,0,0.0,,,2,0,0.0
+raw__logistic,threshold_recent_recorded,COMPONENT_FAMILY,COMMUNICATION,7,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,COMPONENT_FAMILY,ELECTRICAL SYSTEM,2078,73,0.03512993262752647,13.876712328767123,13.0,317,32,0.10094637223974763
+raw__logistic,threshold_recent_recorded,COMPONENT_FAMILY,ELECTRONIC STABILITY CONTROL (ESC),188,0,0.0,,,16,0,0.0
+raw__logistic,threshold_recent_recorded,COMPONENT_FAMILY,ENGINE AND COOLING,310,1,0.0032258064516129032,10.0,10.0,62,1,0.016129032258064516
+raw__logistic,threshold_recent_recorded,COMPONENT_FAMILY,EQUIPMENT,1358,1,0.0007363770250368188,29.0,29.0,254,1,0.003937007874015748
+raw__logistic,threshold_recent_recorded,COMPONENT_FAMILY,EQUIPMENT ADAPTIVE/MOBILITY,327,0,0.0,,,43,0,0.0
+raw__logistic,threshold_recent_recorded,COMPONENT_FAMILY,EXTERIOR LIGHTING,549,1,0.0018214936247723133,19.0,19.0,98,1,0.01020408163265306
+raw__logistic,threshold_recent_recorded,COMPONENT_FAMILY,FORWARD COLLISION AVOIDANCE,95,0,0.0,,,21,0,0.0
+raw__logistic,threshold_recent_recorded,COMPONENT_FAMILY,FUEL AND PROPULSION,422,6,0.014218009478672985,14.0,13.0,71,4,0.056338028169014086
+raw__logistic,threshold_recent_recorded,COMPONENT_FAMILY,INTERIOR LIGHTING,11,0,0.0,,,2,0,0.0
+raw__logistic,threshold_recent_recorded,COMPONENT_FAMILY,LANE DEPARTURE,7,0,0.0,,,3,0,0.0
+raw__logistic,threshold_recent_recorded,COMPONENT_FAMILY,LATCHES/LOCKS/LINKAGES,161,0,0.0,,,22,0,0.0
+raw__logistic,threshold_recent_recorded,COMPONENT_FAMILY,PARKING BRAKE,48,0,0.0,,,16,0,0.0
+raw__logistic,threshold_recent_recorded,COMPONENT_FAMILY,POWER TRAIN,370,7,0.01891891891891892,13.857142857142858,13.0,76,6,0.07894736842105263
+raw__logistic,threshold_recent_recorded,COMPONENT_FAMILY,SEAT BELTS,303,0,0.0,,,63,0,0.0
+raw__logistic,threshold_recent_recorded,COMPONENT_FAMILY,SEATS,211,0,0.0,,,59,0,0.0
+raw__logistic,threshold_recent_recorded,COMPONENT_FAMILY,SERVICE BRAKES,813,0,0.0,,,103,0,0.0
+raw__logistic,threshold_recent_recorded,COMPONENT_FAMILY,STEERING,317,0,0.0,,,53,0,0.0
+raw__logistic,threshold_recent_recorded,COMPONENT_FAMILY,STRUCTURE,882,3,0.003401360544217687,18.0,19.0,157,3,0.01910828025477707
+raw__logistic,threshold_recent_recorded,COMPONENT_FAMILY,SUSPENSION,316,0,0.0,,,56,0,0.0
+raw__logistic,threshold_recent_recorded,COMPONENT_FAMILY,TIRES,62,0,0.0,,,23,0,0.0
+raw__logistic,threshold_recent_recorded,COMPONENT_FAMILY,TRACTION CONTROL SYSTEM,2,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,COMPONENT_FAMILY,TRAILER HITCHES,39,0,0.0,,,10,0,0.0
+raw__logistic,threshold_recent_recorded,COMPONENT_FAMILY,VEHICLE SPEED CONTROL,110,0,0.0,,,8,0,0.0
+raw__logistic,threshold_recent_recorded,COMPONENT_FAMILY,VISIBILITY,385,0,0.0,,,50,0,0.0
+raw__logistic,threshold_recent_recorded,COMPONENT_FAMILY,WHEELS,89,0,0.0,,,21,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,ACP,3,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,ACURA,97,0,0.0,,,14,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,AIRSTREAM,17,0,0.0,,,3,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,ALEXIS FIRE EQUIPMENT,8,0,0.0,,,2,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,ALFA ROMEO,26,0,0.0,,,6,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,ALLIANCE RV,20,0,0.0,,,6,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,ALTEC,288,0,0.0,,,35,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,AMERICAN COACH,10,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,AMO,1,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,APRILIA,4,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,ARBOC,11,0,0.0,,,2,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,ARBOC SPECIALTY VEHICLES,23,0,0.0,,,4,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,ASTON MARTIN,19,0,0.0,,,6,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,ATC,34,0,0.0,,,5,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,AUDI,207,1,0.004830917874396135,18.0,18.0,20,1,0.05
+raw__logistic,threshold_recent_recorded,MAKE,AUTOCAR,98,0,0.0,,,18,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,BATTLE MOTORS,8,0,0.0,,,2,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,BENTLEY,10,0,0.0,,,5,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,BIG TEX,4,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,BLUE ARC,7,0,0.0,,,4,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,BLUE BIRD,108,0,0.0,,,22,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,BMW,317,3,0.00946372239747634,19.666666666666668,15.0,35,2,0.05714285714285714
+raw__logistic,threshold_recent_recorded,MAKE,BONTRAGER OUTDOORS,1,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,BOWLUS,7,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,BRAUN,29,0,0.0,,,5,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,BRAUN AMBULANCES,45,0,0.0,,,2,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,BRENNER,3,0,0.0,,,2,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,BRIGHTDROP,3,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,BRINKLEY RV,11,0,0.0,,,6,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,BUICK,10,0,0.0,,,4,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,BYD/RIDE,2,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,CADILLAC,81,0,0.0,,,20,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,CAN-AM,16,0,0.0,,,4,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,CARRY-ON,3,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,CEMEN TECH,22,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,CHEVROLET,181,1,0.0055248618784530384,11.0,11.0,45,1,0.022222222222222223
+raw__logistic,threshold_recent_recorded,MAKE,CHRYSLER,68,1,0.014705882352941176,25.0,25.0,13,1,0.07692307692307693
+raw__logistic,threshold_recent_recorded,MAKE,COACH AND EQUIPMENT,10,0,0.0,,,4,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,COACHMEN,42,0,0.0,,,11,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,CORNELL PUMP,2,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,CRESTLINE COACH,1,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,CRUISER,1,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,CUMMINS POWER GENERATION,2,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,CUSHMAN,4,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,CUSTOM TRUCK & BODY WORKS,1,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,DEMERS,16,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,DEMERS AMBULANCES,7,0,0.0,,,2,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,DENAGO EV,16,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,DIAMOND COACH,3,0,0.0,,,2,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,DODGE,38,0,0.0,,,12,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,DRV,2,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,DUCATI,40,0,0.0,,,4,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,DYNAMAX,8,0,0.0,,,4,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,E-ONE,16,0,0.0,,,3,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,E-Z-GO,2,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,EAST,6,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,EAST TO WEST,24,0,0.0,,,7,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,ELGIN,3,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,EMBER,8,0,0.0,,,4,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,ENDERA,5,0,0.0,,,2,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,ENTEGRA,62,0,0.0,,,18,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,ESCAPE,6,0,0.0,,,2,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,FARBER SPECIALTY,30,0,0.0,,,2,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,FCCC,55,0,0.0,,,5,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,FERRARA,1,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,FERRARI,10,0,0.0,,,3,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,FIAT,2,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,FLEETWOOD,35,0,0.0,,,7,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,FLY E-BIKE,6,0,0.0,,,2,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,FLY WING,1,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,FONTAINE,4,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,FORD,986,52,0.05273833671399594,17.826923076923077,16.5,213,25,0.11737089201877934
+raw__logistic,threshold_recent_recorded,MAKE,FOREST RIVER,240,1,0.004166666666666667,19.0,19.0,50,1,0.02
+raw__logistic,threshold_recent_recorded,MAKE,FOREST RIVER BUS,114,0,0.0,,,12,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,FORETRAVEL,13,0,0.0,,,4,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,FREIGHTLINER,94,0,0.0,,,13,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,FRONTRUNNER,1,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,FWMOTO,2,0,0.0,,,2,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,GASGAS,6,0,0.0,,,2,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,GEM,32,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,GENESIS,64,0,0.0,,,10,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,GENESIS SUPREME,1,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,GILLIG,27,0,0.0,,,8,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,GLAVAL BUS,2,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,GMC,88,0,0.0,,,28,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,GRAND DESIGN,69,1,0.014492753623188406,29.0,29.0,20,1,0.05
+raw__logistic,threshold_recent_recorded,MAKE,GREAT DANE,10,0,0.0,,,7,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,GRECH,22,0,0.0,,,2,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,GREENPOWER,33,0,0.0,,,3,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,GULF STREAM,2,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,HARBINGER,1,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,HARBINGER MOTORS,1,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,HARLEY-DAVIDSON,58,0,0.0,,,5,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,HEARTLAND,15,0,0.0,,,6,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,HEIL,26,0,0.0,,,7,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,HEXAGON PURUS,2,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,HIGHLAND RIDGE FW,1,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,HIGHLAND RIDGE TT,7,0,0.0,,,2,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,HINO,35,0,0.0,,,2,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,HOLIDAY RAMBLER,27,0,0.0,,,5,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,HONDA,234,2,0.008547008547008548,23.5,23.5,34,2,0.058823529411764705
+raw__logistic,threshold_recent_recorded,MAKE,HORTON,6,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,HUSQVARNA,20,0,0.0,,,5,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,HYUNDAI,122,4,0.03278688524590164,2.5,2.5,35,2,0.05714285714285714
+raw__logistic,threshold_recent_recorded,MAKE,HYUNDAI TRANSLEAD,1,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,IC BUS,97,0,0.0,,,23,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,ICON EV,24,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,INDIAN,5,0,0.0,,,2,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,INEOS,1,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,INFINITI,25,0,0.0,,,4,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,INTERNATIONAL,146,0,0.0,,,16,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,ISUZU,27,0,0.0,,,5,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,ITASCA,1,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,JAGUAR,25,0,0.0,,,6,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,JAYCO,32,0,0.0,,,12,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,JAYCO FIFTH WHEEL,11,0,0.0,,,6,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,JAYCO TRAVEL TRAILER,4,0,0.0,,,3,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,JEEP,151,10,0.06622516556291391,24.3,29.0,31,4,0.12903225806451613
+raw__logistic,threshold_recent_recorded,MAKE,KALMAR,13,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,KAWASAKI,13,0,0.0,,,6,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,KENWORTH,107,0,0.0,,,12,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,KEYSTONE,62,0,0.0,,,15,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,KIA,104,2,0.019230769230769232,13.0,13.0,22,2,0.09090909090909091
+raw__logistic,threshold_recent_recorded,MAKE,KME,12,0,0.0,,,3,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,KOENIGSEGG,2,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,KTM,21,0,0.0,,,5,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,KZRV,4,0,0.0,,,3,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,LAMBORGHINI,11,0,0.0,,,4,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,LAND ROVER,142,1,0.007042253521126761,15.0,15.0,22,1,0.045454545454545456
+raw__logistic,threshold_recent_recorded,MAKE,LEXUS,137,0,0.0,,,17,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,LINCOLN,262,6,0.022900763358778626,24.333333333333332,30.0,72,2,0.027777777777777776
+raw__logistic,threshold_recent_recorded,MAKE,LODE KING,24,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,LUCID,34,1,0.029411764705882353,12.0,12.0,9,1,0.1111111111111111
+raw__logistic,threshold_recent_recorded,MAKE,MAC TRAILERS,3,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,MACK,113,0,0.0,,,24,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,MAGIC TILT,2,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,MALIBU BOATS,6,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,MARION,1,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,MARION BODY WORKS,1,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,MASERATI,31,0,0.0,,,3,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,MAZDA,19,0,0.0,,,7,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,MCI,403,0,0.0,,,5,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,MCLAREN,30,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,MCNEILUS,9,0,0.0,,,3,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,MERCEDES BENZ,18,0,0.0,,,2,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,MERCEDES-BENZ,383,3,0.007832898172323759,9.333333333333334,5.0,43,2,0.046511627906976744
+raw__logistic,threshold_recent_recorded,MAKE,MERCEDES-MAYBACH,21,0,0.0,,,9,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,MICRO BIRD,182,0,0.0,,,22,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,MIDWEST AUTOMOTIVE DESIGN,68,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,MIDWEST FIRE,5,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,MINI,12,0,0.0,,,3,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,MITSUBISHI,33,0,0.0,,,4,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,MITSUBISHI FUSO,10,0,0.0,,,4,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,MOTIV,102,0,0.0,,,5,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,NEW FLYER,446,0,0.0,,,8,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,NEW WAY,2,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,NEWELL,4,0,0.0,,,2,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,NEWMAR,35,0,0.0,,,6,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,NIKOLA,2,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,NISSAN,63,1,0.015873015873015872,10.0,10.0,23,1,0.043478260869565216
+raw__logistic,threshold_recent_recorded,MAKE,NOVA BUS,107,0,0.0,,,19,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,NUCAMP,8,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,ORANGE EV,85,0,0.0,,,10,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,OSHKOSH,17,0,0.0,,,7,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,PALFINGER,18,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,PALOMINO,1,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,PEBBLE,1,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,PETERBILT,107,0,0.0,,,13,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,PIAGGIO,4,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,PIERCE,101,0,0.0,,,2,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,POLESTAR,17,2,0.11764705882352941,19.0,19.0,8,2,0.25
+raw__logistic,threshold_recent_recorded,MAKE,PORSCHE,55,0,0.0,,,9,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,PREMIER TRALER,2,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,PREVOST,121,0,0.0,,,8,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,PRIME TIME,1,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,RAM,172,16,0.09302325581395349,8.125,8.0,30,5,0.16666666666666666
+raw__logistic,threshold_recent_recorded,MAKE,READING TRUCK EQUIPMENT,1,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,REMOTE VANS,4,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,RENEGADE,6,0,0.0,,,2,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,RIVIAN,54,0,0.0,,,11,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,ROAD RESCUE,6,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,ROADTREK,20,0,0.0,,,2,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,ROLLS-ROYCE,16,0,0.0,,,2,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,ROSENBAUER,23,0,0.0,,,3,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,ROSSMONSTER,9,0,0.0,,,2,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,ROUSH,2,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,ROYAL TRUCK & EQUIPMENT,10,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,SAFARI CONDO,2,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,SETRA,20,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,SHASTA,5,0,0.0,,,2,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,SKEETER,2,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,SKINNY GUY,1,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,SMEAL,6,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,SPARTAN,18,0,0.0,,,3,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,SPARTAN FIRE,39,0,0.0,,,4,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,STARCRAFT BUS,3,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,STARCRAFT RV TT,8,0,0.0,,,3,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,STORYTELLER OVERLAND,18,0,0.0,,,6,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,SUBARU,29,0,0.0,,,10,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,SUPREME,2,0,0.0,,,2,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,SUTPHEN,1,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,SUZUKI,11,0,0.0,,,2,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,TEKO,10,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,TEMSA,29,0,0.0,,,5,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,TERBERG BENSCHOP B.V.,2,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,TEREX,93,0,0.0,,,5,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,TEREX ADVANCE,1,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,TESLA,95,13,0.1368421052631579,9.615384615384615,5.0,17,3,0.17647058823529413
+raw__logistic,threshold_recent_recorded,MAKE,THOMAS BUILT BUSES,62,0,0.0,,,21,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,THOR MOTOR COACH,99,0,0.0,,,7,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,TICO,11,0,0.0,,,2,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,TIFFIN,78,0,0.0,,,11,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,TOYOTA,232,1,0.004310344827586207,22.0,22.0,41,1,0.024390243902439025
+raw__logistic,threshold_recent_recorded,MAKE,TRAILS WEST,1,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,TRAILSTAR,2,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,TRANSCRAFT,5,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,TRIPLE E,3,0,0.0,,,2,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,TRIPLE E RV,1,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,TRIUMPH,35,0,0.0,,,5,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,TUFF TRAILER USA,4,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,TURTLE TOP,2,0,0.0,,,2,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,UTILIMASTER,40,0,0.0,,,9,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,VAN HOOL,53,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,VANGUARD,3,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,VANLEIGH,4,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,VERMEER,44,0,0.0,,,3,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,VESPA,3,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,VINFAST,3,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,VIRNIG,4,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,VM,2,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,VOLKSWAGEN,75,6,0.08,15.166666666666666,19.0,25,5,0.2
+raw__logistic,threshold_recent_recorded,MAKE,VOLVO,213,2,0.009389671361502348,22.0,22.0,35,1,0.02857142857142857
+raw__logistic,threshold_recent_recorded,MAKE,VOLVO BUS,20,0,0.0,,,2,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,WABASH,15,0,0.0,,,8,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,WABASH NATIONAL,1,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,WANCO,2,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,WARTECH,4,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,WESTERN STAR,64,0,0.0,,,8,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,WHEELED COACH,2,0,0.0,,,1,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,WINNEBAGO,132,0,0.0,,,22,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,YAMAHA,48,0,0.0,,,5,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,ZEEKR,6,0,0.0,,,4,0,0.0
+raw__logistic,threshold_recent_recorded,MAKE,ZERO,18,0,0.0,,,4,0,0.0
+enriched__logistic,frozen_threshold,COMPONENT_FAMILY,AIR BAGS,374,0,0.0,,,63,0,0.0
+enriched__logistic,frozen_threshold,COMPONENT_FAMILY,BACK OVER PREVENTION,952,33,0.03466386554621849,21.272727272727273,26.0,96,11,0.11458333333333333
+enriched__logistic,frozen_threshold,COMPONENT_FAMILY,CHILD SEAT,2,0,0.0,,,2,0,0.0
+enriched__logistic,frozen_threshold,COMPONENT_FAMILY,COMMUNICATION,7,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,COMPONENT_FAMILY,ELECTRICAL SYSTEM,2078,37,0.0178055822906641,15.405405405405405,16.0,317,18,0.056782334384858045
+enriched__logistic,frozen_threshold,COMPONENT_FAMILY,ELECTRONIC STABILITY CONTROL (ESC),188,0,0.0,,,16,0,0.0
+enriched__logistic,frozen_threshold,COMPONENT_FAMILY,ENGINE AND COOLING,310,4,0.012903225806451613,15.25,16.5,62,3,0.04838709677419355
+enriched__logistic,frozen_threshold,COMPONENT_FAMILY,EQUIPMENT,1358,0,0.0,,,254,0,0.0
+enriched__logistic,frozen_threshold,COMPONENT_FAMILY,EQUIPMENT ADAPTIVE/MOBILITY,327,0,0.0,,,43,0,0.0
+enriched__logistic,frozen_threshold,COMPONENT_FAMILY,EXTERIOR LIGHTING,549,1,0.0018214936247723133,19.0,19.0,98,1,0.01020408163265306
+enriched__logistic,frozen_threshold,COMPONENT_FAMILY,FORWARD COLLISION AVOIDANCE,95,1,0.010526315789473684,17.0,17.0,21,1,0.047619047619047616
+enriched__logistic,frozen_threshold,COMPONENT_FAMILY,FUEL AND PROPULSION,422,2,0.004739336492890996,16.5,16.5,71,2,0.028169014084507043
+enriched__logistic,frozen_threshold,COMPONENT_FAMILY,INTERIOR LIGHTING,11,0,0.0,,,2,0,0.0
+enriched__logistic,frozen_threshold,COMPONENT_FAMILY,LANE DEPARTURE,7,0,0.0,,,3,0,0.0
+enriched__logistic,frozen_threshold,COMPONENT_FAMILY,LATCHES/LOCKS/LINKAGES,161,0,0.0,,,22,0,0.0
+enriched__logistic,frozen_threshold,COMPONENT_FAMILY,PARKING BRAKE,48,0,0.0,,,16,0,0.0
+enriched__logistic,frozen_threshold,COMPONENT_FAMILY,POWER TRAIN,370,4,0.010810810810810811,16.25,18.0,76,3,0.039473684210526314
+enriched__logistic,frozen_threshold,COMPONENT_FAMILY,SEAT BELTS,303,0,0.0,,,63,0,0.0
+enriched__logistic,frozen_threshold,COMPONENT_FAMILY,SEATS,211,0,0.0,,,59,0,0.0
+enriched__logistic,frozen_threshold,COMPONENT_FAMILY,SERVICE BRAKES,813,1,0.0012300123001230013,8.0,8.0,103,1,0.009708737864077669
+enriched__logistic,frozen_threshold,COMPONENT_FAMILY,STEERING,317,1,0.0031545741324921135,13.0,13.0,53,1,0.018867924528301886
+enriched__logistic,frozen_threshold,COMPONENT_FAMILY,STRUCTURE,882,0,0.0,,,157,0,0.0
+enriched__logistic,frozen_threshold,COMPONENT_FAMILY,SUSPENSION,316,0,0.0,,,56,0,0.0
+enriched__logistic,frozen_threshold,COMPONENT_FAMILY,TIRES,62,0,0.0,,,23,0,0.0
+enriched__logistic,frozen_threshold,COMPONENT_FAMILY,TRACTION CONTROL SYSTEM,2,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,COMPONENT_FAMILY,TRAILER HITCHES,39,0,0.0,,,10,0,0.0
+enriched__logistic,frozen_threshold,COMPONENT_FAMILY,VEHICLE SPEED CONTROL,110,0,0.0,,,8,0,0.0
+enriched__logistic,frozen_threshold,COMPONENT_FAMILY,VISIBILITY,385,0,0.0,,,50,0,0.0
+enriched__logistic,frozen_threshold,COMPONENT_FAMILY,WHEELS,89,0,0.0,,,21,0,0.0
+enriched__logistic,frozen_threshold,MAKE,ACP,3,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,ACURA,97,0,0.0,,,14,0,0.0
+enriched__logistic,frozen_threshold,MAKE,AIRSTREAM,17,0,0.0,,,3,0,0.0
+enriched__logistic,frozen_threshold,MAKE,ALEXIS FIRE EQUIPMENT,8,0,0.0,,,2,0,0.0
+enriched__logistic,frozen_threshold,MAKE,ALFA ROMEO,26,0,0.0,,,6,0,0.0
+enriched__logistic,frozen_threshold,MAKE,ALLIANCE RV,20,0,0.0,,,6,0,0.0
+enriched__logistic,frozen_threshold,MAKE,ALTEC,288,0,0.0,,,35,0,0.0
+enriched__logistic,frozen_threshold,MAKE,AMERICAN COACH,10,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,AMO,1,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,APRILIA,4,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,ARBOC,11,0,0.0,,,2,0,0.0
+enriched__logistic,frozen_threshold,MAKE,ARBOC SPECIALTY VEHICLES,23,0,0.0,,,4,0,0.0
+enriched__logistic,frozen_threshold,MAKE,ASTON MARTIN,19,0,0.0,,,6,0,0.0
+enriched__logistic,frozen_threshold,MAKE,ATC,34,0,0.0,,,5,0,0.0
+enriched__logistic,frozen_threshold,MAKE,AUDI,207,0,0.0,,,20,0,0.0
+enriched__logistic,frozen_threshold,MAKE,AUTOCAR,98,0,0.0,,,18,0,0.0
+enriched__logistic,frozen_threshold,MAKE,BATTLE MOTORS,8,0,0.0,,,2,0,0.0
+enriched__logistic,frozen_threshold,MAKE,BENTLEY,10,0,0.0,,,5,0,0.0
+enriched__logistic,frozen_threshold,MAKE,BIG TEX,4,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,BLUE ARC,7,0,0.0,,,4,0,0.0
+enriched__logistic,frozen_threshold,MAKE,BLUE BIRD,108,0,0.0,,,22,0,0.0
+enriched__logistic,frozen_threshold,MAKE,BMW,317,1,0.0031545741324921135,15.0,15.0,35,1,0.02857142857142857
+enriched__logistic,frozen_threshold,MAKE,BONTRAGER OUTDOORS,1,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,BOWLUS,7,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,BRAUN,29,0,0.0,,,5,0,0.0
+enriched__logistic,frozen_threshold,MAKE,BRAUN AMBULANCES,45,0,0.0,,,2,0,0.0
+enriched__logistic,frozen_threshold,MAKE,BRENNER,3,0,0.0,,,2,0,0.0
+enriched__logistic,frozen_threshold,MAKE,BRIGHTDROP,3,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,BRINKLEY RV,11,0,0.0,,,6,0,0.0
+enriched__logistic,frozen_threshold,MAKE,BUICK,10,0,0.0,,,4,0,0.0
+enriched__logistic,frozen_threshold,MAKE,BYD/RIDE,2,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,CADILLAC,81,0,0.0,,,20,0,0.0
+enriched__logistic,frozen_threshold,MAKE,CAN-AM,16,0,0.0,,,4,0,0.0
+enriched__logistic,frozen_threshold,MAKE,CARRY-ON,3,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,CEMEN TECH,22,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,CHEVROLET,181,2,0.011049723756906077,20.0,20.0,45,2,0.044444444444444446
+enriched__logistic,frozen_threshold,MAKE,CHRYSLER,68,0,0.0,,,13,0,0.0
+enriched__logistic,frozen_threshold,MAKE,COACH AND EQUIPMENT,10,0,0.0,,,4,0,0.0
+enriched__logistic,frozen_threshold,MAKE,COACHMEN,42,0,0.0,,,11,0,0.0
+enriched__logistic,frozen_threshold,MAKE,CORNELL PUMP,2,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,CRESTLINE COACH,1,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,CRUISER,1,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,CUMMINS POWER GENERATION,2,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,CUSHMAN,4,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,CUSTOM TRUCK & BODY WORKS,1,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,DEMERS,16,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,DEMERS AMBULANCES,7,0,0.0,,,2,0,0.0
+enriched__logistic,frozen_threshold,MAKE,DENAGO EV,16,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,DIAMOND COACH,3,0,0.0,,,2,0,0.0
+enriched__logistic,frozen_threshold,MAKE,DODGE,38,0,0.0,,,12,0,0.0
+enriched__logistic,frozen_threshold,MAKE,DRV,2,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,DUCATI,40,0,0.0,,,4,0,0.0
+enriched__logistic,frozen_threshold,MAKE,DYNAMAX,8,0,0.0,,,4,0,0.0
+enriched__logistic,frozen_threshold,MAKE,E-ONE,16,0,0.0,,,3,0,0.0
+enriched__logistic,frozen_threshold,MAKE,E-Z-GO,2,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,EAST,6,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,EAST TO WEST,24,0,0.0,,,7,0,0.0
+enriched__logistic,frozen_threshold,MAKE,ELGIN,3,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,EMBER,8,0,0.0,,,4,0,0.0
+enriched__logistic,frozen_threshold,MAKE,ENDERA,5,0,0.0,,,2,0,0.0
+enriched__logistic,frozen_threshold,MAKE,ENTEGRA,62,0,0.0,,,18,0,0.0
+enriched__logistic,frozen_threshold,MAKE,ESCAPE,6,0,0.0,,,2,0,0.0
+enriched__logistic,frozen_threshold,MAKE,FARBER SPECIALTY,30,0,0.0,,,2,0,0.0
+enriched__logistic,frozen_threshold,MAKE,FCCC,55,0,0.0,,,5,0,0.0
+enriched__logistic,frozen_threshold,MAKE,FERRARA,1,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,FERRARI,10,0,0.0,,,3,0,0.0
+enriched__logistic,frozen_threshold,MAKE,FIAT,2,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,FLEETWOOD,35,0,0.0,,,7,0,0.0
+enriched__logistic,frozen_threshold,MAKE,FLY E-BIKE,6,0,0.0,,,2,0,0.0
+enriched__logistic,frozen_threshold,MAKE,FLY WING,1,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,FONTAINE,4,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,FORD,986,27,0.02738336713995943,19.703703703703702,19.0,213,15,0.07042253521126761
+enriched__logistic,frozen_threshold,MAKE,FOREST RIVER,240,0,0.0,,,50,0,0.0
+enriched__logistic,frozen_threshold,MAKE,FOREST RIVER BUS,114,0,0.0,,,12,0,0.0
+enriched__logistic,frozen_threshold,MAKE,FORETRAVEL,13,0,0.0,,,4,0,0.0
+enriched__logistic,frozen_threshold,MAKE,FREIGHTLINER,94,1,0.010638297872340425,8.0,8.0,13,1,0.07692307692307693
+enriched__logistic,frozen_threshold,MAKE,FRONTRUNNER,1,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,FWMOTO,2,0,0.0,,,2,0,0.0
+enriched__logistic,frozen_threshold,MAKE,GASGAS,6,0,0.0,,,2,0,0.0
+enriched__logistic,frozen_threshold,MAKE,GEM,32,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,GENESIS,64,0,0.0,,,10,0,0.0
+enriched__logistic,frozen_threshold,MAKE,GENESIS SUPREME,1,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,GILLIG,27,0,0.0,,,8,0,0.0
+enriched__logistic,frozen_threshold,MAKE,GLAVAL BUS,2,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,GMC,88,1,0.011363636363636364,23.0,23.0,28,1,0.03571428571428571
+enriched__logistic,frozen_threshold,MAKE,GRAND DESIGN,69,0,0.0,,,20,0,0.0
+enriched__logistic,frozen_threshold,MAKE,GREAT DANE,10,0,0.0,,,7,0,0.0
+enriched__logistic,frozen_threshold,MAKE,GRECH,22,0,0.0,,,2,0,0.0
+enriched__logistic,frozen_threshold,MAKE,GREENPOWER,33,0,0.0,,,3,0,0.0
+enriched__logistic,frozen_threshold,MAKE,GULF STREAM,2,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,HARBINGER,1,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,HARBINGER MOTORS,1,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,HARLEY-DAVIDSON,58,0,0.0,,,5,0,0.0
+enriched__logistic,frozen_threshold,MAKE,HEARTLAND,15,0,0.0,,,6,0,0.0
+enriched__logistic,frozen_threshold,MAKE,HEIL,26,0,0.0,,,7,0,0.0
+enriched__logistic,frozen_threshold,MAKE,HEXAGON PURUS,2,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,HIGHLAND RIDGE FW,1,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,HIGHLAND RIDGE TT,7,0,0.0,,,2,0,0.0
+enriched__logistic,frozen_threshold,MAKE,HINO,35,0,0.0,,,2,0,0.0
+enriched__logistic,frozen_threshold,MAKE,HOLIDAY RAMBLER,27,0,0.0,,,5,0,0.0
+enriched__logistic,frozen_threshold,MAKE,HONDA,234,0,0.0,,,34,0,0.0
+enriched__logistic,frozen_threshold,MAKE,HORTON,6,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,HUSQVARNA,20,0,0.0,,,5,0,0.0
+enriched__logistic,frozen_threshold,MAKE,HYUNDAI,122,2,0.01639344262295082,10.5,10.5,35,2,0.05714285714285714
+enriched__logistic,frozen_threshold,MAKE,HYUNDAI TRANSLEAD,1,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,IC BUS,97,0,0.0,,,23,0,0.0
+enriched__logistic,frozen_threshold,MAKE,ICON EV,24,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,INDIAN,5,0,0.0,,,2,0,0.0
+enriched__logistic,frozen_threshold,MAKE,INEOS,1,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,INFINITI,25,0,0.0,,,4,0,0.0
+enriched__logistic,frozen_threshold,MAKE,INTERNATIONAL,146,0,0.0,,,16,0,0.0
+enriched__logistic,frozen_threshold,MAKE,ISUZU,27,0,0.0,,,5,0,0.0
+enriched__logistic,frozen_threshold,MAKE,ITASCA,1,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,JAGUAR,25,0,0.0,,,6,0,0.0
+enriched__logistic,frozen_threshold,MAKE,JAYCO,32,0,0.0,,,12,0,0.0
+enriched__logistic,frozen_threshold,MAKE,JAYCO FIFTH WHEEL,11,0,0.0,,,6,0,0.0
+enriched__logistic,frozen_threshold,MAKE,JAYCO TRAVEL TRAILER,4,0,0.0,,,3,0,0.0
+enriched__logistic,frozen_threshold,MAKE,JEEP,151,5,0.033112582781456956,24.4,29.0,31,2,0.06451612903225806
+enriched__logistic,frozen_threshold,MAKE,KALMAR,13,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,KAWASAKI,13,0,0.0,,,6,0,0.0
+enriched__logistic,frozen_threshold,MAKE,KENWORTH,107,0,0.0,,,12,0,0.0
+enriched__logistic,frozen_threshold,MAKE,KEYSTONE,62,0,0.0,,,15,0,0.0
+enriched__logistic,frozen_threshold,MAKE,KIA,104,0,0.0,,,22,0,0.0
+enriched__logistic,frozen_threshold,MAKE,KME,12,0,0.0,,,3,0,0.0
+enriched__logistic,frozen_threshold,MAKE,KOENIGSEGG,2,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,KTM,21,0,0.0,,,5,0,0.0
+enriched__logistic,frozen_threshold,MAKE,KZRV,4,0,0.0,,,3,0,0.0
+enriched__logistic,frozen_threshold,MAKE,LAMBORGHINI,11,0,0.0,,,4,0,0.0
+enriched__logistic,frozen_threshold,MAKE,LAND ROVER,142,0,0.0,,,22,0,0.0
+enriched__logistic,frozen_threshold,MAKE,LEXUS,137,0,0.0,,,17,0,0.0
+enriched__logistic,frozen_threshold,MAKE,LINCOLN,262,15,0.05725190839694656,23.133333333333333,26.0,72,4,0.05555555555555555
+enriched__logistic,frozen_threshold,MAKE,LODE KING,24,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,LUCID,34,0,0.0,,,9,0,0.0
+enriched__logistic,frozen_threshold,MAKE,MAC TRAILERS,3,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,MACK,113,0,0.0,,,24,0,0.0
+enriched__logistic,frozen_threshold,MAKE,MAGIC TILT,2,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,MALIBU BOATS,6,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,MARION,1,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,MARION BODY WORKS,1,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,MASERATI,31,0,0.0,,,3,0,0.0
+enriched__logistic,frozen_threshold,MAKE,MAZDA,19,0,0.0,,,7,0,0.0
+enriched__logistic,frozen_threshold,MAKE,MCI,403,0,0.0,,,5,0,0.0
+enriched__logistic,frozen_threshold,MAKE,MCLAREN,30,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,MCNEILUS,9,0,0.0,,,3,0,0.0
+enriched__logistic,frozen_threshold,MAKE,MERCEDES BENZ,18,0,0.0,,,2,0,0.0
+enriched__logistic,frozen_threshold,MAKE,MERCEDES-BENZ,383,0,0.0,,,43,0,0.0
+enriched__logistic,frozen_threshold,MAKE,MERCEDES-MAYBACH,21,0,0.0,,,9,0,0.0
+enriched__logistic,frozen_threshold,MAKE,MICRO BIRD,182,0,0.0,,,22,0,0.0
+enriched__logistic,frozen_threshold,MAKE,MIDWEST AUTOMOTIVE DESIGN,68,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,MIDWEST FIRE,5,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,MINI,12,0,0.0,,,3,0,0.0
+enriched__logistic,frozen_threshold,MAKE,MITSUBISHI,33,0,0.0,,,4,0,0.0
+enriched__logistic,frozen_threshold,MAKE,MITSUBISHI FUSO,10,0,0.0,,,4,0,0.0
+enriched__logistic,frozen_threshold,MAKE,MOTIV,102,0,0.0,,,5,0,0.0
+enriched__logistic,frozen_threshold,MAKE,NEW FLYER,446,0,0.0,,,8,0,0.0
+enriched__logistic,frozen_threshold,MAKE,NEW WAY,2,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,NEWELL,4,0,0.0,,,2,0,0.0
+enriched__logistic,frozen_threshold,MAKE,NEWMAR,35,0,0.0,,,6,0,0.0
+enriched__logistic,frozen_threshold,MAKE,NIKOLA,2,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,NISSAN,63,1,0.015873015873015872,10.0,10.0,23,1,0.043478260869565216
+enriched__logistic,frozen_threshold,MAKE,NOVA BUS,107,0,0.0,,,19,0,0.0
+enriched__logistic,frozen_threshold,MAKE,NUCAMP,8,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,ORANGE EV,85,0,0.0,,,10,0,0.0
+enriched__logistic,frozen_threshold,MAKE,OSHKOSH,17,0,0.0,,,7,0,0.0
+enriched__logistic,frozen_threshold,MAKE,PALFINGER,18,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,PALOMINO,1,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,PEBBLE,1,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,PETERBILT,107,0,0.0,,,13,0,0.0
+enriched__logistic,frozen_threshold,MAKE,PIAGGIO,4,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,PIERCE,101,0,0.0,,,2,0,0.0
+enriched__logistic,frozen_threshold,MAKE,POLESTAR,17,5,0.29411764705882354,16.0,14.0,8,2,0.25
+enriched__logistic,frozen_threshold,MAKE,PORSCHE,55,0,0.0,,,9,0,0.0
+enriched__logistic,frozen_threshold,MAKE,PREMIER TRALER,2,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,PREVOST,121,0,0.0,,,8,0,0.0
+enriched__logistic,frozen_threshold,MAKE,PRIME TIME,1,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,RAM,172,7,0.040697674418604654,10.0,8.0,30,4,0.13333333333333333
+enriched__logistic,frozen_threshold,MAKE,READING TRUCK EQUIPMENT,1,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,REMOTE VANS,4,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,RENEGADE,6,0,0.0,,,2,0,0.0
+enriched__logistic,frozen_threshold,MAKE,RIVIAN,54,0,0.0,,,11,0,0.0
+enriched__logistic,frozen_threshold,MAKE,ROAD RESCUE,6,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,ROADTREK,20,0,0.0,,,2,0,0.0
+enriched__logistic,frozen_threshold,MAKE,ROLLS-ROYCE,16,0,0.0,,,2,0,0.0
+enriched__logistic,frozen_threshold,MAKE,ROSENBAUER,23,0,0.0,,,3,0,0.0
+enriched__logistic,frozen_threshold,MAKE,ROSSMONSTER,9,0,0.0,,,2,0,0.0
+enriched__logistic,frozen_threshold,MAKE,ROUSH,2,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,ROYAL TRUCK & EQUIPMENT,10,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,SAFARI CONDO,2,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,SETRA,20,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,SHASTA,5,0,0.0,,,2,0,0.0
+enriched__logistic,frozen_threshold,MAKE,SKEETER,2,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,SKINNY GUY,1,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,SMEAL,6,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,SPARTAN,18,0,0.0,,,3,0,0.0
+enriched__logistic,frozen_threshold,MAKE,SPARTAN FIRE,39,0,0.0,,,4,0,0.0
+enriched__logistic,frozen_threshold,MAKE,STARCRAFT BUS,3,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,STARCRAFT RV TT,8,0,0.0,,,3,0,0.0
+enriched__logistic,frozen_threshold,MAKE,STORYTELLER OVERLAND,18,0,0.0,,,6,0,0.0
+enriched__logistic,frozen_threshold,MAKE,SUBARU,29,0,0.0,,,10,0,0.0
+enriched__logistic,frozen_threshold,MAKE,SUPREME,2,0,0.0,,,2,0,0.0
+enriched__logistic,frozen_threshold,MAKE,SUTPHEN,1,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,SUZUKI,11,0,0.0,,,2,0,0.0
+enriched__logistic,frozen_threshold,MAKE,TEKO,10,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,TEMSA,29,0,0.0,,,5,0,0.0
+enriched__logistic,frozen_threshold,MAKE,TERBERG BENSCHOP B.V.,2,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,TEREX,93,0,0.0,,,5,0,0.0
+enriched__logistic,frozen_threshold,MAKE,TEREX ADVANCE,1,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,TESLA,95,13,0.1368421052631579,12.615384615384615,18.0,17,3,0.17647058823529413
+enriched__logistic,frozen_threshold,MAKE,THOMAS BUILT BUSES,62,0,0.0,,,21,0,0.0
+enriched__logistic,frozen_threshold,MAKE,THOR MOTOR COACH,99,0,0.0,,,7,0,0.0
+enriched__logistic,frozen_threshold,MAKE,TICO,11,0,0.0,,,2,0,0.0
+enriched__logistic,frozen_threshold,MAKE,TIFFIN,78,0,0.0,,,11,0,0.0
+enriched__logistic,frozen_threshold,MAKE,TOYOTA,232,1,0.004310344827586207,5.0,5.0,41,1,0.024390243902439025
+enriched__logistic,frozen_threshold,MAKE,TRAILS WEST,1,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,TRAILSTAR,2,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,TRANSCRAFT,5,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,TRIPLE E,3,0,0.0,,,2,0,0.0
+enriched__logistic,frozen_threshold,MAKE,TRIPLE E RV,1,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,TRIUMPH,35,0,0.0,,,5,0,0.0
+enriched__logistic,frozen_threshold,MAKE,TUFF TRAILER USA,4,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,TURTLE TOP,2,0,0.0,,,2,0,0.0
+enriched__logistic,frozen_threshold,MAKE,UTILIMASTER,40,0,0.0,,,9,0,0.0
+enriched__logistic,frozen_threshold,MAKE,VAN HOOL,53,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,VANGUARD,3,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,VANLEIGH,4,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,VERMEER,44,0,0.0,,,3,0,0.0
+enriched__logistic,frozen_threshold,MAKE,VESPA,3,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,VINFAST,3,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,VIRNIG,4,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,VM,2,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,VOLKSWAGEN,75,3,0.04,17.0,20.0,25,4,0.16
+enriched__logistic,frozen_threshold,MAKE,VOLVO,213,0,0.0,,,35,0,0.0
+enriched__logistic,frozen_threshold,MAKE,VOLVO BUS,20,0,0.0,,,2,0,0.0
+enriched__logistic,frozen_threshold,MAKE,WABASH,15,0,0.0,,,8,0,0.0
+enriched__logistic,frozen_threshold,MAKE,WABASH NATIONAL,1,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,WANCO,2,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,WARTECH,4,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,WESTERN STAR,64,0,0.0,,,8,0,0.0
+enriched__logistic,frozen_threshold,MAKE,WHEELED COACH,2,0,0.0,,,1,0,0.0
+enriched__logistic,frozen_threshold,MAKE,WINNEBAGO,132,0,0.0,,,22,0,0.0
+enriched__logistic,frozen_threshold,MAKE,YAMAHA,48,0,0.0,,,5,0,0.0
+enriched__logistic,frozen_threshold,MAKE,ZEEKR,6,0,0.0,,,4,0,0.0
+enriched__logistic,frozen_threshold,MAKE,ZERO,18,0,0.0,,,4,0,0.0
+enriched__logistic,threshold_recent_recorded,COMPONENT_FAMILY,AIR BAGS,374,0,0.0,,,63,0,0.0
+enriched__logistic,threshold_recent_recorded,COMPONENT_FAMILY,BACK OVER PREVENTION,952,23,0.02415966386554622,19.82608695652174,17.0,96,9,0.09375
+enriched__logistic,threshold_recent_recorded,COMPONENT_FAMILY,CHILD SEAT,2,0,0.0,,,2,0,0.0
+enriched__logistic,threshold_recent_recorded,COMPONENT_FAMILY,COMMUNICATION,7,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,COMPONENT_FAMILY,ELECTRICAL SYSTEM,2078,32,0.015399422521655439,15.09375,14.5,317,17,0.05362776025236593
+enriched__logistic,threshold_recent_recorded,COMPONENT_FAMILY,ELECTRONIC STABILITY CONTROL (ESC),188,0,0.0,,,16,0,0.0
+enriched__logistic,threshold_recent_recorded,COMPONENT_FAMILY,ENGINE AND COOLING,310,4,0.012903225806451613,15.25,16.5,62,3,0.04838709677419355
+enriched__logistic,threshold_recent_recorded,COMPONENT_FAMILY,EQUIPMENT,1358,0,0.0,,,254,0,0.0
+enriched__logistic,threshold_recent_recorded,COMPONENT_FAMILY,EQUIPMENT ADAPTIVE/MOBILITY,327,0,0.0,,,43,0,0.0
+enriched__logistic,threshold_recent_recorded,COMPONENT_FAMILY,EXTERIOR LIGHTING,549,1,0.0018214936247723133,19.0,19.0,98,1,0.01020408163265306
+enriched__logistic,threshold_recent_recorded,COMPONENT_FAMILY,FORWARD COLLISION AVOIDANCE,95,1,0.010526315789473684,17.0,17.0,21,1,0.047619047619047616
+enriched__logistic,threshold_recent_recorded,COMPONENT_FAMILY,FUEL AND PROPULSION,422,2,0.004739336492890996,16.5,16.5,71,2,0.028169014084507043
+enriched__logistic,threshold_recent_recorded,COMPONENT_FAMILY,INTERIOR LIGHTING,11,0,0.0,,,2,0,0.0
+enriched__logistic,threshold_recent_recorded,COMPONENT_FAMILY,LANE DEPARTURE,7,0,0.0,,,3,0,0.0
+enriched__logistic,threshold_recent_recorded,COMPONENT_FAMILY,LATCHES/LOCKS/LINKAGES,161,0,0.0,,,22,0,0.0
+enriched__logistic,threshold_recent_recorded,COMPONENT_FAMILY,PARKING BRAKE,48,0,0.0,,,16,0,0.0
+enriched__logistic,threshold_recent_recorded,COMPONENT_FAMILY,POWER TRAIN,370,4,0.010810810810810811,16.25,18.0,76,3,0.039473684210526314
+enriched__logistic,threshold_recent_recorded,COMPONENT_FAMILY,SEAT BELTS,303,0,0.0,,,63,0,0.0
+enriched__logistic,threshold_recent_recorded,COMPONENT_FAMILY,SEATS,211,0,0.0,,,59,0,0.0
+enriched__logistic,threshold_recent_recorded,COMPONENT_FAMILY,SERVICE BRAKES,813,0,0.0,,,103,0,0.0
+enriched__logistic,threshold_recent_recorded,COMPONENT_FAMILY,STEERING,317,1,0.0031545741324921135,13.0,13.0,53,1,0.018867924528301886
+enriched__logistic,threshold_recent_recorded,COMPONENT_FAMILY,STRUCTURE,882,0,0.0,,,157,0,0.0
+enriched__logistic,threshold_recent_recorded,COMPONENT_FAMILY,SUSPENSION,316,0,0.0,,,56,0,0.0
+enriched__logistic,threshold_recent_recorded,COMPONENT_FAMILY,TIRES,62,0,0.0,,,23,0,0.0
+enriched__logistic,threshold_recent_recorded,COMPONENT_FAMILY,TRACTION CONTROL SYSTEM,2,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,COMPONENT_FAMILY,TRAILER HITCHES,39,0,0.0,,,10,0,0.0
+enriched__logistic,threshold_recent_recorded,COMPONENT_FAMILY,VEHICLE SPEED CONTROL,110,0,0.0,,,8,0,0.0
+enriched__logistic,threshold_recent_recorded,COMPONENT_FAMILY,VISIBILITY,385,0,0.0,,,50,0,0.0
+enriched__logistic,threshold_recent_recorded,COMPONENT_FAMILY,WHEELS,89,0,0.0,,,21,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,ACP,3,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,ACURA,97,0,0.0,,,14,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,AIRSTREAM,17,0,0.0,,,3,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,ALEXIS FIRE EQUIPMENT,8,0,0.0,,,2,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,ALFA ROMEO,26,0,0.0,,,6,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,ALLIANCE RV,20,0,0.0,,,6,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,ALTEC,288,0,0.0,,,35,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,AMERICAN COACH,10,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,AMO,1,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,APRILIA,4,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,ARBOC,11,0,0.0,,,2,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,ARBOC SPECIALTY VEHICLES,23,0,0.0,,,4,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,ASTON MARTIN,19,0,0.0,,,6,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,ATC,34,0,0.0,,,5,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,AUDI,207,0,0.0,,,20,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,AUTOCAR,98,0,0.0,,,18,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,BATTLE MOTORS,8,0,0.0,,,2,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,BENTLEY,10,0,0.0,,,5,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,BIG TEX,4,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,BLUE ARC,7,0,0.0,,,4,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,BLUE BIRD,108,0,0.0,,,22,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,BMW,317,0,0.0,,,35,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,BONTRAGER OUTDOORS,1,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,BOWLUS,7,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,BRAUN,29,0,0.0,,,5,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,BRAUN AMBULANCES,45,0,0.0,,,2,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,BRENNER,3,0,0.0,,,2,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,BRIGHTDROP,3,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,BRINKLEY RV,11,0,0.0,,,6,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,BUICK,10,0,0.0,,,4,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,BYD/RIDE,2,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,CADILLAC,81,0,0.0,,,20,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,CAN-AM,16,0,0.0,,,4,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,CARRY-ON,3,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,CEMEN TECH,22,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,CHEVROLET,181,2,0.011049723756906077,20.0,20.0,45,2,0.044444444444444446
+enriched__logistic,threshold_recent_recorded,MAKE,CHRYSLER,68,0,0.0,,,13,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,COACH AND EQUIPMENT,10,0,0.0,,,4,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,COACHMEN,42,0,0.0,,,11,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,CORNELL PUMP,2,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,CRESTLINE COACH,1,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,CRUISER,1,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,CUMMINS POWER GENERATION,2,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,CUSHMAN,4,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,CUSTOM TRUCK & BODY WORKS,1,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,DEMERS,16,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,DEMERS AMBULANCES,7,0,0.0,,,2,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,DENAGO EV,16,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,DIAMOND COACH,3,0,0.0,,,2,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,DODGE,38,0,0.0,,,12,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,DRV,2,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,DUCATI,40,0,0.0,,,4,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,DYNAMAX,8,0,0.0,,,4,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,E-ONE,16,0,0.0,,,3,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,E-Z-GO,2,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,EAST,6,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,EAST TO WEST,24,0,0.0,,,7,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,ELGIN,3,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,EMBER,8,0,0.0,,,4,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,ENDERA,5,0,0.0,,,2,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,ENTEGRA,62,0,0.0,,,18,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,ESCAPE,6,0,0.0,,,2,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,FARBER SPECIALTY,30,0,0.0,,,2,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,FCCC,55,0,0.0,,,5,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,FERRARA,1,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,FERRARI,10,0,0.0,,,3,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,FIAT,2,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,FLEETWOOD,35,0,0.0,,,7,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,FLY E-BIKE,6,0,0.0,,,2,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,FLY WING,1,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,FONTAINE,4,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,FORD,986,26,0.02636916835699797,18.73076923076923,18.0,213,14,0.06572769953051644
+enriched__logistic,threshold_recent_recorded,MAKE,FOREST RIVER,240,0,0.0,,,50,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,FOREST RIVER BUS,114,0,0.0,,,12,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,FORETRAVEL,13,0,0.0,,,4,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,FREIGHTLINER,94,0,0.0,,,13,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,FRONTRUNNER,1,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,FWMOTO,2,0,0.0,,,2,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,GASGAS,6,0,0.0,,,2,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,GEM,32,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,GENESIS,64,0,0.0,,,10,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,GENESIS SUPREME,1,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,GILLIG,27,0,0.0,,,8,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,GLAVAL BUS,2,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,GMC,88,1,0.011363636363636364,23.0,23.0,28,1,0.03571428571428571
+enriched__logistic,threshold_recent_recorded,MAKE,GRAND DESIGN,69,0,0.0,,,20,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,GREAT DANE,10,0,0.0,,,7,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,GRECH,22,0,0.0,,,2,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,GREENPOWER,33,0,0.0,,,3,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,GULF STREAM,2,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,HARBINGER,1,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,HARBINGER MOTORS,1,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,HARLEY-DAVIDSON,58,0,0.0,,,5,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,HEARTLAND,15,0,0.0,,,6,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,HEIL,26,0,0.0,,,7,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,HEXAGON PURUS,2,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,HIGHLAND RIDGE FW,1,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,HIGHLAND RIDGE TT,7,0,0.0,,,2,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,HINO,35,0,0.0,,,2,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,HOLIDAY RAMBLER,27,0,0.0,,,5,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,HONDA,234,0,0.0,,,34,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,HORTON,6,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,HUSQVARNA,20,0,0.0,,,5,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,HYUNDAI,122,2,0.01639344262295082,10.5,10.5,35,2,0.05714285714285714
+enriched__logistic,threshold_recent_recorded,MAKE,HYUNDAI TRANSLEAD,1,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,IC BUS,97,0,0.0,,,23,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,ICON EV,24,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,INDIAN,5,0,0.0,,,2,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,INEOS,1,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,INFINITI,25,0,0.0,,,4,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,INTERNATIONAL,146,0,0.0,,,16,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,ISUZU,27,0,0.0,,,5,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,ITASCA,1,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,JAGUAR,25,0,0.0,,,6,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,JAYCO,32,0,0.0,,,12,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,JAYCO FIFTH WHEEL,11,0,0.0,,,6,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,JAYCO TRAVEL TRAILER,4,0,0.0,,,3,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,JEEP,151,5,0.033112582781456956,24.4,29.0,31,2,0.06451612903225806
+enriched__logistic,threshold_recent_recorded,MAKE,KALMAR,13,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,KAWASAKI,13,0,0.0,,,6,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,KENWORTH,107,0,0.0,,,12,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,KEYSTONE,62,0,0.0,,,15,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,KIA,104,0,0.0,,,22,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,KME,12,0,0.0,,,3,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,KOENIGSEGG,2,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,KTM,21,0,0.0,,,5,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,KZRV,4,0,0.0,,,3,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,LAMBORGHINI,11,0,0.0,,,4,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,LAND ROVER,142,0,0.0,,,22,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,LEXUS,137,0,0.0,,,17,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,LINCOLN,262,6,0.022900763358778626,24.333333333333332,30.0,72,2,0.027777777777777776
+enriched__logistic,threshold_recent_recorded,MAKE,LODE KING,24,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,LUCID,34,0,0.0,,,9,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,MAC TRAILERS,3,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,MACK,113,0,0.0,,,24,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,MAGIC TILT,2,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,MALIBU BOATS,6,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,MARION,1,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,MARION BODY WORKS,1,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,MASERATI,31,0,0.0,,,3,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,MAZDA,19,0,0.0,,,7,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,MCI,403,0,0.0,,,5,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,MCLAREN,30,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,MCNEILUS,9,0,0.0,,,3,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,MERCEDES BENZ,18,0,0.0,,,2,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,MERCEDES-BENZ,383,0,0.0,,,43,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,MERCEDES-MAYBACH,21,0,0.0,,,9,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,MICRO BIRD,182,0,0.0,,,22,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,MIDWEST AUTOMOTIVE DESIGN,68,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,MIDWEST FIRE,5,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,MINI,12,0,0.0,,,3,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,MITSUBISHI,33,0,0.0,,,4,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,MITSUBISHI FUSO,10,0,0.0,,,4,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,MOTIV,102,0,0.0,,,5,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,NEW FLYER,446,0,0.0,,,8,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,NEW WAY,2,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,NEWELL,4,0,0.0,,,2,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,NEWMAR,35,0,0.0,,,6,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,NIKOLA,2,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,NISSAN,63,1,0.015873015873015872,10.0,10.0,23,1,0.043478260869565216
+enriched__logistic,threshold_recent_recorded,MAKE,NOVA BUS,107,0,0.0,,,19,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,NUCAMP,8,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,ORANGE EV,85,0,0.0,,,10,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,OSHKOSH,17,0,0.0,,,7,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,PALFINGER,18,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,PALOMINO,1,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,PEBBLE,1,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,PETERBILT,107,0,0.0,,,13,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,PIAGGIO,4,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,PIERCE,101,0,0.0,,,2,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,POLESTAR,17,5,0.29411764705882354,16.0,14.0,8,2,0.25
+enriched__logistic,threshold_recent_recorded,MAKE,PORSCHE,55,0,0.0,,,9,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,PREMIER TRALER,2,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,PREVOST,121,0,0.0,,,8,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,PRIME TIME,1,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,RAM,172,7,0.040697674418604654,10.0,8.0,30,4,0.13333333333333333
+enriched__logistic,threshold_recent_recorded,MAKE,READING TRUCK EQUIPMENT,1,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,REMOTE VANS,4,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,RENEGADE,6,0,0.0,,,2,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,RIVIAN,54,0,0.0,,,11,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,ROAD RESCUE,6,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,ROADTREK,20,0,0.0,,,2,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,ROLLS-ROYCE,16,0,0.0,,,2,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,ROSENBAUER,23,0,0.0,,,3,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,ROSSMONSTER,9,0,0.0,,,2,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,ROUSH,2,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,ROYAL TRUCK & EQUIPMENT,10,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,SAFARI CONDO,2,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,SETRA,20,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,SHASTA,5,0,0.0,,,2,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,SKEETER,2,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,SKINNY GUY,1,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,SMEAL,6,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,SPARTAN,18,0,0.0,,,3,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,SPARTAN FIRE,39,0,0.0,,,4,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,STARCRAFT BUS,3,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,STARCRAFT RV TT,8,0,0.0,,,3,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,STORYTELLER OVERLAND,18,0,0.0,,,6,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,SUBARU,29,0,0.0,,,10,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,SUPREME,2,0,0.0,,,2,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,SUTPHEN,1,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,SUZUKI,11,0,0.0,,,2,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,TEKO,10,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,TEMSA,29,0,0.0,,,5,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,TERBERG BENSCHOP B.V.,2,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,TEREX,93,0,0.0,,,5,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,TEREX ADVANCE,1,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,TESLA,95,9,0.09473684210526316,10.222222222222221,5.0,17,3,0.17647058823529413
+enriched__logistic,threshold_recent_recorded,MAKE,THOMAS BUILT BUSES,62,0,0.0,,,21,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,THOR MOTOR COACH,99,0,0.0,,,7,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,TICO,11,0,0.0,,,2,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,TIFFIN,78,0,0.0,,,11,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,TOYOTA,232,1,0.004310344827586207,5.0,5.0,41,1,0.024390243902439025
+enriched__logistic,threshold_recent_recorded,MAKE,TRAILS WEST,1,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,TRAILSTAR,2,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,TRANSCRAFT,5,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,TRIPLE E,3,0,0.0,,,2,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,TRIPLE E RV,1,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,TRIUMPH,35,0,0.0,,,5,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,TUFF TRAILER USA,4,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,TURTLE TOP,2,0,0.0,,,2,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,UTILIMASTER,40,0,0.0,,,9,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,VAN HOOL,53,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,VANGUARD,3,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,VANLEIGH,4,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,VERMEER,44,0,0.0,,,3,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,VESPA,3,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,VINFAST,3,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,VIRNIG,4,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,VM,2,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,VOLKSWAGEN,75,3,0.04,17.0,20.0,25,4,0.16
+enriched__logistic,threshold_recent_recorded,MAKE,VOLVO,213,0,0.0,,,35,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,VOLVO BUS,20,0,0.0,,,2,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,WABASH,15,0,0.0,,,8,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,WABASH NATIONAL,1,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,WANCO,2,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,WARTECH,4,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,WESTERN STAR,64,0,0.0,,,8,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,WHEELED COACH,2,0,0.0,,,1,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,WINNEBAGO,132,0,0.0,,,22,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,YAMAHA,48,0,0.0,,,5,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,ZEEKR,6,0,0.0,,,4,0,0.0
+enriched__logistic,threshold_recent_recorded,MAKE,ZERO,18,0,0.0,,,4,0,0.0
