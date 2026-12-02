@@ -1,22 +1,60 @@
-# Data
-data/raw/*
-data/interim/*
-data/processed/*
+# Local datasets, derived tables, embeddings, checkpoints and model caches
+/data/raw/*
+/data/interim/*
+/data/processed/*
+!/data/raw/.gitkeep
+!/data/interim/.gitkeep
+!/data/processed/.gitkeep
+/models/
 
-# Keep folder structure
-!data/raw/.gitkeep
-!data/interim/.gitkeep
-!data/processed/.gitkeep
+# Large generated outputs (keep these locally for downstream notebooks)
+/outputs/recall_prediction/frozen_test_predictions.csv
+/outputs/temporal_analysis/family_daily.csv
+/outputs/temporal_analysis/vehicle_daily.csv
+/outputs/temporal_analysis/family_monthly_observed.csv
+/outputs/temporal_analysis/vehicle_monthly_observed.csv
+/outputs/temporal_analysis/event_windows.csv
+/outputs/temporal_analysis/event_aligned_30day_bins.csv
+/outputs/early_warning/selected_alert_episodes.csv
+/outputs/topic_modeling/sampled_topic_assignments.csv
+/outputs/topic_modeling/component_topic_assignments.csv
 
-# Python
+# Python / Jupyter
 __pycache__/
-*.pyc
+*.py[cod]
 .ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
 
-# Environment and secrets
+# Environments and secrets
 .env
+.env.*
+!.env.example
 .venv/
+venv/
+.envrc
 
-# Trained models and embeddings
-models/
-data/embeddings/
+# Model artifacts and temporary databases
+*.joblib
+*.npy
+*.npz
+*.pt
+*.pth
+*.safetensors
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+*.tmp
+*.part
+
+# Editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini

@@ -1,0 +1,26 @@
+# Direct project dependencies; Python 3.11 recommended.
+# Exact installed versions were not supplied. Preserve a working environment
+# with pip freeze if a fully pinned lockfile is needed.
+# For NVIDIA CUDA PyTorch, see README.md for separate installation instructions.
+numpy
+pandas
+scipy
+matplotlib
+scikit-learn
+statsmodels
+tqdm
+joblib
+nltk
+mlxtend
+networkx
+gensim
+torch
+transformers
+sentence-transformers
+sentencepiece
+# Optional experiment used in NB09
+bertopic
+# Notebook execution
+jupyter
+ipykernel
+ipython
