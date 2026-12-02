@@ -1,0 +1,107 @@
+{
+  "signals": [
+    "RAW_COUNT",
+    "SVM_COUNT",
+    "UNION_COUNT",
+    "SPAN_COUNT",
+    "IMPORTANCE_WEIGHT",
+    "STRUCTURED_WEIGHT",
+    "OUTCOME_POS_COUNT",
+    "SAFETY_CUE_COUNT",
+    "ASPECT_NEG_SUM",
+    "TEXT_SEVERITY_WEIGHT",
+    "COMBINED_WEIGHT"
+  ],
+  "configurations_per_signal": 43,
+  "experiments": 473,
+  "valid_recall_events": 101683,
+  "excluded_recall_rows": 518,
+  "monitoring_groups": 158246,
+  "validation_start": "2023-01-01",
+  "validation_end": "2024-12-31",
+  "test_start": "2025-01-01",
+  "end": "2026-10-31",
+  "horizon_days": 180,
+  "validation_full_opportunity_events": 9686,
+  "alert_rows": 598341,
+  "selected_thresholds": [
+    {
+      "SIGNAL": "UNION_COUNT",
+      "METHOD": "zscore",
+      "WINDOW": 3,
+      "THRESHOLD": 2.5,
+      "SELECTION_SCORE": 0.034454980075755946
+    },
+    {
+      "SIGNAL": "RAW_COUNT",
+      "METHOD": "fixed",
+      "WINDOW": 0,
+      "THRESHOLD": 1.0,
+      "SELECTION_SCORE": 0.033592832222049264
+    },
+    {
+      "SIGNAL": "STRUCTURED_WEIGHT",
+      "METHOD": "zscore",
+      "WINDOW": 3,
+      "THRESHOLD": 2.5,
+      "SELECTION_SCORE": 0.03294650587475042
+    },
+    {
+      "SIGNAL": "SVM_COUNT",
+      "METHOD": "moving_average",
+      "WINDOW": 3,
+      "THRESHOLD": 1.0,
+      "SELECTION_SCORE": 0.03222713759631015
+    },
+    {
+      "SIGNAL": "SPAN_COUNT",
+      "METHOD": "fixed",
+      "WINDOW": 0,
+      "THRESHOLD": 1.0,
+      "SELECTION_SCORE": 0.029249179659758488
+    },
+    {
+      "SIGNAL": "OUTCOME_POS_COUNT",
+      "METHOD": "growth",
+      "WINDOW": 12,
+      "THRESHOLD": 1.0,
+      "SELECTION_SCORE": 0.02911212556344219
+    },
+    {
+      "SIGNAL": "COMBINED_WEIGHT",
+      "METHOD": "fixed",
+      "WINDOW": 0,
+      "THRESHOLD": 1.0,
+      "SELECTION_SCORE": 0.02901779418104566
+    },
+    {
+      "SIGNAL": "TEXT_SEVERITY_WEIGHT",
+      "METHOD": "fixed",
+      "WINDOW": 0,
+      "THRESHOLD": 1.0,
+      "SELECTION_SCORE": 0.028631695317164557
+    },
+    {
+      "SIGNAL": "IMPORTANCE_WEIGHT",
+      "METHOD": "fixed",
+      "WINDOW": 0,
+      "THRESHOLD": 1.0,
+      "SELECTION_SCORE": 0.027884519139366383
+    },
+    {
+      "SIGNAL": "ASPECT_NEG_SUM",
+      "METHOD": "growth",
+      "WINDOW": 3,
+      "THRESHOLD": 1.0,
+      "SELECTION_SCORE": 0.008946877912395153
+    },
+    {
+      "SIGNAL": "SAFETY_CUE_COUNT",
+      "METHOD": "growth",
+      "WINDOW": 3,
+      "THRESHOLD": 1.0,
+      "SELECTION_SCORE": 0.006006889019574897
+    }
+  ],
+  "limitations": "Family-level next-event matching, RCDATE proxy, retrospective data snapshot, unvalidated severity and importance weights, complaint-observed monitoring population, monthly alert timing, boundary episode reset, test results deferred; global topics not mapped to component recalls."
+}
