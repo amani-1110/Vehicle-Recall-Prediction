@@ -4,9 +4,58 @@ A retrospective early-warning and decision-support system that investigates whet
 
 ## Research objective
 
-Can text analytics identify recurring vehicle defect patterns before recalls are reported? The project compares traditional and contextual text representations, component classification, similarity, topic discovery, and importance- and severity-weighted complaint signals. It generates threshold-based alerts and evaluates detection rate, lead time, and unmatched alerts. A separate supervised model estimates next-30-day recall risk.
+**Main research question:** Can text analytics identify emerging patterns of vehicle defects in consumer complaints before official recalls are announced?
+
+The approved hypothesis is that recurring defect-related patterns can be detected before official recalls, providing early indications of potential vehicle safety issues. The operational evaluation uses recall report receipt dates as a proxy for public announcement dates. The project compares traditional and contextual text representations, component classification, similarity, topic discovery, and importance- and severity-weighted complaint signals. It generates threshold-based alerts and evaluates detection rate, lead time, and unmatched alerts. A separate supervised model estimates next-30-day recall risk.
 
 The intended user is a manufacturer or quality investigator who wants to prioritize investigation of a vehicle-component combination already receiving complaints, coordinate with suppliers, and plan replacement parts and service capacity. This is a research prototype, not a vehicle safety assessment or autonomous recall decision system.
+
+## Research questions and findings
+
+The following secondary questions organize the experiments around the approved research objective. The 30-day probability model is an extension of the original threshold-based early-warning proposal, not a replacement for it.
+
+| ID | Research question | Notebooks |
+| --- | --- | --- |
+| RQ1 | How do complaint frequency, reported severity and temporal patterns change before recalls? | 02–04 |
+| RQ2 | How do preprocessing choices affect defect-related text representations and classification? | 05, 07 |
+| RQ3 | Which terms and word associations characterize defects, and how do they differ between pre-recall and comparison periods? | 06 |
+| RQ4 | Which document representations and classifiers best identify affected vehicle components? | 07–08 |
+| RQ5 | Can similarity, clustering and topic modeling discover recurring defect patterns beyond broad component categories? | 09 |
+| RQ6 | Can NLP distinguish individual issues and estimate component-specific importance, sentiment and severity? | 10–11b |
+| RQ7 | Do importance-, sentiment- and severity-weighted signals improve early detection compared with raw complaint frequencies? | 12–13, 15 |
+| RQ8 | What proportion of recalls can be flagged in advance, with what lead time and unmatched-alert burden? | 13, 15 |
+| RQ9 | Can historical complaint patterns estimate the probability of a vehicle-component recall within 30 days? | 14–15 |
+| RQ10 | How does performance change when monitoring components with prior or recent complaints? | 14–15 |
+
+### Findings by research question
+
+| ID | Empirical finding |
+| --- | --- |
+| RQ1 | Matched pre-recall windows show higher mean complaint counts, with a median difference of zero. Steering and braking show sharp final-month increases in the exploratory component plots. Reported outcome proportions do not consistently increase; aggregate seasonality is not evidence of component-specific seasonality. |
+| RQ2 | Negation removal can reverse the meaning of malfunction reports. In the unigram TF-IDF validation comparison, stemming achieved micro F1 of 67.50%, while boilerplate removal achieved macro average precision of 59.66%. Differences were modest. |
+| RQ3 | The initial association network was dominated by reporting boilerplate. The revised analysis produced 39 association rules and 540 component-network edges, and retrieved 142,885 unique complaints for temporal text analysis. Steering → power had lift of approximately 4.17. Pre-recall differences are exploratory and may be driven by large campaigns. |
+| RQ4 | Across 22 representation benchmarks and 95 classifier experiments, TF-IDF (unigrams and bigrams) with a multilabel linear SVM (C=0.1) was the strongest overall selected classifier: test micro F1 72.35%, macro F1 56.31%, macro average precision 62.30%. Frozen contextual encoders did not consistently outperform lexical representations. |
+| RQ5 | LSA with cosine similarity achieved Precision@5 of 59% using shared component labels as a relevance proxy. NMF produced higher topic coherence than LDA (NPMI 0.3837 vs. 0.1062). Sentence-BERT was selected for all eight component-specific clustering models. Cluster overlap and lack of verified same-defect labels limit interpretation. |
+| RQ6 | The original extraction union was overly permissive: a mileage-only statement was assigned to four component families. The revised hierarchy improved micro precision from 15.25% to 70.11% but reduced recall from 62.53% to 28.29% against weak component labels. Severity was unspecified for 89.5% of pilot issue statements; zero-shot contextual severity did not resolve the coverage problem. Issue-level manual validation remains pending. |
+| RQ7 | Full-corpus inference expanded recorded complaint-component links from 1,400,031 to 1,901,778 combined candidate links (+35.84%). Weighted signals did not consistently outperform raw counts. The union alert policy produced fewer unmatched alerts but also fewer detections; different thresholds prevent attributing the difference to NLP alone. |
+| RQ8 | The raw-count policy detected 928 of 1,903 events and 325 of 450 campaigns with prior complaint history and complete alert opportunity. Detected events had mean lead time of 91.7 days. Overall event detection was 11.05%; complete-alert precision was 2.33%, indicating substantial triage workload. |
+| RQ9 | Raw and NLP-enriched logistic regression achieved test ROC-AUC of 0.9271 and 0.9282, respectively, with nearly identical average precision (~0.0144). Neither consistently improved probability accuracy over the constant-prevalence benchmark. |
+| RQ10 | Observed 30-day recall prevalence increased from 0.0763% overall to 1.5494% for observations with at least ten recorded complaints in the preceding 90 days (~20×). Within this higher-complaint cohort the raw model achieved ROC-AUC 0.6812, recall 32.11% and precision 3.05% at its frozen threshold. Higher complaint activity is informative, but prediction remains difficult. |
+
+### Hypotheses and interpretation
+
+| Hypothesis | Evidence |
+| --- | --- |
+| H1: Complaint frequency rises before recalls. | Supported on average in the matched exploratory analysis, not uniformly across events. |
+| H2: Reported severity increases before recalls. | Inconclusive: absolute outcome counts increase, but outcome proportions do not consistently increase. |
+| H3: Contextual embeddings outperform traditional text representations. | Not consistently supported; performance depends on the task. |
+| H4: NLP can identify overlooked component associations. | Additional candidates were identified, but their correctness requires independent validation. |
+| H5: Importance and severity weighting improve early detection. | Not consistently supported at the evaluated thresholds. |
+| H6: Complaint monitoring provides advance warning of recalls. | Supported for a subset of events, subject to low alert precision and incomplete coverage. |
+| H7: NLP-enriched models outperform raw-feature recall prediction. | Not consistently supported, including equal-budget comparisons. |
+| H8: Recent complaint activity is associated with higher recall likelihood. | Supported descriptively in the held-out monitored population; no causal claim. |
+
+The main hypothesis is partially supported: complaint patterns can flag a subset of subsequent recalls in advance, but exact defect correspondence and the incremental predictive benefit of NLP are not established.
 
 ## Data
 
@@ -78,6 +127,25 @@ The test set contains 3,296,672 monitored prediction observations, with an event
 - Severity and importance are experimental proxies. Many consequences cannot be reliably assigned to individual components.
 - Approximately three months of lead time for successfully detected events may support earlier investigation and planning, but low precision requires human triage.
 
+### Complaint-driven operational scenario
+
+The following test results concern prediction observations (vehicle–model year–component at a monthly cutoff), not unique recall campaigns. Cohorts are nested and should not be added together.
+
+| Recorded complaint history | Observations | Observed next-30-day recall rate | Raw-model ROC-AUC | Raw-model recall at frozen threshold |
+| --- | ---: | ---: | ---: | ---: |
+| All monitored observations | 3,296,672 | 0.0763% | 0.9271 | 8.67% |
+| At least 1 in 30 days | 108,148 | 0.5816% | 0.7893 | 16.22% |
+| At least 1 in 90 days | 236,670 | 0.4707% | 0.8015 | 12.57% |
+| At least 3 in 90 days | 42,312 | 0.8815% | 0.7473 | 21.18% |
+| At least 5 in 90 days | 19,890 | 1.1111% | 0.7281 | 26.24% |
+| At least 10 in 90 days | 7,035 | 1.5494% | 0.6812 | 32.11% |
+
+At equal monthly review budgets of 25, 100 and 500 predictions, the raw model identified 14, 96 and 334 positive observations across the test period; the enriched model identified 17, 85 and 333. These are 30-day prediction outcomes, not unique campaign detections. NB13's early-warning methods were not replayed at equivalent test alert budgets.
+
+## Managerial implications
+
+The prototype is best suited to prioritizing human quality investigations rather than issuing recall decisions. Manufacturers could monitor vehicle-component complaint histories, use NLP to organize recurring symptoms, rank emerging issues and investigate alerts alongside engineering and warranty evidence. Earlier investigation may support supplier coordination, replacement-part procurement and service capacity planning. The study does not quantify cost savings or demonstrate that the alerts would have prevented incidents. The campaign detection rate conditional on prior complaints is not the probability that an arbitrary complaint will lead to a recall.
+
 ## Repository layout
 
 ```text
@@ -131,7 +199,7 @@ Save the official [CMPL.txt](https://static.nhtsa.gov/odi/ffdd/cmpl/CMPL.txt) an
 
 ### 3. Execute notebooks
 
-Open the repository in VS Code or Jupyter and select the `recall-prediction` kernel. Run the notebooks in numerical order, using the final corrected versions of NB01, NB06 and NB10. NB06 writes to `outputs/word_associations/`. NB11b is an optional experiment and does not feed the full-corpus inference. NB12 supports checkpoints; preserve its local artifacts if resuming. Shut down unused notebook kernels to release RAM. Do not regenerate cached embeddings or other intermediate results unless necessary. NB15 requires the local `outputs/recall_prediction/frozen_test_predictions.csv` produced by NB14.
+Open the repository in VS Code or Jupyter and select the `recall-prediction` kernel. Run the notebooks in numerical order, using the final corrected versions of NB01, NB06 and NB10. NB06 writes to `outputs/word_associations/`. NB11b is an optional experiment and does not feed the full-corpus inference. The executed extension uses `MoritzLaurer/deberta-v3-xsmall-zeroshot-v1.1-all-33` with exact entailment-label matching. To reproduce the original NB10 comparison, preserve the v1 outputs before running the revised notebook; the revision archives existing results rather than rerunning the original experiment. NB12 supports checkpoints; preserve its local artifacts if resuming. Shut down unused notebook kernels to release RAM. Do not regenerate cached embeddings or other intermediate results unless necessary. NB15 requires the local `outputs/recall_prediction/frozen_test_predictions.csv` produced by NB14.
 
 Large generated files are excluded from Git but are needed locally for downstream notebooks. Figures and small summary tables can be committed. If another generated CSV exceeds GitHub's size limit, add its specific path to `.gitignore` before committing.
 
