@@ -1,0 +1,91 @@
+{
+  "full_corpus": true,
+  "batches": 278,
+  "counts": {
+    "documents": 1106608,
+    "span_documents": 421262,
+    "eligible_spans": 1349385,
+    "raw_links": 1400031,
+    "svm_links": 1499922,
+    "union_links": 1901778
+  },
+  "signal_totals": {
+    "RAW_COUNT": 1400031.0,
+    "SVM_COUNT": 1499922.0,
+    "UNION_COUNT": 1901778.0,
+    "SPAN_COUNT": 496854.0,
+    "IMPORTANCE_WEIGHT": 421262.0,
+    "STRUCTURED_WEIGHT": 2087452.0,
+    "OUTCOME_POS_COUNT": 185674.0,
+    "OUTCOME_KNOWN_COUNT": 1901778.0,
+    "FUNCTIONAL_CUE_COUNT": 25420.0,
+    "SAFETY_CUE_COUNT": 22051.0,
+    "IMPACT_KNOWN_COUNT": 47299.0,
+    "ASPECT_NEG_SUM": 77069.87168132422,
+    "ASPECT_NEG_N": 496854.0,
+    "TEXT_SEVERITY_WEIGHT": 479008.60972222214,
+    "COMBINED_WEIGHT": 539750.821626984,
+    "CRASH_POS_COUNT": 101702.0,
+    "FIRE_POS_COUNT": 43970.0,
+    "INJURED_POS_COUNT": 60084.0,
+    "DEATHS_POS_COUNT": 2115.0,
+    "MEDICAL_ATTN_POS_COUNT": 32185.0,
+    "VEHICLES_TOWED_YN_POS_COUNT": 73815.0
+  },
+  "config": {
+    "version": 3,
+    "chunk": 4000,
+    "start": "2009-01-01 00:00:00",
+    "end": "2026-10-31 00:00:00",
+    "topics": true,
+    "lex_min": 0.12,
+    "inputs": [
+      [
+        "C:\\Users\\amani\\Desktop\\Vehicle-Recall-Prediction\\data\\processed\\text\\complaint_text.csv",
+        4232223899,
+        1796170498735234200
+      ],
+      [
+        "C:\\Users\\amani\\Desktop\\Vehicle-Recall-Prediction\\data\\processed\\complaints.csv",
+        822788315,
+        1796122667242677800
+      ],
+      [
+        "C:\\Users\\amani\\Desktop\\Vehicle-Recall-Prediction\\data\\processed\\complaint_families.csv",
+        112334594,
+        1796122689753993400
+      ],
+      [
+        "C:\\Users\\amani\\Desktop\\Vehicle-Recall-Prediction\\data\\processed\\embeddings\\nb07\\P10_DEFECT_TEXT_tfidf_2.joblib",
+        539554,
+        1796185999390175100
+      ],
+      [
+        "C:\\Users\\amani\\Desktop\\Vehicle-Recall-Prediction\\data\\processed\\embeddings\\nb07\\label_encoder.joblib",
+        1346,
+        1796185594625493700
+      ],
+      [
+        "C:\\Users\\amani\\Desktop\\Vehicle-Recall-Prediction\\data\\processed\\embeddings\\nb08\\P10_DEFECT_TEXT_tfidf_2__linear_svm__C0.1.joblib",
+        2526984,
+        1796199181107122700
+      ],
+      [
+        "C:\\Users\\amani\\Desktop\\Vehicle-Recall-Prediction\\data\\processed\\embeddings\\nb08\\P10_DEFECT_TEXT_tfidf_2__linear_svm__C0.1_test_scores.npz",
+        2082484,
+        1796199182307501900
+      ],
+      [
+        "C:\\Users\\amani\\Desktop\\Vehicle-Recall-Prediction\\data\\processed\\issues\\lexical_centroids.npy",
+        1260128,
+        1796204171683907800
+      ],
+      [
+        "C:\\Users\\amani\\Desktop\\Vehicle-Recall-Prediction\\data\\processed\\embeddings\\nb09\\nmf.joblib",
+        600675,
+        1796200227402732100
+      ]
+    ]
+  },
+  "limitations": "Fast lexical/SVM variant of NB10, not exact semantic hierarchy; weak labels and unvalidated weights; structured severity is complaint-level; generic sentiment; NMF global topics; descriptive backcasts; no recall alert generation yet."
+}

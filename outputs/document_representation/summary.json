@@ -1,0 +1,77 @@
+{
+  "corpus_counts": {
+    "train": 738351,
+    "validation": 102265,
+    "test": 270461
+  },
+  "sample_counts": {
+    "train": 60000,
+    "validation": 15000,
+    "test": 15000
+  },
+  "benchmark_counts": {
+    "train": 57117,
+    "validation": 13162,
+    "test": 13226
+  },
+  "families": [
+    "AIR BAGS",
+    "ELECTRICAL SYSTEM",
+    "ELECTRONIC STABILITY CONTROL (ESC)",
+    "ENGINE AND COOLING",
+    "EQUIPMENT",
+    "EQUIPMENT ADAPTIVE/MOBILITY",
+    "EXTERIOR LIGHTING",
+    "FUEL AND PROPULSION",
+    "LATCHES/LOCKS/LINKAGES",
+    "POWER TRAIN",
+    "SEAT BELTS",
+    "SEATS",
+    "SERVICE BRAKES",
+    "STEERING",
+    "STRUCTURE",
+    "SUSPENSION",
+    "TIRES",
+    "TRACTION CONTROL SYSTEM",
+    "VEHICLE SPEED CONTROL",
+    "VISIBILITY",
+    "WHEELS"
+  ],
+  "training_end": "2020-12-31",
+  "validation_end": "2022-12-31",
+  "representations_completed": [
+    "P1_BASIC_tfidf_1",
+    "P2_TOKENS_tfidf_1",
+    "P3_STOPWORDS_tfidf_1",
+    "P4_STEM_tfidf_1",
+    "P5_LEMMA_NOUN_tfidf_1",
+    "P6_NEGATION_tfidf_1",
+    "P10_DEFECT_TEXT_tfidf_1",
+    "P10_DEFECT_TEXT_binary_1",
+    "P10_DEFECT_TEXT_count_1",
+    "P10_DEFECT_TEXT_relative_1",
+    "P10_DEFECT_TEXT_tfidf_2",
+    "P10_DEFECT_TEXT_tfidf_3",
+    "component_counts",
+    "component_presence",
+    "component_relative",
+    "lsa",
+    "word2vec_cbow",
+    "word2vec_skipgram",
+    "doc2vec",
+    "bert_cls",
+    "bert_mean",
+    "sentence_bert"
+  ],
+  "failures": [],
+  "test_evaluated": false,
+  "best_validation_macro_AP": {
+    "representation": "P10_DEFECT_TEXT_tfidf_2",
+    "dimensions": 15000,
+    "macro_f1": 0.49619437672726746,
+    "micro_f1": 0.6725420382839215,
+    "macro_AP": 0.5992860342385145,
+    "seconds": 49.44142179994378
+  },
+  "limitations": "Bounded samples across all makes; weak component labels; frozen pretrained encoders; no recall prediction yet."
+}

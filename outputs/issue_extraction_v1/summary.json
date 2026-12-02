@@ -1,0 +1,30 @@
+{
+  "pilot_documents": 6000,
+  "split_counts": {
+    "train": 4000,
+    "validation": 1000,
+    "test": 1000
+  },
+  "sentences": 39257,
+  "evidence_spans": 42197,
+  "candidate_issue_rows": 41777,
+  "candidate_documents": 5030,
+  "unrecorded_candidate_rows": 33149,
+  "importance_rows": 26470,
+  "status_counts": {
+    "unresolved": 25828,
+    "candidate": 14479,
+    "outcome_unlinked": 1001,
+    "admin_only": 765,
+    "normal_only": 124
+  },
+  "semantic_enabled": true,
+  "review_documents": 200,
+  "thresholds": {
+    "lexical": 0.12,
+    "semantic": 0.3,
+    "semantic_margin": 0.04
+  },
+  "full_corpus": false,
+  "limitations": "Pilot only; weak labels; heuristic cue filters and thresholds; candidate spans are not verified independent defects; importance is a proxy; outcome mentions are not attributed to a component; full corpus inference and manual validation pending."
+}

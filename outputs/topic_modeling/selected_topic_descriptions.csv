@@ -1,0 +1,81 @@
+method,topic,training_size,terms,example_ids
+lda,0,501,brake | lines | windshield | line | rear | glass | sunroof | brake line | brake lines | fluid,10860673 | 10499809 | 10620694 | 10421939 | 10376775
+lda,1,83,frame | rusted | rust | frame rusted | frame rust | rusting | excessive | toyota | frame rusting | tpms,11337398 | 10927901 | 10995578 | 10604679 | 10927544
+lda,2,14642,not | recall | problem | door | car | issue | vehicle | safety | but | s,10717799 | 11296645 | 11166410 | 11151537 | 10264852
+lda,3,4507,contact | recall | repair | parts | available | manufacturer | not | recall repair | received | contact received,11051179 | 10884034 | 11241303 | 11041833 | 10606974
+lda,4,81,dashboard | sticky | glare | melting | dashboard melting | windshield | see | view | touch | difficult see,10548610 | 10895349 | 11065527 | 11325525 | 10585652
+lda,5,19955,car | not | vehicle | transmission | problem | no | miles | engine | but | driving,10884074 | 10956195 | 11122852 | 11320375 | 11246562
+lda,6,1015,tire | passenger | side | airbag | seat | dash | tires | cracked | front | dashboard,10415431 | 11114564 | 10353933 | 11311224 | 11328815
+lda,7,868,fuel | tank | gas | fill | pump | fuel tank | gas tank | filling | gauge | smell,10373318 | 10378082 | 10285125 | 10474202 | 10478282
+lda,8,12657,vehicle | failure | contact | not | repaired | 000 | vehicle not | manufacturer | dealer | taken,10731819 | 11203151 | 10784949 | 10468016 | 10381354
+lda,9,5689,steering | power | car | light | power steering | engine | driving | while | turn | lights,10908610 | 10504961 | 10276423 | 10295028 | 11266480
+nmf,0,18510,car | not | problem | engine | transmission | but | no | miles | issue | driving,10956195 | 10717799 | 11320375 | 11151537 | 10908610
+nmf,1,3298,contact | repair | recall | recall repair | contact received | manufacturer | notification | notification nhtsa | parts | contact not,10884034 | 10702987 | 10939919 | 10535764 | 10712680
+nmf,2,11805,vehicle | failure | not | contact | repaired | vehicle not | 000 | manufacturer | dealer | while,10884074 | 10731819 | 11203151 | 10784949 | 10492974
+nmf,3,4570,steering | power steering | power | wheel | steering wheel | car | turn | vehicle | not | driving,10276423 | 11155196 | 11376369 | 10785544 | 11010206
+nmf,4,2823,door | open | window | not | side | doors | lock | rear | driver | passenger,11122852 | 10325839 | 10425056 | 10284898 | 10434053
+nmf,5,2868,recall | takata | takata recall | not | parts | available | airbag | notice | consumer | received,10860673 | 11166410 | 11035958 | 10267368 | 10870465
+nmf,6,3199,fuel | tank | gas | pump | fuel tank | gauge | fuel pump | vehicle | gas tank | not,10468016 | 10373318 | 10662192 | 10508436 | 10353933
+nmf,7,5903,seat | passenger | air | airbag | bag | air bag | side | not | light | front,10504961 | 10614619 | 10508389 | 10789808 | 10415431
+nmf,8,5858,brake | brakes | pedal | stop | vehicle | car | not | abs | brake pedal | rear,10548610 | 10316613 | 10429543 | 10317968 | 11383691
+nmf,9,1161,information | xxx | c | u | u s | s c | pursuant | pursuant freedom | redacted | freedom information,11296645 | 10679330 | 10616477 | 11005420 | 10607259
+kmeans_P10_DEFECT_TEXT_tfidf_2,0,10518,vehicle | failure | contact | not | repaired | vehicle not | 000 | manufacturer | taken | dealer,10731819 | 11203151 | 10784949 | 10468016 | 10381354
+kmeans_P10_DEFECT_TEXT_tfidf_2,1,13048,car | not | problem | engine | but | would | transmission | no | driving | light,11320375 | 11151537 | 11246562 | 11222054 | 10295028
+kmeans_P10_DEFECT_TEXT_tfidf_2,2,809,information | xxx | foia 5 | 5 u | 552 b | c 552 | information act | foia | act foia | b 6,11296645 | 10679330 | 11005420 | 10607259 | 10460575
+kmeans_P10_DEFECT_TEXT_tfidf_2,3,4341,steering | fuel | power steering | power | tank | gas | pump | car | vehicle | not,10373318 | 11376369 | 10785544 | 11010206 | 10353933
+kmeans_P10_DEFECT_TEXT_tfidf_2,4,3135,contact | repair | recall | recall repair | contact received | manufacturer | parts | notification | notification nhtsa | not experienced,10884034 | 10702987 | 10939919 | 10894803 | 10712680
+kmeans_P10_DEFECT_TEXT_tfidf_2,5,20890,not | vehicle | recall | problem | no | driving | issue | airbag | rear | while,10884074 | 10956195 | 10717799 | 11122852 | 10860673
+kmeans_P10_DEFECT_TEXT_tfidf_2,6,2018,door | open | side | not | passenger | lock | driver | doors | side door | window,10325839 | 10425056 | 10284898 | 10349999 | 10533977
+kmeans_P10_DEFECT_TEXT_tfidf_2,7,2455,brake | brakes | pedal | brake pedal | stop | lines | vehicle | abs | not | brake lines,10316613 | 10429543 | 10419442 | 10372264 | 10281094
+kmeans_P10_DEFECT_TEXT_tfidf_2,8,1053,oil | engine | miles | car | change | oil change | consumption | oil consumption | engine oil | not,10492974 | 10672453 | 10992302 | 10993204 | 10648964
+kmeans_P10_DEFECT_TEXT_tfidf_2,9,1728,seat | belt | seat belt | passenger | passenger seat | not | driver | airbag | side | bag,10614619 | 11051179 | 10950277 | 11197162 | 11311224
+kmeans_word2vec_skipgram,0,3144,door | seat | passenger | side | open | driver | not | lock | window | doors,11122852 | 10325839 | 10614619 | 10425056 | 10415431
+kmeans_word2vec_skipgram,1,9081,recall | not | problem | car | issue | vehicle | airbag | safety | no | toyota,10884074 | 10956195 | 10717799 | 10860673 | 11166410
+kmeans_word2vec_skipgram,2,4431,vehicle | contact | failure | consumer | not | 000 | manufacturer | repaired | updated | vehicle not,10468016 | 11241993 | 10284898 | 10452582 | 11241303
+kmeans_word2vec_skipgram,3,3685,contact | repair | recall | parts | manufacturer | recall repair | contact received | available | nhtsa campaign | notification,11051179 | 10884034 | 10702987 | 10939919 | 10894803
+kmeans_word2vec_skipgram,4,2782,fuel | tank | gas | oil | engine | pump | gauge | gas tank | fuel tank | smell,10492974 | 10373318 | 11266480 | 10672453 | 10955401
+kmeans_word2vec_skipgram,5,6048,tire | rear | front | side | car | frame | vehicle | not | tires | windshield,10504961 | 10276423 | 10888673 | 10508389 | 10548610
+kmeans_word2vec_skipgram,6,11052,car | not | problem | vehicle | but | engine | steering | no | issue | transmission,11296645 | 11320375 | 11246562 | 10264852 | 11222054
+kmeans_word2vec_skipgram,7,6663,car | stop | vehicle | brake | driving | while | not | steering | brakes | pedal,10908610 | 11140147 | 11155196 | 10453762 | 10316613
+kmeans_word2vec_skipgram,8,8105,vehicle | failure | repaired | not | vehicle not | contact | 000 | manufacturer | taken | vehicle taken,10731819 | 11203151 | 10784949 | 10381354 | 10368490
+kmeans_word2vec_skipgram,9,5004,light | car | lights | steering | power | turn | not | power steering | driving | engine,11151537 | 11186013 | 11338119 | 11062056 | 11098699
+kmeans_lsa,0,3422,problem | not | car | but | fix | start | vehicle | issue | ford | no,11151537 | 10264852 | 10286605 | 10283574 | 10346099
+kmeans_lsa,1,5284,recall | not | takata | takata recall | issue | vehicle | no | but | airbag | car,10956195 | 10717799 | 10860673 | 11166410 | 11320375
+kmeans_lsa,2,4914,vehicle | failure | taken | vehicle taken | repaired | 000 | vehicle not | dealer | not | not repaired,10731819 | 11203151 | 10368490 | 10452582 | 10788714
+kmeans_lsa,3,1966,steering | wheel | steering wheel | turn | car | not | vehicle | driving | column | right,10276423 | 11155196 | 11062056 | 10324504 | 11193718
+kmeans_lsa,4,3369,contact | repair | recall | recall repair | parts | contact received | manufacturer | notification | contact not | notification nhtsa,10884034 | 10702987 | 10939919 | 10894803 | 10535764
+kmeans_lsa,5,819,information | xxx | u s | 552 b | foia 5 | 5 u | c 552 | freedom information | act foia | information act,11296645 | 10679330 | 11005420 | 10607259 | 10460575
+kmeans_lsa,6,4505,door | seat | passenger | side | airbag | driver | not | open | passenger side | belt,10325839 | 10614619 | 10425056 | 10284898 | 10434053
+kmeans_lsa,7,1153,gear | shift | park | car | shifter | not | vehicle | drive | reverse | gear shift,11270866 | 10491061 | 11186193 | 11329598 | 10715363
+kmeans_lsa,8,2553,engine | light | engine light | check | check engine | car | came | light came | on | not,10908610 | 10295028 | 11266480 | 10313311 | 10662192
+kmeans_lsa,9,2430,fuel | tank | gas | fuel tank | pump | gauge | fuel pump | gas tank | vehicle | fill,10468016 | 10373318 | 10508436 | 10353933 | 10395591
+kmeans_lsa,10,3727,vehicle | stop | truck | driving | while | not | speed | highway | control | happened,10273519 | 10763030 | 11268276 | 10317968 | 11383691
+kmeans_lsa,11,2045,steering | power steering | power | car | vehicle | driving | not | while | turn | assist,11376369 | 10785544 | 11010206 | 10432619 | 10310372
+kmeans_lsa,12,2339,vehicle | not | not diagnosed | vehicle not | repaired | diagnosed | failure | diagnosed repaired | manufacturer | repaired manufacturer,10784949 | 11241993 | 10928652 | 10758604 | 10994398
+kmeans_lsa,13,5433,car | not | driving | but | would | no | start | after | back | drive,11246562 | 11222054 | 10453762 | 10541736 | 11031525
+kmeans_lsa,14,721,windshield | crack | wipers | cracked | wiper | windshield wipers | windshield cracked | driving | not | dashboard,10504961 | 10888673 | 11319579 | 10376775 | 10598083
+kmeans_lsa,15,1025,oil | engine | miles | car | change | oil change | consumption | oil consumption | engine oil | not,10492974 | 10672453 | 10992302 | 10993204 | 11325102
+kmeans_lsa,16,3058,vehicle | contact | failure | 000 | not | current | updated | tl | dealer | tl the,10381354 | 10322719 | 11241303 | 10360503 | 10475847
+kmeans_lsa,17,6815,tire | rear | tires | consumer | frame | front | not | vehicle | window | miles,11122852 | 10508389 | 10548610 | 10789808 | 10415431
+kmeans_lsa,18,2073,transmission | car | gear | not | vehicle | miles | nissan | problem | radiator | fluid,10884074 | 11140147 | 11217780 | 10955401 | 10276495
+kmeans_lsa,19,2344,brake | brakes | pedal | brake pedal | lines | abs | stop | brake lines | not | light,10316613 | 10429543 | 10419442 | 10281094 | 11348508
+kmeans_sentence_bert,0,6588,car | brake | brakes | stop | vehicle | not | pedal | engine | driving | no,10908610 | 10316613 | 10662192 | 11010206 | 10763030
+kmeans_sentence_bert,1,5151,recall | contact | repair | takata | not | parts | takata recall | air | available | received,10860673 | 11166410 | 10452582 | 11051179 | 11041833
+kmeans_sentence_bert,2,11941,vehicle | failure | contact | not | repaired | 000 | manufacturer | vehicle not | dealer | taken,10731819 | 11203151 | 10784949 | 10468016 | 10381354
+kmeans_sentence_bert,3,7231,light | not | car | lights | problem | door | turn | start | driving | vehicle,11151537 | 10264852 | 10325839 | 10614619 | 10425056
+kmeans_sentence_bert,4,6718,recall | car | not | vehicle | engine | problem | would | issue | but | told,11296645 | 11320375 | 10295028 | 11035958 | 10376349
+kmeans_sentence_bert,5,6149,seat | side | door | car | not | passenger | windshield | driver | window | dashboard,10956195 | 10717799 | 11122852 | 11222054 | 10504961
+kmeans_sentence_bert,6,3643,fuel | gas | tank | oil | car | engine | pump | smell | gauge | not,10492974 | 10373318 | 11266480 | 10672453 | 10353933
+kmeans_sentence_bert,7,3519,steering | power steering | power | wheel | car | steering wheel | turn | not | driving | problem,10276423 | 11155196 | 10785544 | 10286605 | 11062056
+kmeans_sentence_bert,8,4069,transmission | car | gear | not | vehicle | problem | shift | miles | shifting | drive,10884074 | 11140147 | 10273519 | 10491061 | 11217780
+kmeans_sentence_bert,9,4991,tire | tires | rear | frame | front | miles | not | car | truck | vehicle,11246562 | 10548610 | 10434053 | 10424693 | 10313311
+kmeans_bert_mean,0,2758,steering | car | not | vehicle | while | driving | door | power | transmission | stop,10504961 | 10614619 | 10434053 | 11010206 | 11268276
+kmeans_bert_mean,1,4065,contact | repair | recall | manufacturer | parts | recall repair | contact received | not | nhtsa campaign | campaign,11051179 | 10884034 | 10702987 | 10939919 | 11355552
+kmeans_bert_mean,2,6200,car | not | vehicle | driving | no | would | could | but | back | engine,11320375 | 11222054 | 10542104 | 10273519 | 10316613
+kmeans_bert_mean,3,3177,takata | recall | takata recall | rear | transmission | airbag | brake | consumer | steering | engine,10717799 | 10492974 | 10415431 | 10353933 | 10440504
+kmeans_bert_mean,4,12088,vehicle | failure | contact | not | repaired | 000 | vehicle not | manufacturer | dealer | taken,10731819 | 11203151 | 10784949 | 10468016 | 10381354
+kmeans_bert_mean,5,3639,car | light | not | door | driving | vehicle | while | steering | engine | side,10860673 | 10908610 | 10276423 | 10425056 | 10424693
+kmeans_bert_mean,6,10783,not | recall | problem | car | issue | vehicle | but | no | safety | would,10884074 | 11296645 | 11166410 | 11246562 | 11035958
+kmeans_bert_mean,7,4978,car | vehicle | not | steering | while | driving | problem | brake | stop | engine,11122852 | 11151537 | 11140147 | 11155196 | 11270866
+kmeans_bert_mean,8,6132,car | not | problem | vehicle | no | engine | dealer | recall | miles | light,10295028 | 10548610 | 11266480 | 10512646 | 10429543
+kmeans_bert_mean,9,6180,car | not | problem | but | light | get | s | time | back | driving,10956195 | 10264852 | 10325839 | 10888673 | 10789808

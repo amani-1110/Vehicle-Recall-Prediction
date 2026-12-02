@@ -1,0 +1,82 @@
+{
+  "sampled_documents": 90000,
+  "fit_documents": 15000,
+  "validation_documents": 2000,
+  "similarity_experiments": 15,
+  "clustering_experiments": 21,
+  "selected_models": {
+    "lda": [
+      10,
+      "P10_DEFECT_TEXT_count_1"
+    ],
+    "nmf": [
+      10,
+      "P10_DEFECT_TEXT_tfidf_2"
+    ],
+    "kmeans_P10_DEFECT_TEXT_tfidf_2": [
+      10,
+      "P10_DEFECT_TEXT_tfidf_2"
+    ],
+    "kmeans_word2vec_skipgram": [
+      10,
+      "word2vec_skipgram"
+    ],
+    "kmeans_lsa": [
+      20,
+      "lsa"
+    ],
+    "kmeans_sentence_bert": [
+      10,
+      "sentence_bert"
+    ],
+    "kmeans_bert_mean": [
+      10,
+      "bert_mean"
+    ]
+  },
+  "component_models": {
+    "ELECTRICAL SYSTEM": {
+      "file": "family_1.joblib",
+      "representation": "sentence_bert",
+      "k": 3
+    },
+    "ENGINE AND COOLING": {
+      "file": "family_3.joblib",
+      "representation": "sentence_bert",
+      "k": 3
+    },
+    "AIR BAGS": {
+      "file": "family_0.joblib",
+      "representation": "sentence_bert",
+      "k": 8
+    },
+    "POWER TRAIN": {
+      "file": "family_9.joblib",
+      "representation": "sentence_bert",
+      "k": 5
+    },
+    "STEERING": {
+      "file": "family_13.joblib",
+      "representation": "sentence_bert",
+      "k": 5
+    },
+    "SERVICE BRAKES": {
+      "file": "family_12.joblib",
+      "representation": "sentence_bert",
+      "k": 3
+    },
+    "FUEL AND PROPULSION": {
+      "file": "family_7.joblib",
+      "representation": "sentence_bert",
+      "k": 3
+    },
+    "STRUCTURE": {
+      "file": "family_14.joblib",
+      "representation": "sentence_bert",
+      "k": 5
+    }
+  },
+  "failures": [],
+  "bertopic_enabled": true,
+  "limitations": "Sampled corpus; weak component relevance labels; manual same-defect review required; no full-corpus inference or recall detection yet; training assignments in-sample."
+}

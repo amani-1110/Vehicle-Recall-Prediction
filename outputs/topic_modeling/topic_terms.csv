@@ -1,0 +1,121 @@
+method,k,topic,terms
+lda,10,0,brake | windshield | window | fluid | line | rear | lines | subaru | glass | floor
+lda,10,1,frame | rusted | rust | toyota | truck | valve | housing | spare | inspection | tire
+lda,10,2,not | problem | recall | issue | door | car | but | vehicle | safety | s
+lda,10,3,not | recall | contact | repair | air | manufacturer | parts | nhtsa | available | number
+lda,10,4,bmw | spring | vw | mini | wipers | dashboard | high | beams | strut | springs
+lda,10,5,car | not | vehicle | but | problem | no | would | transmission | miles | after
+lda,10,6,front | side | passenger | rear | tire | tires | seat | driver | wheel | left
+lda,10,7,fuel | tank | gas | pump | gauge | water | smell | leak | gasoline | after
+lda,10,8,vehicle | failure | not | 000 | dealer | repaired | contact | while | manufacturer | taken
+lda,10,9,steering | light | engine | power | driving | car | while | turn | lights | vehicle
+lda,20,0,consumer | windshield | stated | jb | regards | wipers | writes | js | wiper | smd
+lda,20,1,frame | rusting | toyota | plate | salt | rot | thin | frames | 1994 | rotting
+lda,20,2,not | door | car | s | vehicle | open | lock | but | key | lights
+lda,20,3,vehicle | not | failure | 000 | contact | dealer | repaired | while | manufacturer | driving
+lda,20,4,dashboard | bmw | radio | sun | screen | visor | camera | driver | bracket | tesla
+lda,20,5,not | problem | recall | issue | car | told | dealer | but | vehicle | safety
+lda,20,6,spring | broke | leaf | unstable | flange | blade | columbia | upward | billed | attaches
+lda,20,7,melting | rubber | melt | fence | lens | cracking | crown | clean | substance | wells
+lda,20,8,oil | fire | engine | smoke | hood | subaru | burning | mazda | caught | rack
+lda,20,9,brake | brakes | pedal | stop | light | abs | lights | braking | system | floor
+lda,20,10,belt | volkswagen | vw | tensioner | unusual | passat | michelin | pulley | serpentine | fort
+lda,20,11,not | recall | contact | repair | nhtsa | number | manufacturer | parts | campaign | available
+lda,20,12,blower | rebuilt | whining | sluggish | 2500hd | 60000 | repeats | slippage | louisiana | 181
+lda,20,13,rubbing | jammed | activation | electric | disables | hawthorne | vinyl | jacking | door | not
+lda,20,14,front | rear | tire | tires | side | wheel | right | left | end | vehicle
+lda,20,15,fuel | tank | gas | pump | gauge | leak | smell | leaking | gasoline | exhaust
+lda,20,16,rv | a | weight | rotted | esp | attorney | refer | spectra | bas | freightliner
+lda,20,17,seat | passenger | side | window | driver | rear | glass | mirror | fell | buckle
+lda,20,18,car | not | vehicle | driving | steering | engine | while | but | problem | no
+lda,20,19,water | roof | hose | loss | drain | radiator | blind | spot | moves | actuator
+lda,30,0,se | el | la | de | un | lo | port | rusty | le | del
+lda,30,1,converter | exhaust | catalytic | pipe | clogged | lid | threshold | efficiency | vcs | p0420
+lda,30,2,door | not | side | open | lock | window | key | driver | rear | passenger
+lda,30,3,air | light | passenger | airbag | side | bag | front | not | gauge | sensor
+lda,30,4,dashboard | sun | visor | cracked | stay | dash | driver | sticky | vision | glare
+lda,30,5,engine | oil | kia | lexus | cylinder | acura | clutch | miles | engines | changes
+lda,30,6,spills | unstable | fragments | flange | drifting | q7 | def | flops | depth | 78k
+lda,30,7,z4 | 4400 | sterling | strike | flexible | mccall | 77074 | ant | p0008 | camaro
+lda,30,8,vehicle | failure | not | repaired | while | steering | dealer | 000 | warning | manufacturer
+lda,30,9,brake | brakes | truck | rusted | line | floor | rust | lines | braking | fluid
+lda,30,10,broke | spring | coil | springs | taurus | clock | pack | rear | loading | punctured
+lda,30,11,not | recall | contact | repair | nhtsa | number | manufacturer | campaign | parts | available
+lda,30,12,consumer | stated | jb | ball | regards | rod | js | writes | joints | recall
+lda,30,13,alternator | tahoe | liftgate | row | tensioner | matrix | pulley | serpentine | 142 | est
+lda,30,14,tire | tires | rear | front | wheel | miles | replaced | vibration | rotors | timing
+lda,30,15,fuel | tank | gas | pump | fill | durango | neck | filler | ground | valve
+lda,30,16,rv | rotted | acadia | attorney | trailers | expanded | freightliner | ref | warrants | norcold
+lda,30,17,glass | mirror | view | mirrors | trailblazer | straps | suburban | adjust | strap | clip
+lda,30,18,vehicle | not | 000 | contact | failure | dealer | while | repaired | mph | driving
+lda,30,19,bike | riding | theft | ny | drain | sc | screw | audio | leaves | edge
+lda,30,20,seat | belt | driver | passenger | not | seatbelt | belts | front | seats | side
+lda,30,21,toyota | frame | tundra | plate | inspection | salt | 2000 | state | rot | frames
+lda,30,22,interference | cornering | shaped | ounces | 70r16 | p235 | egg | uniroyal | pulsation | passenger
+lda,30,23,not | car | problem | recall | issue | but | vehicle | no | would | told
+lda,30,24,windshield | crack | subaru | cracked | valve | wipers | visibility | wiper | defrost | crankshaft
+lda,30,25,ecm | fl | fort | 002 | 129 | jacksonville | 904 | 954 | atlantic | 420
+lda,30,26,car | not | driving | vehicle | while | steering | light | power | no | engine
+lda,30,27,radio | cold | weather | hot | heat | screen | horn | camera | warm | tesla
+lda,30,28,information | c | s | 5 | 6 | u | xxx | act | b | freedom
+lda,30,29,controls | inoperative | synthetic | moderately | pebble | faced | impreza | severed | curvy | defrosting
+nmf,10,0,car | not | problem | engine | but | would | transmission | no | issue | miles
+nmf,10,1,contact | repair | recall repair | contact received | notification nhtsa | manufacturer | notification | not experienced | contact not | experienced failure
+nmf,10,2,vehicle | failure | repaired | vehicle not | 000 | contact | not | manufacturer | taken | dealer
+nmf,10,3,steering | power steering | power | wheel | steering wheel | turn | driving | while | assist | steering assist
+nmf,10,4,door | open | side | driver | lock | doors | rear | window | not | passenger
+nmf,10,5,recall | takata | takata recall | parts | available | not available | not | parts not | remedy | notice
+nmf,10,6,fuel | tank | gas | fuel tank | pump | gauge | fuel pump | fuel gauge | gasoline | gas tank
+nmf,10,7,seat | air | passenger | bag | air bag | side | airbag | light | front | belt
+nmf,10,8,brake | brakes | pedal | brake pedal | stop | abs | floor | lines | rear | truck
+nmf,10,9,information | xxx | u | u s | c | pursuant | freedom information | b 6 | redacted | pursuant freedom
+nmf,20,0,problem | not | issue | but | recall | fix | safety | ford | told | no
+nmf,20,1,repair | contact | recall repair | exceeded reasonable | reasonable amount | manufacturer exceeded | exceeded | amount time | time recall | notification nhtsa
+nmf,20,2,vehicle | failure | repaired | diagnosed | vehicle not | manufacturer | notified | not | repaired manufacturer | notified failure
+nmf,20,3,steering | power steering | power | wheel | steering wheel | turn | assist | steering assist | difficult | column
+nmf,20,4,door | open | side | lock | driver | doors | door not | side door | latch | passenger
+nmf,20,5,takata | takata recall | recall | airbag | remedy | 2016 | notice | received | parts | no
+nmf,20,6,fuel | tank | gas | fuel tank | pump | gauge | fuel pump | fuel gauge | gas tank | gasoline
+nmf,20,7,air | bag | air bag | light | bag light | passenger | bags | air bags | bag warning | side air
+nmf,20,8,brake | brakes | pedal | brake pedal | stop | abs | floor | lines | lights | braking
+nmf,20,9,tire | tires | rear | front | side | frame | wheel | miles | rusted | right
+nmf,20,10,information | xxx | u | u s | freedom information | pursuant | b 6 | redacted | pursuant freedom | s c
+nmf,20,11,engine | oil | light | engine light | check | check engine | came | light came | miles | on
+nmf,20,12,driving | while | while driving | mph | highway | road | approximately | warning | speed | lights
+nmf,20,13,available | parts | not available | parts not | not | confirms | vin tool | confirms parts | tool confirms | tool
+nmf,20,14,vehicle | current | dealer | failure | 000 | current mileage | updated | mileage | contact | would
+nmf,20,15,transmission | gear | miles | nissan | shift | gears | fluid | radiator | 000 miles | shifting
+nmf,20,16,car | not | start | would | drive | car not | started | back | would not | stop
+nmf,20,17,seat | passenger | belt | seat belt | airbag | side | driver | passenger seat | passenger side | front
+nmf,20,18,vehicle | contact | police | report | filed | police report | injuries | report filed | crashed | fire
+nmf,20,19,consumer | consumer stated | stated | consumer writes | writes | regards | writes regards | jb | smd | updated
+nmf,30,0,problem | not | issue | but | safety | fix | recall | told | many | dealership
+nmf,30,1,repair | recall repair | contact | exceeded reasonable | reasonable amount | manufacturer exceeded | exceeded | amount time | time recall | reasonable
+nmf,30,2,vehicle | diagnosed | failure | repaired | notified | manufacturer | repaired manufacturer | vehicle not | notified failure | not
+nmf,30,3,power steering | power | steering | assist | steering assist | loss | steering went | loss power | went | steering pump
+nmf,30,4,door | open | lock | doors | door not | latch | side door | driver | unlock | not open
+nmf,30,5,takata | takata recall | recall | airbag | remedy | notice | 2016 | received | no | parts
+nmf,30,6,fuel | tank | fuel tank | pump | fuel pump | gauge | fuel gauge | gasoline | fuel system | empty
+nmf,30,7,air | bag | air bag | bag light | bags | air bags | light | bag warning | side air | illuminated
+nmf,30,8,brake | brakes | pedal | brake pedal | stop | abs | floor | lines | braking | lights
+nmf,30,9,oil | engine | miles | oil change | change | consumption | oil consumption | 000 miles | engine oil | leak
+nmf,30,10,information | xxx | u | u s | freedom information | pursuant | b 6 | redacted | pursuant freedom | s c
+nmf,30,11,engine | light | engine light | check | check engine | came | light came | on | warning | warning light
+nmf,30,12,driving | while | while driving | mph | highway | approximately | driving approximately | road | stalled | warning
+nmf,30,13,available | parts | not available | parts not | not | confirms | vin tool | confirms parts | tool confirms | tool
+nmf,30,14,updated | 11 | 10 | lj | 000 updated | 09 | bf | 12 | 16 | cn
+nmf,30,15,transmission | gear | shift | nissan | miles | gears | fluid | shifting | radiator | reverse
+nmf,30,16,car | drive | not | car not | back | started | stop | parking | get | but
+nmf,30,17,seat | belt | seat belt | passenger seat | driver | passenger | buckle | belts | retract | belt not
+nmf,30,18,vehicle | contact | police | report | filed | police report | injuries | report filed | crashed | deploy
+nmf,30,19,consumer | consumer stated | stated | consumer writes | writes | regards | writes regards | jb | smd | smd consumer
+nmf,30,20,vehicle | dealer | failure | current | 000 | current mileage | mileage | taken | vehicle not | contact
+nmf,30,21,passenger | side | airbag | passenger side | driver | front | driver side | dashboard | dash | side airbag
+nmf,30,22,truck | back | get | highway | got | hit | started | road | went | could
+nmf,30,23,system | number | nhtsa | campaign | nhtsa campaign | contact | electrical system | electrical | jeep | number electrical
+nmf,30,24,steering | wheel | steering wheel | turn | left | right | turning | difficult | column | steering column
+nmf,30,25,start | would | key | ignition | would not | not start | not | battery | turn | switch
+nmf,30,26,tire | tires | front | miles | tread | pressure | replaced | size | flat | new
+nmf,30,27,ford | throttle | body | throttle body | escape | explorer | ford explorer | ford escape | ford dealer | f
+nmf,30,28,rear | frame | rusted | toyota | rust | window | frame rusted | axle | suspension | inspection
+nmf,30,29,gas | tank | gas tank | fill | filling | every | gas pedal | gauge | every time | station

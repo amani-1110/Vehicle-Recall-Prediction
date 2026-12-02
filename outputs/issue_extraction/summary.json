@@ -1,0 +1,81 @@
+{
+  "revision": 2,
+  "selected_rule": "svm_lexical",
+  "v1_candidate_rows": 41777,
+  "v1_test_union_micro_f1": 0.245252,
+  "hierarchy_benchmark": [
+    {
+      "split": "validation",
+      "method": "revised_hierarchy",
+      "documents": 1000,
+      "micro_precision": 0.7339246119733924,
+      "micro_recall": 0.28782608695652173,
+      "micro_f1": 0.4134915677701437,
+      "macro_f1": 0.2948379597025229,
+      "coverage": 0.374,
+      "mean_families": 0.451
+    },
+    {
+      "split": "validation",
+      "method": "NB08_document_SVM",
+      "documents": 1000,
+      "micro_precision": 0.643652561247216,
+      "micro_recall": 0.7539130434782608,
+      "micro_f1": 0.6944333199839807,
+      "macro_f1": 0.603032020526421,
+      "coverage": 0.959,
+      "mean_families": 1.347
+    },
+    {
+      "split": "test",
+      "method": "revised_hierarchy",
+      "documents": 1000,
+      "micro_precision": 0.7010526315789474,
+      "micro_recall": 0.2829226847918437,
+      "micro_f1": 0.40314769975786924,
+      "macro_f1": 0.27159795515396795,
+      "coverage": 0.394,
+      "mean_families": 0.475
+    },
+    {
+      "split": "test",
+      "method": "NB08_document_SVM",
+      "documents": 1000,
+      "micro_precision": 0.6344984802431611,
+      "micro_recall": 0.7094307561597282,
+      "micro_f1": 0.6698756518251103,
+      "macro_f1": 0.5300349353063476,
+      "coverage": 0.934,
+      "mean_families": 1.316
+    }
+  ],
+  "pilot_documents": 6000,
+  "split_counts": {
+    "train": 4000,
+    "validation": 1000,
+    "test": 1000
+  },
+  "sentences": 39257,
+  "evidence_spans": 42197,
+  "candidate_issue_rows": 3430,
+  "candidate_documents": 2288,
+  "unrecorded_candidate_rows": 760,
+  "importance_rows": 2737,
+  "status_counts": {
+    "unresolved": 31221,
+    "admin_only": 5209,
+    "candidate": 3095,
+    "outcome_unlinked": 1319,
+    "metadata_only": 1153,
+    "normal_or_uncertain": 200
+  },
+  "semantic_enabled": true,
+  "review_documents": 200,
+  "thresholds": {
+    "lexical": 0.12,
+    "semantic": 0.5,
+    "semantic_margin": 0.04
+  },
+  "full_corpus": false,
+  "limitations": "Pilot only; reused test was previously inspected; validation tuned on weak labels; heuristic cue filters and thresholds; candidate spans are not verified independent defects; importance is a proxy; outcome mentions are not attributed to a component; full corpus inference and manual validation pending."
+}

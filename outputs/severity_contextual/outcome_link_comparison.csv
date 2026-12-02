@@ -1,0 +1,7 @@
+outcome,positive_sample_rows,rule_candidates,contextual_candidates
+CRASH,21,0,1
+FIRE,11,0,0
+INJURED,13,0,0
+DEATHS,1,0,0
+MEDICAL_ATTN,11,0,0
+VEHICLES_TOWED_YN,50,1,0

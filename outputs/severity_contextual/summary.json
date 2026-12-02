@@ -1,0 +1,59 @@
+{
+  "sample_rows": 300,
+  "sample_outcome_positive": 66,
+  "device": "cuda",
+  "model": "MoritzLaurer/deberta-v3-xsmall-zeroshot-v1.1-all-33",
+  "nli_pairs": 1607,
+  "threshold": 0.75,
+  "original_severity": {
+    "impact_unspecified": 273,
+    "functional_cue": 13,
+    "safety_cue": 10,
+    "uncertain_safety_cue": 3,
+    "uncertain_functional_cue": 1
+  },
+  "contextual_severity": {
+    "impact_unspecified": 289,
+    "functional_cue": 11
+  },
+  "outcome_links": [
+    {
+      "outcome": "CRASH",
+      "positive_sample_rows": 21,
+      "rule_candidates": 0,
+      "contextual_candidates": 1
+    },
+    {
+      "outcome": "FIRE",
+      "positive_sample_rows": 11,
+      "rule_candidates": 0,
+      "contextual_candidates": 0
+    },
+    {
+      "outcome": "INJURED",
+      "positive_sample_rows": 13,
+      "rule_candidates": 0,
+      "contextual_candidates": 0
+    },
+    {
+      "outcome": "DEATHS",
+      "positive_sample_rows": 1,
+      "rule_candidates": 0,
+      "contextual_candidates": 0
+    },
+    {
+      "outcome": "MEDICAL_ATTN",
+      "positive_sample_rows": 11,
+      "rule_candidates": 0,
+      "contextual_candidates": 0
+    },
+    {
+      "outcome": "VEHICLES_TOWED_YN",
+      "positive_sample_rows": 50,
+      "rule_candidates": 1,
+      "contextual_candidates": 0
+    }
+  ],
+  "manual_review_rows": 40,
+  "limitations": "Outcome-enriched validation sample only; zero-shot scores uncalibrated; local context may omit evidence; no human validation yet; candidate links are not causal proof."
+}

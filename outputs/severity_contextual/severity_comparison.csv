@@ -1,0 +1,6 @@
+SEVERITY_BASIS,functional_cue,impact_unspecified
+functional_cue,0,13
+impact_unspecified,10,263
+safety_cue,0,10
+uncertain_functional_cue,0,1
+uncertain_safety_cue,1,2

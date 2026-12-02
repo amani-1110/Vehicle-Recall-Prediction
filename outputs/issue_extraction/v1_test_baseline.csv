@@ -1,0 +1,7 @@
+method,micro_precision,micro_recall,micro_f1
+dictionary,0.665087,0.357689,0.465193
+tfidf,0.32967,0.229397,0.270541
+sentence_bert,0.153896,0.60068,0.245018
+agreement,0.506619,0.357689,0.419323
+union,0.152539,0.625319,0.245252
+NB08_document_SVM,0.634498,0.709431,0.669876

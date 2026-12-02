@@ -1,0 +1,58 @@
+{
+  "representations": [
+    "P10_DEFECT_TEXT_binary_1",
+    "P10_DEFECT_TEXT_count_1",
+    "P10_DEFECT_TEXT_relative_1",
+    "P10_DEFECT_TEXT_tfidf_2",
+    "P4_STEM_tfidf_1",
+    "component_counts",
+    "lsa",
+    "word2vec_cbow",
+    "word2vec_skipgram",
+    "doc2vec",
+    "bert_cls",
+    "bert_mean",
+    "sentence_bert"
+  ],
+  "experiments": 95,
+  "failures": [],
+  "selected": [
+    "P10_DEFECT_TEXT_tfidf_2__linear_svm__C0.1",
+    "P4_STEM_tfidf_1__linear_svm__C0.1",
+    "sentence_bert__linear_svm__C1"
+  ],
+  "test_results": [
+    {
+      "experiment": "P10_DEFECT_TEXT_tfidf_2__linear_svm__C0.1",
+      "macro_f1": 0.5631337304148509,
+      "micro_f1": 0.7235275733727307,
+      "macro_AP": 0.6230129922634752,
+      "micro_precision": 0.721784479337906,
+      "micro_recall": 0.7252791068580542,
+      "hamming_loss": 0.035035608073563616
+    },
+    {
+      "experiment": "P4_STEM_tfidf_1__linear_svm__C0.1",
+      "macro_f1": 0.5556632801063339,
+      "micro_f1": 0.7146987667433764,
+      "macro_AP": 0.6150090492302784,
+      "micro_precision": 0.7413392092055331,
+      "micro_recall": 0.6899065846434268,
+      "hamming_loss": 0.0348159829484493
+    },
+    {
+      "experiment": "sentence_bert__linear_svm__C1",
+      "macro_f1": 0.5326110084498781,
+      "micro_f1": 0.7007078468146893,
+      "macro_AP": 0.5772245768310346,
+      "micro_precision": 0.7471294026577215,
+      "micro_recall": 0.6597174755069491,
+      "hamming_loss": 0.035622475211164156
+    }
+  ],
+  "train_rows": 57117,
+  "validation_threshold_rows": 6581,
+  "validation_ranking_rows": 6581,
+  "test_rows": 13226,
+  "limitations": "NB07 validation already used for representation comparison; weak labels, sampled corpus, bounded KNN training, no component importance or recall prediction. Test results apply only to labeled sampled complaints."
+}

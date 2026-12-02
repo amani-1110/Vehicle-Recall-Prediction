@@ -1,0 +1,26 @@
+{
+  "pilot_documents": 6000,
+  "issue_rows": 3430,
+  "component_rows": 9929,
+  "documents_with_span": 2288,
+  "reported_outcome_documents": 541,
+  "severity_basis": {
+    "impact_unspecified": 3071,
+    "functional_cue": 155,
+    "safety_cue": 146,
+    "uncertain_safety_cue": 33,
+    "uncertain_functional_cue": 25
+  },
+  "candidate_links": {
+    "CRASH_LINK_CANDIDATE": 2,
+    "FIRE_LINK_CANDIDATE": 1,
+    "INJURED_LINK_CANDIDATE": 1,
+    "DEATHS_LINK_CANDIDATE": 0,
+    "MEDICAL_ATTN_LINK_CANDIDATE": 0,
+    "VEHICLES_TOWED_YN_LINK_CANDIDATE": 3
+  },
+  "review_rows": 183,
+  "transformer_enabled": false,
+  "full_corpus": false,
+  "limitations": "Unvalidated heuristic severity and attribution, generic sentiment, incomplete span coverage, enriched manual review pending. No recall prediction or causal claims."
+}

@@ -1,0 +1,36 @@
+component,topic,training_size,terms,example_ids
+ELECTRICAL SYSTEM,0,2099,car | not | door | lights | while | light | problem | key | driving | turn,10425056 | 11270866 | 11154161 | 10268231 | 11217235
+ELECTRICAL SYSTEM,1,2333,car | not | vehicle | problem | recall | battery | would | start | fire | no,11296645 | 10860673 | 10292452 | 11329598 | 11031691
+ELECTRICAL SYSTEM,2,1568,vehicle | contact | failure | manufacturer | not | electrical system | electrical | number electrical | system | repair,10817095 | 10712680 | 10895916 | 10724069 | 11231946
+ENGINE AND COOLING,0,1397,vehicle | failure | engine | contact | not | repaired | manufacturer | 000 | vehicle not | dealer,10731819 | 10538507 | 10418544 | 10807128 | 10597129
+ENGINE AND COOLING,1,2176,car | engine | not | vehicle | driving | while | light | power | problem | no,10908610 | 11010206 | 10884450 | 10490447 | 11066199
+ENGINE AND COOLING,2,2427,engine | oil | car | not | vehicle | miles | problem | recall | issue | no,10860673 | 10492974 | 11266480 | 10512646 | 10672453
+AIR BAGS,0,591,air | air bag | bag | vehicle | illuminated | bag warning | failure | not | contact | repaired,10368490 | 10452582 | 10554097 | 10895916 | 10745061
+AIR BAGS,1,717,contact | repair | air bags | bags | number air | recall repair | contact received | contact not | experienced failure | air,10939919 | 10854351 | 10683199 | 10711891 | 10703555
+AIR BAGS,2,814,recall | airbag | not | bag | car | air bag | passenger | notice | air | parts,11035958 | 11041833 | 10870465 | 10948953 | 11005420
+AIR BAGS,3,1580,takata | recall | takata recall | parts | available | contact | repair | not | not available | bags,10894803 | 11365237 | 10946519 | 11044327 | 11033276
+AIR BAGS,4,766,deploy | vehicle | air | deployed | airbags | not deploy | not | bags | air bags | front,10606974 | 10335872 | 11139579 | 10680440 | 10437615
+AIR BAGS,5,797,airbag | light | bag | air bag | air | passenger | airbag light | seat | bag light | not,10614619 | 10824516 | 10950277 | 10606065 | 10584645
+AIR BAGS,6,567,airbag | not | air | bag | air bag | car | passenger | seat | vehicle | problem,10884074 | 10717799 | 11281765 | 11092186 | 11057709
+AIR BAGS,7,168,airbag | dash | dashboard | cracked | passenger | cracks | crack | bag | air bag | air,10679330 | 10701267 | 10777802 | 10653202 | 10903478
+POWER TRAIN,0,1253,transmission | car | not | gear | miles | ford | problem | vehicle | would | clutch,11140147 | 11217780 | 10276495 | 10464607 | 11104790
+POWER TRAIN,1,1203,vehicle | failure | contact | transmission | not | repaired | manufacturer | 000 | vehicle not | dealer,10884034 | 10758604 | 11031474 | 10535764 | 11339157
+POWER TRAIN,2,1092,transmission | gear | car | shift | shifting | not | vehicle | gears | problem | speed,10491061 | 10324504 | 10536893 | 10348686 | 11084999
+POWER TRAIN,3,1369,car | vehicle | not | engine | power | park | stop | driving | light | while,10884074 | 10542104 | 10273519 | 11154161 | 10352211
+POWER TRAIN,4,1083,transmission | car | not | vehicle | miles | rear | recall | problem | oil | engine,11246562 | 10434053 | 10512646 | 10955401 | 10700763
+STEERING,0,1381,steering | vehicle | failure | power steering | contact | steering wheel | not | wheel | repaired | power,11241993 | 10928652 | 10610783 | 10432781 | 11092346
+STEERING,1,1145,steering | wheel | steering wheel | wobble | speeds | car | problem | highway | death wobble | truck,11155196 | 10548610 | 10324504 | 11193718 | 11296785
+STEERING,2,1213,steering | power steering | power | car | turn | wheel | driving | steering wheel | while | not,10785544 | 11062056 | 10310372 | 11244124 | 10777884
+STEERING,3,1059,car | not | steering | vehicle | recall | would | wheel | driving | no | truck,11246562 | 10607259 | 10456794 | 11013302 | 10470237
+STEERING,4,1202,steering | power steering | power | car | recall | not | wheel | problem | steering wheel | issue,10276423 | 11376369 | 10432619 | 10286605 | 10281441
+SERVICE BRAKES,0,2371,brake | brakes | car | stop | pedal | not | braking | vehicle | brake pedal | no,10316613 | 10457896 | 10281094 | 11348508 | 10450846
+SERVICE BRAKES,1,2081,brake | vehicle | brakes | not | failure | contact | lines | pedal | brake pedal | 000,10429543 | 10419442 | 10851983 | 10372264 | 10430307
+SERVICE BRAKES,2,1045,abs | brake | light | brakes | lights | not | car | brake light | abs light | system,10824516 | 10331814 | 10904558 | 10348854 | 10301855
+FUEL AND PROPULSION,0,1616,car | engine | not | vehicle | fuel | throttle | gas | problem | power | light,10542104 | 10662192 | 11338119 | 10541736 | 11031525
+FUEL AND PROPULSION,1,1837,fuel | tank | gas | gas tank | fill | pump | smell | fuel tank | car | gauge,10373318 | 10353933 | 10507303 | 10378082 | 10474202
+FUEL AND PROPULSION,2,1882,fuel | vehicle | not | tank | contact | failure | fuel pump | pump | fuel system | gasoline,10468016 | 10376349 | 10508436 | 10894803 | 10395591
+STRUCTURE,0,731,car | not | recall | vehicle | door | front | rear | side | problem | but,11222054 | 11139579 | 11365237 | 10907484 | 10679249
+STRUCTURE,1,940,vehicle | contact | failure | not | repaired | vehicle not | manufacturer | 000 | notified | door,10475847 | 10775081 | 11355552 | 10818148 | 10794616
+STRUCTURE,2,768,frame | rust | rusted | toyota | rusting | truck | rear | vehicle | not | frame rusted,10586206 | 10677062 | 11292484 | 10970137 | 10551460
+STRUCTURE,3,873,door | open | not | latch | doors | door not | handle | side | sliding | passenger,11122852 | 10325839 | 10284898 | 11015599 | 10896146
+STRUCTURE,4,1166,dashboard | dash | paint | cracked | water | car | side | cracks | crack | airbag,10508389 | 10415431 | 10785544 | 10413483 | 10701267
