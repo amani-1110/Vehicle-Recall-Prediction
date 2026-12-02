@@ -1,0 +1,31 @@
+{
+  "corpus_documents": 1111077,
+  "historical_training_documents": 738351,
+  "training_end": "2020-12-31",
+  "vocabulary_sample": 60000,
+  "vocabulary_sizes": {
+    "P5_LEMMA_NOUN_1": 5000,
+    "P5_LEMMA_NOUN_2": 5000,
+    "P5_LEMMA_NOUN_3": 5000,
+    "P6_NEGATION_1": 5000,
+    "P6_NEGATION_2": 5000,
+    "P6_NEGATION_3": 5000,
+    "P10_DEFECT_TEXT_1": 5000,
+    "P10_DEFECT_TEXT_2": 5000,
+    "P10_DEFECT_TEXT_3": 5000
+  },
+  "component_candidate_rows": 715,
+  "association_transactions": 20000,
+  "frequent_itemsets": 115,
+  "association_rules": 39,
+  "network_edges": 67,
+  "component_network_edges": 540,
+  "temporal_case_vehicle_exposures": 29263,
+  "temporal_case_family_exposures": 5894,
+  "temporal_matched_pairs": 1500,
+  "temporal_selected_unique_complaints": 142885,
+  "temporal_window_days": 180,
+  "temporal_vocabulary_size": 1500,
+  "temporal_exposure_rows": 36000,
+  "limitations": "Fixed vocabulary; bounded training and event samples; retrospective conditional comparison; no causal or predictive claims."
+}

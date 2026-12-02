@@ -1,0 +1,116 @@
+support,itemsets
+0.1625,failure
+0.15395,engine
+0.1566,light
+0.1302,taken
+0.12545,mph
+0.12425,side
+0.1144,steering
+0.11055,air
+0.11265,only
+0.11155,power
+0.1037,replaced
+0.10045,front
+0.1,safety
+0.09365,brake
+0.0921,part
+0.08825,warning
+0.0902,times
+0.0872,service
+0.08825,needed
+0.0826,stop
+0.09095,rear
+0.0843,started
+0.086,driver
+0.08155,diagnosed
+0.0804,parts
+0.0826,vin
+0.08235,failed
+0.08135,system
+0.0823,passenger
+0.07845,new
+0.0755,turn
+0.07585,control
+0.07565,like
+0.0752,without
+0.07525,able
+0.0735,mechanic
+0.0718,transmission
+0.0728,due
+0.07215,came
+0.0711,road
+0.0282,engine | failure
+0.0572,failure | taken
+0.04585,failure | mph
+0.02195,failure | steering
+0.021,air | failure
+0.0218,failure | power
+0.0209,failure | part
+0.02725,failure | warning
+0.03165,failure | needed
+0.0349,diagnosed | failure
+0.0254,failure | vin
+0.0285,failed | failure
+0.02345,failure | system
+0.0214,failure | without
+0.0207,failure | mechanic
+0.0542,engine | light
+0.02295,engine | taken
+0.02675,engine | mph
+0.02375,engine | only
+0.02775,engine | power
+0.02135,engine | replaced
+0.02565,engine | warning
+0.0228,engine | service
+0.02365,engine | started
+0.0214,able | engine
+0.02485,came | engine
+0.02025,light | taken
+0.02135,light | side
+0.0226,air | light
+0.0225,light | only
+0.0247,light | power
+0.02225,light | replaced
+0.0241,brake | light
+0.03515,light | warning
+0.0201,light | times
+0.02315,light | service
+0.02315,light | stop
+0.02035,light | started
+0.0399,came | light
+0.0411,mph | taken
+0.02505,taken | warning
+0.03365,needed | taken
+0.03665,diagnosed | taken
+0.02195,taken | vin
+0.0221,failed | taken
+0.0275,mechanic | taken
+0.02175,mph | side
+0.02125,mph | steering
+0.0201,mph | power
+0.02395,mph | warning
+0.02165,mph | needed
+0.0292,diagnosed | mph
+0.0205,failed | mph
+0.0313,front | side
+0.0235,rear | side
+0.0471,driver | side
+0.0446,passenger | side
+0.02085,road | side
+0.05325,power | steering
+0.02305,steering | turn
+0.027,air | part
+0.0308,air | parts
+0.02585,air | vin
+0.0203,air | passenger
+0.02025,only | safety
+0.02245,driver | front
+0.02735,front | passenger
+0.0247,brake | stop
+0.0264,part | parts
+0.02275,diagnosed | warning
+0.02905,diagnosed | needed
+0.022,driver | passenger
+0.024,parts | vin
+0.02255,failure | mph | taken
+0.0202,diagnosed | needed | taken
