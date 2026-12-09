@@ -26,6 +26,7 @@ The following secondary questions organize the experiments around the approved r
 | RQ8 | What proportion of recalls can be flagged in advance, with what lead time and unmatched-alert burden? | 13, 13b, 15b |
 | RQ9 | Can historical complaint patterns estimate the probability of a vehicle-component recall within 30 days? | 14–15, 14b–15b |
 | RQ10 | How does performance change when monitoring components with prior or recent complaints? | 14–15, 14b–15b |
+| RQ11 | Do model rankings and the incremental value of NLP change across evaluation metrics? | 16 |
 
 ### Findings by research question
 
@@ -41,6 +42,7 @@ The following secondary questions organize the experiments around the approved r
 | RQ8 | The raw-count policy detected 928 of 1,903 events and 325 of 450 campaigns with prior complaint history and complete alert opportunity. Detected events had mean lead time of 91.7 days. Overall event detection was 11.05%; complete-alert precision was 2.33%, indicating substantial triage workload. |
 | RQ9 | In the revised common-cohort ablation, NLP improved test AP for four of five classifiers, generally modestly. Structured-only XGBoost had the highest observed test AP (0.015166); combined logistic regression was the validation winner (test AP 0.014893). |
 | RQ10 | In the revised cohort, observed 30-day recall prevalence increased from 0.0817% overall to 1.5494% for observations with at least ten recorded complaints in the preceding 90 days (~19×). Higher complaint activity is informative, but prediction remains difficult. |
+| RQ11 | Combined logistic regression leads on F1, F2, F0.5 and MCC; structured-only XGBoost leads on AP and ROC-AUC. TF-IDF + SVM leads on six of seven component classification metrics. |
 
 ### Hypotheses and interpretation
 
@@ -93,6 +95,7 @@ The cleaned data contain 1,111,077 unique complaints and 13,747 unique recall ca
 | 13b | Early-warning validation comparison under common alert caps |
 | 14b | Temporal CV and structured/text/combined recall prediction ablation |
 | 15b | Final revised held-out evaluation, paired feature comparisons and equal monthly review budgets |
+| 16 | Multi-metric sensitivity analysis using saved evaluation results; no retraining |
 
 NB10 and NB11 are pilot experiments; NB12 scales selected computationally efficient methods rather than every experimental encoder. Recall descriptions are not used to generate future-looking alert features. Alert matching uses the vehicle make, model, model year and standardized component family. Complaint availability dates are used for temporal features. NLP representation training uses historical complaints through 2020; later splits support model selection. Alert thresholds use 2023–2024 validation data. NB14 uses 2023 for training, January–June 2024 for calibration and July–December 2024 for selection. The final test period is January 2025–October 2026.
 
@@ -171,6 +174,35 @@ NB15b separately evaluates the 30-day models at equal monthly review budgets. Fo
 
 These are correctly flagged prediction observations, not unique recall campaigns. NLP's incremental value depends on the classifier and investigation capacity. For the validation-selected combined logistic model, the frozen threshold detected 248 of 10,871 test events (2.28%), including 108 of 1,593 campaigns, with mean lead time of 16.5 days among detected events. Among the 2,274 events with monitored positive opportunity, it detected 10.91%.
 
+### Metric sensitivity analysis (NB16)
+
+Model rankings depend on the evaluation objective. NB16 compares the 15 recall prediction configurations on the common historical test cohort (`all_monitored`), and separately exports rankings for the recent recorded-complaint cohort (`recorded_last3_ge1`). It reuses the NB08b and NB15b evaluation CSVs and derives additional metrics from the existing confusion counts; no models are retrained and no thresholds are retuned.
+
+| Metric | Highest-performing configuration (lowest for Brier score) | Test score |
+| --- | --- | ---: |
+| Average precision | Structured-only XGBoost | 0.015166 |
+| ROC-AUC | Structured-only XGBoost | 0.934875 |
+| Precision | Combined linear SVM | 0.035047 |
+| Recall | Combined XGBoost | 0.130886 |
+| F1 | Combined logistic regression | 0.052500 |
+| F2 | Combined logistic regression | 0.077396 |
+| F0.5 | Combined logistic regression | 0.039722 |
+| Matthews correlation coefficient (MCC) | Combined logistic regression | 0.060813 |
+| Balanced accuracy | Combined XGBoost | 0.563554 |
+| Brier score | Structured-only random forest | 0.000810 |
+| Brier skill score | Structured-only random forest | 0.007324 |
+| Accuracy | Text-only linear SVM | 0.998959 |
+
+Average precision remains the primary hyperparameter selection metric for recall prediction because the positive class is rare. F1 balances precision and recall at a fixed threshold; F2 emphasizes recall, while F0.5 emphasizes precision. MCC and balanced accuracy incorporate both classes. ROC-AUC measures ranking discrimination; Brier score evaluates probability error, and Brier skill compares it against a constant probability equal to observed cohort prevalence (a retrospective reference, not a deployable forecast). The very small Brier skill scores indicate limited improvement over that reference.
+
+Accuracy is misleading: text-only linear SVM achieves 99.8959% accuracy but only 0.9071% recall and 1.4047% F1. It misses over 99% of positive observations. An always-negative classifier would achieve approximately 99.9183% accuracy at the observed 0.0817% prevalence.
+
+Adding NLP to matched structured-only classifiers improves AP for four of five classifiers; F1, F2, F0.5, precision, recall, ROC-AUC, MCC, balanced accuracy, Brier score and Brier skill improve for three of five. Accuracy improves for two of five. These descriptive comparisons reinforce the modest, model-dependent contribution of text analytics. They are not significance tests.
+
+For component classification, TF-IDF bigrams + linear SVM leads on six of seven metrics among the evaluated test configurations: macro AP (0.637259), macro F1 (0.561714), micro F1 (0.727242), micro recall (0.736728), Hamming loss (0.034931; lower is better) and micro F2 (0.732904). Sentence-BERT + linear SVM leads on micro precision (0.728999). The contextual representation findings therefore remain robust across several metrics, rather than every metric.
+
+These rankings are retrospective comparisons at the original validation-selected operating thresholds. They do not imply that each model was optimized separately for every metric, nor should test-set winners be used to reselect a deployment model without independent validation. For investigation prioritization, AP, recall at a fixed review budget, and lead time should be considered alongside F1/F2 and probability calibration.
+
 ### Complaint-driven operational scenario
 
 | Recorded complaint history | Revised test observations | Observed next-30-day recall rate |
@@ -200,7 +232,6 @@ vehicle-recall-prediction/
 ├── outputs/                 # Figures, summaries and experiment results
 ├── README.md
 ├── requirements.txt
-├── requirements-cv.txt
 └── .gitignore
 ```
 
@@ -214,11 +245,10 @@ Python 3.11 is recommended. In PowerShell, from the repository root:
 conda create -n recall-prediction python=3.11 -y
 conda activate recall-prediction
 python -m pip install -r requirements.txt
-python -m pip install -r requirements-cv.txt
 python -m ipykernel install --user --name recall-prediction --display-name "Python (Recall Prediction)"
 ```
 
-The requirements list direct notebook dependencies rather than an exact environment lock. If using the original working environment, preserve it; for exact reproducibility, export its package versions separately with `python -m pip freeze > requirements-lock.txt`.
+The consolidated `requirements.txt` should include XGBoost in addition to the original dependencies. The requirements list direct notebook dependencies rather than an exact environment lock. If using the original working environment, preserve it; for exact reproducibility, export its package versions separately with `python -m pip freeze > requirements-lock.txt`.
 
 For an NVIDIA GPU, use the appropriate CUDA-enabled PyTorch wheel from the [PyTorch installation guide](https://pytorch.org/get-started/locally/). The project was run on Windows with an RTX 3060 Laptop GPU (6 GB VRAM) and a CUDA 12.8 PyTorch build. For that configuration, after installing requirements, if PyTorch is CPU-only:
 
@@ -257,8 +287,9 @@ After the original pipeline is available, run these notebooks in order (one kern
 | `13b_validation_alert_budget.ipynb` | Saved NB13 validation grid | `outputs/early_warning_budget/` |
 | `14b_recall_prediction_cv.ipynb` | Cleaned complaints, complaint families, NB12 monthly features and NB13 event registry | `outputs/recall_prediction_cv/` |
 | `15b_final_evaluation_cv.ipynb` | NB14b frozen predictions and original early-warning results | `outputs/final_evaluation_cv/` |
+| `16_metric_sensitivity_analysis.ipynb` | `outputs/final_evaluation_cv/nb14_test_probability_metrics.csv` and `outputs/component_classification_cv/test_results.csv` | `outputs/metric_sensitivity/` |
 
-NB08b and NB14b can run independently. NB15b requires NB14b. Preserve the original NB08 models and NB12 outputs; the revised classifier selected the same TF-IDF/SVM configuration but may differ in fitted weights and thresholds. The recall ablation deliberately uses the original frozen NLP signals, not an end-to-end retuned pipeline. If the required local artifacts exist, no original notebooks or embeddings need to be regenerated. XGBoost is enabled by default; `RUN_XGB` can be disabled if the dependency is unavailable, but this omits its experiments. All five extension notebooks were executed on the project data with saved results.
+NB08b and NB14b can run independently. NB15b requires NB14b. Preserve the original NB08 models and NB12 outputs; the revised classifier selected the same TF-IDF/SVM configuration but may differ in fitted weights and thresholds. The recall ablation deliberately uses the original frozen NLP signals, not an end-to-end retuned pipeline. If the required local artifacts exist, no original notebooks or embeddings need to be regenerated. XGBoost is enabled by default; `RUN_XGB` can be disabled if the dependency is unavailable, but this omits its experiments. All six extension notebooks were executed on the project data with saved results. NB16 requires only the two small evaluation CSVs listed above; it does not require the large prediction file, new dependencies or model training.
 
 ## Limitations
 
@@ -270,6 +301,7 @@ NB08b and NB14b can run independently. NB15b requires NB14b. Preserve the origin
 - Unmatched alerts are not proof of nonexistent defects; they indicate no observed matching recall within the evaluation horizon. Incomplete follow-up is treated separately.
 - The chronological test period was already evaluated in the original study; it is a reused historical holdout, not a newly collected independent test set.
 - The revised ablation isolates incremental NLP value within the recorded-component population; it does not quantify the effect of NLP-only coverage expansion. Frozen representations and weak labels limit the component CV interpretation.
+- Multi-metric rankings use existing validation-selected thresholds, not metric-specific hyperparameter or threshold tuning. Differences are descriptive; statistical significance was not established.
 - No demonstrated live deployment, causal inference or validated vehicle-specific safety probabilities.
 
 ## Output locations
@@ -281,6 +313,7 @@ NB08b and NB14b can run independently. NB15b requires NB14b. Preserve the origin
 | Early-warning validation caps | `outputs/early_warning_budget/validation_equal_alert_cap.csv` |
 | Recall prediction tuning | `outputs/recall_prediction_cv/` (`best_hyperparameters.csv`, `cv_recall_prediction_results.csv`, `validation_model_comparison.csv`) |
 | Final ablation and review budgets | `outputs/final_evaluation_cv/` (`feature_ablation_results.csv`, `feature_ablation_deltas.csv`, `equal_budget_ablation_deltas.csv`, `nb14_test_event_detection.csv`) |
+| Multi-metric sensitivity | `outputs/metric_sensitivity/` (`recall_metrics.csv`, `recall_metric_rankings.csv`, `recall_metric_winners.csv`, `nlp_metric_deltas.csv`, `nlp_metric_summary.csv`, `component_metrics.csv`, `component_metric_rankings.csv`, `recall_rank_heatmap.png`) |
 | Original results | `outputs/final_evaluation/` and corresponding original notebook directories |
 
 Keep large generated prediction files, embeddings and model artifacts locally; they are necessary for downstream execution but should not be committed if they exceed GitHub's file-size limit. Small CSV summaries, plots and executed notebooks can be committed.
