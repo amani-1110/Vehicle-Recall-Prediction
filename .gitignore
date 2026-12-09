@@ -58,3 +58,5 @@ venv/
 .DS_Store
 Thumbs.db
 Desktop.ini
+
+outputs/recall_prediction_cv/frozen_test_predictions.csv
