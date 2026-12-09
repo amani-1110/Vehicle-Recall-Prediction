@@ -1,0 +1,60 @@
+representation,model,parameters,CV_macro_AP
+P10_DEFECT_TEXT_tfidf_2,linear_svm,"{""C"": 0.1}",0.6467420105557917
+P10_DEFECT_TEXT_count_1,logistic,"{""C"": 0.1}",0.6014319691975117
+sentence_bert,mlp,"{""alpha"": 0.001, ""hidden_layer_sizes"": [64]}",0.6222761011498327
+P4_STEM_tfidf_1,linear_svm,"{""C"": 0.1}",0.6420667725803768
+P10_DEFECT_TEXT_relative_1,linear_svm,"{""C"": 10}",0.6069371821870675
+sentence_bert,logistic,"{""C"": 10}",0.6067417764320792
+P10_DEFECT_TEXT_tfidf_2,logistic,"{""C"": 1}",0.6271820384717354
+P4_STEM_tfidf_1,logistic,"{""C"": 1}",0.6226138832512159
+sentence_bert,linear_svm,"{""C"": 1}",0.6099126560497147
+P10_DEFECT_TEXT_binary_1,linear_svm,"{""C"": 0.1}",0.5862598078119975
+P10_DEFECT_TEXT_binary_1,logistic,"{""C"": 0.1}",0.6046503852477426
+P10_DEFECT_TEXT_count_1,linear_svm,"{""C"": 0.1}",0.575886202165258
+lsa,mlp,"{""alpha"": 0.0001, ""hidden_layer_sizes"": [64]}",0.5686576139961431
+P10_DEFECT_TEXT_tfidf_2,complement_nb,"{""alpha"": 0.1}",0.5473285026610958
+lsa,logistic,"{""C"": 10}",0.5460892857227931
+lsa,linear_svm,"{""C"": 10}",0.5488866650359477
+bert_mean,linear_svm,"{""C"": 10}",0.5484608508698213
+P10_DEFECT_TEXT_relative_1,logistic,"{""C"": 10}",0.5609760570359043
+P10_DEFECT_TEXT_tfidf_2,multinomial_nb,"{""alpha"": 0.1}",0.5473285026610958
+P4_STEM_tfidf_1,complement_nb,"{""alpha"": 0.1}",0.5256686392541353
+P4_STEM_tfidf_1,multinomial_nb,"{""alpha"": 0.1}",0.5256686392541353
+word2vec_skipgram,logistic,"{""C"": 10}",0.562737235968985
+word2vec_skipgram,mlp,"{""alpha"": 0.0001, ""hidden_layer_sizes"": [64]}",0.5673960174840383
+P10_DEFECT_TEXT_count_1,multinomial_nb,"{""alpha"": 0.1}",0.4976082763784357
+sentence_bert,knn,"{""metric"": ""cosine"", ""n_neighbors"": 15}",0.5191220634762047
+P10_DEFECT_TEXT_tfidf_2,knn,"{""metric"": ""cosine"", ""n_neighbors"": 15}",0.5078877574675297
+word2vec_skipgram,linear_svm,"{""C"": 10}",0.5641126078266029
+P10_DEFECT_TEXT_binary_1,multinomial_nb,"{""alpha"": 0.1}",0.49196996074818394
+bert_mean,logistic,"{""C"": 10}",0.5173528673997936
+word2vec_cbow,logistic,"{""C"": 10}",0.5521691037824548
+word2vec_cbow,linear_svm,"{""C"": 10}",0.5480720444867063
+lsa,knn,"{""metric"": ""cosine"", ""n_neighbors"": 15}",0.4656341736726588
+component_counts,linear_svm,"{""C"": 0.1}",0.5131258772765738
+component_counts,logistic,"{""C"": 0.1}",0.5212921346349634
+P10_DEFECT_TEXT_count_1,bernoulli_nb,"{""alpha"": 0.1}",0.46863143459760154
+P10_DEFECT_TEXT_relative_1,bernoulli_nb,"{""alpha"": 0.1}",0.46863143459760154
+P10_DEFECT_TEXT_binary_1,bernoulli_nb,"{""alpha"": 0.1}",0.46863143459760154
+P4_STEM_tfidf_1,bernoulli_nb,"{""alpha"": 0.1}",0.465886514268689
+P10_DEFECT_TEXT_count_1,complement_nb,"{""alpha"": 0.1}",0.4945388547858811
+word2vec_skipgram,knn,"{""metric"": ""euclidean"", ""n_neighbors"": 15}",0.47644301731557254
+sentence_bert,gaussian_nb,"{""var_smoothing"": 1e-07}",0.4064973230531543
+P10_DEFECT_TEXT_binary_1,complement_nb,"{""alpha"": 0.1}",0.4897782100858887
+P10_DEFECT_TEXT_relative_1,complement_nb,"{""alpha"": 0.1}",0.44756985291998386
+component_counts,multinomial_nb,"{""alpha"": 0.1}",0.4356582882118571
+P10_DEFECT_TEXT_tfidf_2,bernoulli_nb,"{""alpha"": 0.1}",0.47834583445111595
+component_counts,complement_nb,"{""alpha"": 0.1}",0.4343298834889719
+lsa,gaussian_nb,"{""var_smoothing"": 1e-09}",0.41631301078277866
+component_counts,bernoulli_nb,"{""alpha"": 0.1}",0.353091564772394
+doc2vec,logistic,"{""C"": 10}",0.3721210394293139
+bert_cls,linear_svm,"{""C"": 10}",0.4046662418813394
+doc2vec,linear_svm,"{""C"": 1}",0.3733979077967697
+bert_cls,logistic,"{""C"": 10}",0.38198529309731716
+word2vec_skipgram,gaussian_nb,"{""var_smoothing"": 1e-09}",0.3673294238556359
+word2vec_cbow,gaussian_nb,"{""var_smoothing"": 1e-09}",0.3334622936275988
+doc2vec,gaussian_nb,"{""var_smoothing"": 1e-09}",0.28118353264147417
+component_counts,gaussian_nb,"{""var_smoothing"": 1e-09}",0.3747239250803081
+P10_DEFECT_TEXT_relative_1,multinomial_nb,"{""alpha"": 0.1}",0.44756985291998386
+bert_mean,gaussian_nb,"{""var_smoothing"": 1e-09}",0.14393977553786283
+bert_cls,gaussian_nb,"{""var_smoothing"": 1e-09}",0.09890074738362768

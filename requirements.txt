@@ -24,3 +24,4 @@ bertopic
 jupyter
 ipykernel
 ipython
+xgboost

@@ -19,13 +19,13 @@ The following secondary questions organize the experiments around the approved r
 | RQ1 | How do complaint frequency, reported severity and temporal patterns change before recalls? | 02–04 |
 | RQ2 | How do preprocessing choices affect defect-related text representations and classification? | 05, 07 |
 | RQ3 | Which terms and word associations characterize defects, and how do they differ between pre-recall and comparison periods? | 06 |
-| RQ4 | Which document representations and classifiers best identify affected vehicle components? | 07–08 |
+| RQ4 | Which document representations and classifiers best identify affected vehicle components? | 07–08, 07b–08b |
 | RQ5 | Can similarity, clustering and topic modeling discover recurring defect patterns beyond broad component categories? | 09 |
 | RQ6 | Can NLP distinguish individual issues and estimate component-specific importance, sentiment and severity? | 10–11b |
-| RQ7 | Do importance-, sentiment- and severity-weighted signals improve early detection compared with raw complaint frequencies? | 12–13, 15 |
-| RQ8 | What proportion of recalls can be flagged in advance, with what lead time and unmatched-alert burden? | 13, 15 |
-| RQ9 | Can historical complaint patterns estimate the probability of a vehicle-component recall within 30 days? | 14–15 |
-| RQ10 | How does performance change when monitoring components with prior or recent complaints? | 14–15 |
+| RQ7 | Do importance-, sentiment- and severity-weighted signals improve early detection compared with raw complaint frequencies? | 12–13, 13b, 15b |
+| RQ8 | What proportion of recalls can be flagged in advance, with what lead time and unmatched-alert burden? | 13, 13b, 15b |
+| RQ9 | Can historical complaint patterns estimate the probability of a vehicle-component recall within 30 days? | 14–15, 14b–15b |
+| RQ10 | How does performance change when monitoring components with prior or recent complaints? | 14–15, 14b–15b |
 
 ### Findings by research question
 
@@ -34,13 +34,13 @@ The following secondary questions organize the experiments around the approved r
 | RQ1 | Matched pre-recall windows show higher mean complaint counts, with a median difference of zero. Steering and braking show sharp final-month increases in the exploratory component plots. Reported outcome proportions do not consistently increase; aggregate seasonality is not evidence of component-specific seasonality. |
 | RQ2 | Negation removal can reverse the meaning of malfunction reports. In the unigram TF-IDF validation comparison, stemming achieved micro F1 of 67.50%, while boilerplate removal achieved macro average precision of 59.66%. Differences were modest. |
 | RQ3 | The initial association network was dominated by reporting boilerplate. The revised analysis produced 39 association rules and 540 component-network edges, and retrieved 142,885 unique complaints for temporal text analysis. Steering → power had lift of approximately 4.17. Pre-recall differences are exploratory and may be driven by large campaigns. |
-| RQ4 | Across 22 representation benchmarks and 95 classifier experiments, TF-IDF (unigrams and bigrams) with a multilabel linear SVM (C=0.1) was the strongest overall selected classifier: test micro F1 72.35%, macro F1 56.31%, macro average precision 62.30%. Frozen contextual encoders did not consistently outperform lexical representations. |
+| RQ4 | The original benchmark selected TF-IDF with a multilabel linear SVM (C=0.1). The revised temporal CV benchmark (13 representations, 59 representation–classifier combinations) selected the same configuration: test micro F1 72.72%, macro F1 56.17%, macro AP 63.73%. Frozen contextual encoders did not consistently outperform lexical representations. |
 | RQ5 | LSA with cosine similarity achieved Precision@5 of 59% using shared component labels as a relevance proxy. NMF produced higher topic coherence than LDA (NPMI 0.3837 vs. 0.1062). Sentence-BERT was selected for all eight component-specific clustering models. Cluster overlap and lack of verified same-defect labels limit interpretation. |
 | RQ6 | The original extraction union was overly permissive: a mileage-only statement was assigned to four component families. The revised hierarchy improved micro precision from 15.25% to 70.11% but reduced recall from 62.53% to 28.29% against weak component labels. Severity was unspecified for 89.5% of pilot issue statements; zero-shot contextual severity did not resolve the coverage problem. Issue-level manual validation remains pending. |
 | RQ7 | Full-corpus inference expanded recorded complaint-component links from 1,400,031 to 1,901,778 combined candidate links (+35.84%). Weighted signals did not consistently outperform raw counts. The union alert policy produced fewer unmatched alerts but also fewer detections; different thresholds prevent attributing the difference to NLP alone. |
 | RQ8 | The raw-count policy detected 928 of 1,903 events and 325 of 450 campaigns with prior complaint history and complete alert opportunity. Detected events had mean lead time of 91.7 days. Overall event detection was 11.05%; complete-alert precision was 2.33%, indicating substantial triage workload. |
-| RQ9 | Raw and NLP-enriched logistic regression achieved test ROC-AUC of 0.9271 and 0.9282, respectively, with nearly identical average precision (~0.0144). Neither consistently improved probability accuracy over the constant-prevalence benchmark. |
-| RQ10 | Observed 30-day recall prevalence increased from 0.0763% overall to 1.5494% for observations with at least ten recorded complaints in the preceding 90 days (~20×). Within this higher-complaint cohort the raw model achieved ROC-AUC 0.6812, recall 32.11% and precision 3.05% at its frozen threshold. Higher complaint activity is informative, but prediction remains difficult. |
+| RQ9 | In the revised common-cohort ablation, NLP improved test AP for four of five classifiers, generally modestly. Structured-only XGBoost had the highest observed test AP (0.015166); combined logistic regression was the validation winner (test AP 0.014893). |
+| RQ10 | In the revised cohort, observed 30-day recall prevalence increased from 0.0817% overall to 1.5494% for observations with at least ten recorded complaints in the preceding 90 days (~19×). Higher complaint activity is informative, but prediction remains difficult. |
 
 ### Hypotheses and interpretation
 
@@ -52,7 +52,7 @@ The following secondary questions organize the experiments around the approved r
 | H4: NLP can identify overlooked component associations. | Additional candidates were identified, but their correctness requires independent validation. |
 | H5: Importance and severity weighting improve early detection. | Not consistently supported at the evaluated thresholds. |
 | H6: Complaint monitoring provides advance warning of recalls. | Supported for a subset of events, subject to low alert precision and incomplete coverage. |
-| H7: NLP-enriched models outperform raw-feature recall prediction. | Not consistently supported, including equal-budget comparisons. |
+| H7: NLP-enriched models outperform raw-feature recall prediction. | Partially supported: four of five classifiers improved in test AP, but the gains were generally small and equal-budget results were mixed. |
 | H8: Recent complaint activity is associated with higher recall likelihood. | Supported descriptively in the held-out monitored population; no causal claim. |
 
 The main hypothesis is partially supported: complaint patterns can flag a subset of subsequent recalls in advance, but exact defect correspondence and the incremental predictive benefit of NLP are not established.
@@ -87,7 +87,12 @@ The cleaned data contain 1,111,077 unique complaints and 13,747 unique recall ca
 | 12 | Full-corpus lexical/SVM inference and weighted complaint time series |
 | 13 | Threshold-based early warning: fixed, growth, moving-average, Z-score, EWMA and CUSUM |
 | 14 | Supervised 30-day recall prediction, calibration and threshold selection |
-| 15 | Held-out detection, lead time, unmatched alerts, probability metrics and equal-budget comparisons |
+| 15 | Original held-out detection, lead time, unmatched alerts, probability metrics and equal-budget comparisons |
+| 07b | Interpret lexical versus contextual representations using saved NB07 results |
+| 08b | Temporal cross-validation and hyperparameter tuning for component classification |
+| 13b | Early-warning validation comparison under common alert caps |
+| 14b | Temporal CV and structured/text/combined recall prediction ablation |
+| 15b | Final revised held-out evaluation, paired feature comparisons and equal monthly review budgets |
 
 NB10 and NB11 are pilot experiments; NB12 scales selected computationally efficient methods rather than every experimental encoder. Recall descriptions are not used to generate future-looking alert features. Alert matching uses the vehicle make, model, model year and standardized component family. Complaint availability dates are used for temporal features. NLP representation training uses historical complaints through 2020; later splits support model selection. Alert thresholds use 2023–2024 validation data. NB14 uses 2023 for training, January–June 2024 for calibration and July–December 2024 for selection. The final test period is January 2025–October 2026.
 
@@ -107,40 +112,76 @@ The held-out test period contains 10,871 recall events and 1,593 campaigns. In t
 
 The recorded-count baseline detected 928 of 1,903 events and 325 of 450 campaigns in the conditional full-opportunity cohort. Across all test campaigns, it detected 424 of 1,593 (26.62%). It produced 54,765 unmatched complete alerts, compared with 12,124 for the union signal. Thresholds differ, so this reduction cannot be attributed to NLP alone. Lead time is conditional on successful detection.
 
-### Next-30-day probability prediction
+### Component classification and representation comparison (NB07b–08b)
 
-| Test metric | Raw-feature logistic regression | NLP-enriched logistic regression |
-| --- | ---: | ---: |
-| ROC-AUC | 0.9271 | 0.9282 |
-| Average precision | 0.01437 | 0.01435 |
-| Precision at frozen threshold | 3.50% | 3.81% |
-| Recall at frozen threshold | 8.67% | 3.86% |
-| Brier score | 0.0007653 | 0.0007795 |
+The revised benchmark evaluates 59 compatible representation–classifier combinations across 13 representations using three expanding temporal validation folds (2021 H1, 2021 H2 and 2022 H1). Hyperparameters are selected using historical validation data; separate portions of 2022 H2 are used for threshold selection and ranking. Six selected or prespecified matched models are evaluated on 13,226 labeled test complaints.
 
-The test set contains 3,296,672 monitored prediction observations, with an event prevalence of 0.0763%. Among observations with at least ten recorded complaints in the preceding three months, observed next-30-day recall prevalence was 1.55%. The probabilities are not sufficiently validated for live operational use; both models have worse overall Brier scores than the retrospective constant-prevalence benchmark.
+| Representation | Classifier | Macro AP | Macro F1 | Micro F1 |
+| --- | --- | ---: | ---: | ---: |
+| TF-IDF (unigrams + bigrams) | Linear SVM (C=0.1) | **0.637259** | **0.561714** | **0.727242** |
+| Count vectors | Logistic regression | 0.578718 | 0.546428 | 0.708226 |
+| Sentence-BERT | MLP | 0.600120 | 0.529529 | 0.705606 |
+| Sentence-BERT | Linear SVM | 0.589644 | 0.529110 | 0.702423 |
+| BERT mean pooling | Linear SVM | 0.519402 | 0.473907 | 0.636042 |
+| BERT CLS | Linear SVM | 0.375698 | 0.357816 | 0.498111 |
 
-### Key findings
+The original NB07 validation benchmark also favored TF-IDF in macro AP (0.5993 versus 0.5750 for Sentence-BERT, 0.4362 for BERT mean and 0.3007 for BERT CLS). Sentence-BERT nevertheless achieved higher fixed-threshold macro F1 in that benchmark (0.5179 versus 0.4962). A plausible explanation is that complaint narratives share relatively homogeneous contexts and recurring technical vocabulary, making lexical features highly discriminative. This is not an established causal explanation. The contextual encoders were frozen, not task-fine-tuned; some MLP fits generated convergence warnings. Sentence-BERT remains useful for component-specific clustering.
 
-- Complaint frequency is a strong baseline, especially when prior complaint evidence is available.
-- TF-IDF plus linear SVM performed well in component classification (held-out micro F1 72.35%). Contextual representations were useful for semantic retrieval and topic discovery but did not consistently outperform simpler features.
-- NLP expands component coverage and helps characterize reported issues; it did not consistently improve final recall prediction at equal alert budgets.
-- Severity and importance are experimental proxies. Many consequences cannot be reliably assigned to individual components.
-- Approximately three months of lead time for successfully detected events may support earlier investigation and planning, but low precision requires human triage.
+### Next-30-day recall prediction: revised feature ablation (NB14b–15b)
+
+The revised experiment compares five classifiers on three feature sets, using the same recorded-component monitoring population and prediction cutoffs. Unlike the original NB14, the structured baseline is reconstructed directly from cleaned complaint tables rather than using union-based severity features influenced by NLP.
+
+- **Structured only (`raw`):** complaint counts and growth, recorded outcomes (e.g., crashes, fires and injuries), vehicle age, component identity, calendar features and prior recall history.
+- **Text only (`text`):** NLP-predicted component counts, extracted spans, importance, safety cues, negative sentiment and text-derived severity.
+- **Combined (`enriched`):** structured and text-derived features together.
+
+Each of the 15 configurations is tuned using three expanding temporal CV folds in 2023. A 30-day purge excludes training targets overlapping validation. Hyperparameters are selected by inverse-sampling-weighted average precision (AP). Early 2024 is reserved for calibration and late 2024 for threshold selection and ranking; January 2025–October 2026 is the historical test period. The common test cohort contains 2,833,248 observations and 2,315 positives (0.0817% prevalence). AP is the primary ranking metric because of severe class imbalance.
+
+| Classifier | Validation AP: structured | Validation AP: text | Validation AP: combined |
+| --- | ---: | ---: | ---: |
+| Logistic regression | 0.013967 | 0.005173 | **0.014015** |
+| Random forest | 0.013379 | 0.005074 | 0.013358 |
+| XGBoost | 0.011637 | 0.006033 | 0.012568 |
+| Linear SVM | 0.011368 | 0.006597 | 0.011491 |
+| Histogram gradient boosting | 0.008574 | 0.006447 | 0.009141 |
+
+| Classifier | Test AP: structured | Test AP: text | Test AP: combined | Combined − structured AP |
+| --- | ---: | ---: | ---: | ---: |
+| Logistic regression | 0.014664 | 0.004325 | 0.014893 | +0.000229 |
+| Random forest | 0.013586 | 0.004795 | 0.013658 | +0.000072 |
+| XGBoost | **0.015166** | 0.005081 | 0.014435 | −0.000731 |
+| Linear SVM | 0.013477 | 0.004710 | 0.013717 | +0.000240 |
+| Histogram gradient boosting | 0.012137 | 0.005034 | 0.013606 | +0.001469 |
+
+Combined logistic regression is the validation-selected winner. Its test AP is about 18 times the test prevalence baseline, but its absolute AP remains low; at its frozen threshold, precision is 3.42% and recall is 11.32%. Structured-only XGBoost has the highest observed test AP, a retrospective comparison rather than a new model-selection decision. Adding text improves four of five classifiers, with the largest relative increase for histogram gradient boosting (about 12.1%). These improvements are descriptive; statistical significance has not been established. Text-only models consistently underperform structured-only models.
+
+The original NB14/15 experiment remains available as a historical benchmark (3,296,672 test observations; raw/enriched logistic AP 0.01437/0.01435). Its monitoring population and feature construction differ, so scores should not be interpreted as directly comparable improvements from the revised experiment.
+
+### Investigation workload and early-warning comparisons
+
+NB13b compares threshold-based signals on validation data under common maximum alert caps. Actual alert counts can differ within each cap; this is not an equal-workload held-out replay. At the lowest cap (27,615 alerts), SVM-predicted counts detected 5.23% of eligible events versus 2.62% for raw counts. At higher caps, raw counts and structured severity were competitive or stronger. The original 180-day test findings above remain unchanged.
+
+NB15b separately evaluates the 30-day models at equal monthly review budgets. For logistic regression, across 22 test cutoffs:
+
+| Reviews per month | Structured-only true positives | Combined true positives |
+| ---: | ---: | ---: |
+| 25 | 20 | 16 |
+| 100 | 92 | 98 |
+| 500 | 337 | 342 |
+
+These are correctly flagged prediction observations, not unique recall campaigns. NLP's incremental value depends on the classifier and investigation capacity. For the validation-selected combined logistic model, the frozen threshold detected 248 of 10,871 test events (2.28%), including 108 of 1,593 campaigns, with mean lead time of 16.5 days among detected events. Among the 2,274 events with monitored positive opportunity, it detected 10.91%.
 
 ### Complaint-driven operational scenario
 
-The following test results concern prediction observations (vehicle–model year–component at a monthly cutoff), not unique recall campaigns. Cohorts are nested and should not be added together.
+| Recorded complaint history | Revised test observations | Observed next-30-day recall rate |
+| --- | ---: | ---: |
+| All monitored | 2,833,248 | 0.0817% |
+| At least one in 30 days | 108,148 | 0.5816% |
+| At least one in 90 days | 236,670 | 0.4707% |
+| At least five in 90 days | 19,890 | 1.1111% |
+| At least ten in 90 days | 7,035 | 1.5494% |
 
-| Recorded complaint history | Observations | Observed next-30-day recall rate | Raw-model ROC-AUC | Raw-model recall at frozen threshold |
-| --- | ---: | ---: | ---: | ---: |
-| All monitored observations | 3,296,672 | 0.0763% | 0.9271 | 8.67% |
-| At least 1 in 30 days | 108,148 | 0.5816% | 0.7893 | 16.22% |
-| At least 1 in 90 days | 236,670 | 0.4707% | 0.8015 | 12.57% |
-| At least 3 in 90 days | 42,312 | 0.8815% | 0.7473 | 21.18% |
-| At least 5 in 90 days | 19,890 | 1.1111% | 0.7281 | 26.24% |
-| At least 10 in 90 days | 7,035 | 1.5494% | 0.6812 | 32.11% |
-
-At equal monthly review budgets of 25, 100 and 500 predictions, the raw model identified 14, 96 and 334 positive observations across the test period; the enriched model identified 17, 85 and 333. These are 30-day prediction outcomes, not unique campaign detections. NB13's early-warning methods were not replayed at equivalent test alert budgets.
+These nested cohorts show that recent complaint activity is informative. They do not establish causality or calibrated vehicle-specific safety probabilities.
 
 ## Managerial implications
 
@@ -155,10 +196,11 @@ vehicle-recall-prediction/
 │   ├── interim/             # Filtered CSVs (ignored)
 │   └── processed/           # Cleaned data, embeddings, models, checkpoints (ignored)
 ├── docs/                    # Data dictionaries and project documentation
-├── notebooks/               # Sequential notebooks 01–15 and 11b
+├── notebooks/               # Original notebooks plus CV extensions
 ├── outputs/                 # Figures, summaries and experiment results
 ├── README.md
 ├── requirements.txt
+├── requirements-cv.txt
 └── .gitignore
 ```
 
@@ -172,6 +214,7 @@ Python 3.11 is recommended. In PowerShell, from the repository root:
 conda create -n recall-prediction python=3.11 -y
 conda activate recall-prediction
 python -m pip install -r requirements.txt
+python -m pip install -r requirements-cv.txt
 python -m ipykernel install --user --name recall-prediction --display-name "Python (Recall Prediction)"
 ```
 
@@ -203,6 +246,20 @@ Open the repository in VS Code or Jupyter and select the `recall-prediction` ker
 
 Large generated files are excluded from Git but are needed locally for downstream notebooks. Figures and small summary tables can be committed. If another generated CSV exceeds GitHub's size limit, add its specific path to `.gitignore` before committing.
 
+### 4. Run the revised experiments
+
+After the original pipeline is available, run these notebooks in order (one kernel at a time):
+
+| Notebook | Required inputs | Output directory |
+| --- | --- | --- |
+| `07b_representation_findings.ipynb` | Saved NB07 benchmark | `outputs/representation_findings/` |
+| `08b_component_classification_cv.ipynb` | Cached NB07 embeddings, labels and manifest | `outputs/component_classification_cv/` |
+| `13b_validation_alert_budget.ipynb` | Saved NB13 validation grid | `outputs/early_warning_budget/` |
+| `14b_recall_prediction_cv.ipynb` | Cleaned complaints, complaint families, NB12 monthly features and NB13 event registry | `outputs/recall_prediction_cv/` |
+| `15b_final_evaluation_cv.ipynb` | NB14b frozen predictions and original early-warning results | `outputs/final_evaluation_cv/` |
+
+NB08b and NB14b can run independently. NB15b requires NB14b. Preserve the original NB08 models and NB12 outputs; the revised classifier selected the same TF-IDF/SVM configuration but may differ in fitted weights and thresholds. The recall ablation deliberately uses the original frozen NLP signals, not an end-to-end retuned pipeline. If the required local artifacts exist, no original notebooks or embeddings need to be regenerated. XGBoost is enabled by default; `RUN_XGB` can be disabled if the dependency is unavailable, but this omits its experiments. All five extension notebooks were executed on the project data with saved results.
+
 ## Limitations
 
 - Recall report receipt date (`RCDATE`) is used as a proxy for announcement date.
@@ -211,8 +268,19 @@ Large generated files are excluded from Git but are needed locally for downstrea
 - Complaint reporting is selective and vehicle exposure is unknown, so complaint frequencies are not actual defect incidence rates.
 - Historical snapshots, monthly alert timing, incomplete labels and limited manual validation constrain interpretation.
 - Unmatched alerts are not proof of nonexistent defects; they indicate no observed matching recall within the evaluation horizon. Incomplete follow-up is treated separately.
+- The chronological test period was already evaluated in the original study; it is a reused historical holdout, not a newly collected independent test set.
+- The revised ablation isolates incremental NLP value within the recorded-component population; it does not quantify the effect of NLP-only coverage expansion. Frozen representations and weak labels limit the component CV interpretation.
 - No demonstrated live deployment, causal inference or validated vehicle-specific safety probabilities.
 
 ## Output locations
 
-Final aggregate tables and figures: `outputs/final_evaluation/`. Earlier experiment summaries are in the corresponding notebook output folders. Large local artifacts can be regenerated from the official sources and notebooks.
+| Results | Location |
+| --- | --- |
+| Representation comparison | `outputs/representation_findings/contextual_vs_lexical.csv` |
+| Component CV and tuning | `outputs/component_classification_cv/` (`best_hyperparameters.csv`, `cv_component_classification_results.csv`, `test_results.csv`) |
+| Early-warning validation caps | `outputs/early_warning_budget/validation_equal_alert_cap.csv` |
+| Recall prediction tuning | `outputs/recall_prediction_cv/` (`best_hyperparameters.csv`, `cv_recall_prediction_results.csv`, `validation_model_comparison.csv`) |
+| Final ablation and review budgets | `outputs/final_evaluation_cv/` (`feature_ablation_results.csv`, `feature_ablation_deltas.csv`, `equal_budget_ablation_deltas.csv`, `nb14_test_event_detection.csv`) |
+| Original results | `outputs/final_evaluation/` and corresponding original notebook directories |
+
+Keep large generated prediction files, embeddings and model artifacts locally; they are necessary for downstream execution but should not be committed if they exceed GitHub's file-size limit. Small CSV summaries, plots and executed notebooks can be committed.
